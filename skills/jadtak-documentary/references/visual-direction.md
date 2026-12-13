@@ -133,12 +133,42 @@ when the camera keeps moving; never more than 15 s on one image.
 
 ## Music and sound
 
-- One **motif** per video (a flute phrase, a tanpura drone, a bell) introduced in the cold open and resolved at the callback.
-- Mystery: drones and low pulses. Devotion: tanpura, bansuri, temple bells, distant bhajan textures. Outsiders: sparse
-  piano or guitar. Legacy: warm strings.
-- **Silence is a tool**: half a second to a second before a reveal, and after the most emotional line.
-- Effects only for objects the story names (train, bells, rain, a crowd, a razor), never decoration.
-- Licensed or generated-for-the-channel music only; note the source in the production notes.
+The owner's direction (13 Dec 2026): the first two videos underperformed, and their sound was thin. Each had three or
+five tracks, one per chapter, kept low under the voice, with almost no effects, and nobody had auditioned the music. From
+video 3 on, the music carries the emotion as a second narrator.
+
+- **An emotion map before any track.** For every beat of the script, name the feeling the viewer should have: curiosity,
+  dread, wonder, tension, grief, relief, pride or warmth. The music changes when the feeling changes, not when a chapter
+  starts.
+- **Many cues.** Plan a new cue at every turn of the story: about one every 60 to 90 s, so 8 to 12 cues in a 10 to 12 minute
+  video. In `audio-cues.json`, every `chapters` entry after the first gets a `from` anchor (`{"line", "text", "at"}`), and
+  `make_music.py` changes the track there. A track may come back later; the motif should.
+- **A motif.** One recurring tune for the main person or place (a bansuri phrase, a sitar figure, a santoor line). It plays
+  in the cold open, returns at the emotional low, and resolves at the callback.
+- **Indian sound for the heart, Western sound for the tension.** For human and emotional moments use bansuri, sitar,
+  santoor, sarangi, shehnai or tanpura. For mystery, thriller and danger use pulses, drones, low strings and percussion.
+  Devotion: tanpura, bansuri, temple bells. Legacy: warm strings.
+- **Music moments.** At each chapter turn, and after the two or three strongest lines, the voice stops for 3 to 6 s. The
+  music rises and plays alone: a `hold` with `min_gap` 3 to 6. These are the breaths where the viewer feels the story.
+- **Stings and risers** (`sfx`):
+  - a single hit on each reveal;
+  - a short riser into each re-hook;
+  - a soft swell at each date-place stamp.
+- **Ambience under every scene with a place** (`ambience`: a looped file between two anchors, about −30 to −24 dB, dipped
+  under speech): wind, a snowstorm, a fire crackling, a river, rain, a crowd, footsteps, radio static. Effects for objects
+  the story names stay too. Never a sound that contradicts the scene.
+- **Levels.** The bed sits higher than in videos 1 and 2:
+  - Start from `speech_db` −10 and `gap_db` −3.
+  - Keep the preview's `speech_band_margin_db` at 10 dB or more in every section, so every word stays clear.
+  - Silence is still a tool: half a second to a second before a reveal.
+- **The owner listens before the render.** Send the `preview` mix and the cue list (time, feeling, track) and wait for the
+  owner's OK on the music. Never render on unheard music again.
+- **Library** (`channels/jadtak/music/`):
+  - Grow it per video, and log every track's source and licence in `CREDITS.md`.
+  - Measure every track's loudness with `python channels/jadtak/music/analyse.py`.
+  - Sources: incompetech (Kevin MacLeod, CC BY 4.0, credit in the description), the YouTube Audio Library (through neo, in
+    the owner's signed-in browser; check each track's attribution line), and Pixabay Music.
+  - Never film songs or any music without a licence.
 
 ## Honesty in pictures
 

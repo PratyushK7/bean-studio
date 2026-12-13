@@ -184,6 +184,10 @@ A few lines, then stop:
   that still fail are listed in `voice/voice-check.md`; reword them and re-run. `make_timeline.py` refuses a take that
   hasn't passed. Never use `--chunks`: reading many lines per request dropped words and put pauses mid-sentence (the
   Neem Karoli Baba take, 2026-11-19).
+- **Music and sound** (`references/visual-direction.md`, "Music and sound"): an emotion map, then 8 to 12 line-anchored
+  music cues with one motif, Indian instruments for the heart, music moments of 3 to 6 s, stings, risers and ambience.
+  `channels/jadtak/remotion/make_music.py <slug> preview` makes the listening mix. The owner hears it and approves the
+  music before the render.
 - Subtitles are never burned in.
 
 ## References
