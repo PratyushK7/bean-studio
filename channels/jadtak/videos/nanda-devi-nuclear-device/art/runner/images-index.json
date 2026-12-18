@@ -1,0 +1,502 @@
+[
+ {
+  "n": 1,
+  "type": "character",
+  "name": "kohli",
+  "prompt": "Create a 16:9 character reference sheet in a realistic photographic film style (35mm, natural light, muted earthy colours), plain light grey background, no text, no letters, no labels: an Indian naval officer and mountaineer in his thirties, a Sikh with a full dark beard in a dark blue turban and a heavy olive-green down parka, seen from behind. Show the same person only from behind, from the back three-quarter and in silhouette, full length, plus one close-up of the turban and parka from behind; the face is never visible."
+ },
+ {
+  "n": 2,
+  "type": "character",
+  "name": "mccarthy",
+  "prompt": "Create a 16:9 character reference sheet in a realistic photographic film style (35mm, natural light, muted earthy colours), plain light grey background, no text, no letters, no labels: a tall lean American climber in his thirties in a red down jacket and a black wool cap, seen from behind. Show the same person only from behind, from the back three-quarter and in silhouette, full length, plus one close-up of the red jacket and wool cap from behind; the face is never visible."
+ },
+ {
+  "n": 3,
+  "type": "character",
+  "name": "wangyal",
+  "prompt": "Create a 16:9 character reference sheet in a realistic photographic film style (35mm, natural light, muted earthy colours), plain light grey background, no text, no letters, no labels: a Ladakhi climber in his twenties in a dark blue down suit, his face hidden by a wool balaclava and dark snow goggles. Show the same person only from behind, from the back three-quarter and in silhouette, full length, plus one close-up of the balaclava and goggles; the face is always hidden by the balaclava and goggles."
+ },
+ {
+  "n": 4,
+  "type": "character",
+  "name": "device",
+  "prompt": "Create a 16:9 reference sheet in a realistic photographic film style (35mm, natural light, muted earthy colours), plain light grey background, no text, no letters, no labels: a squat dull-grey metal generator the size of a beach ball with short radiating cooling fins, strapped to a wooden pack frame. Show the same object from the front, from the side and from above, plus one close-up of its cooling fins."
+ },
+ {
+  "n": 10,
+  "type": "scene",
+  "name": "k01",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: an Indian naval officer and mountaineer in his thirties, a Sikh with a full dark beard in a dark blue turban and a heavy olive-green down parka, seen from behind, standing by a large rock at advance base camp in a snowstorm in October 1965, shouting into a bulky walkie-talkie, canvas tents and the white mountain behind, medium shot",
+  "refs": [
+   1
+  ]
+ },
+ {
+  "n": 11,
+  "type": "scene",
+  "name": "k02",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: the summit of Nanda Devi swallowed by a white blizzard, only the dark edge of the ridge visible through blowing snow, wide shot, menace",
+  "refs": []
+ },
+ {
+  "n": 12,
+  "type": "scene",
+  "name": "k03",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a small canvas tent at a high camp on Nanda Devi half buried in a blizzard, mountaineers of 1965 in bulky down suits, wool balaclavas and dark snow goggles that hide their faces huddled in its doorway, a squat dull-grey metal generator the size of a beach ball with short radiating cooling fins, strapped to a wooden pack frame beside them in the snow, medium wide shot",
+  "refs": [
+   4
+  ]
+ },
+ {
+  "n": 13,
+  "type": "scene",
+  "name": "k04",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a squat dull-grey metal generator the size of a beach ball with short radiating cooling fins, strapped to a wooden pack frame, lying in fresh snow at a high camp, ice crusting its fins, close shot, ominous",
+  "refs": [
+   4
+  ]
+ },
+ {
+  "n": 14,
+  "type": "scene",
+  "name": "k05",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: close view of a bulky 1960s walkie-talkie held in a gloved hand, snow on its casing, its long antenna bent in the wind, close shot",
+  "refs": []
+ },
+ {
+  "n": 15,
+  "type": "scene",
+  "name": "k06",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: an Indian naval officer and mountaineer in his thirties, a Sikh with a full dark beard in a dark blue turban and a heavy olive-green down parka, seen from behind, lowering a walkie-talkie and looking up toward the hidden summit in the blowing snow, medium wide shot, a heavy decision",
+  "refs": [
+   1
+  ]
+ },
+ {
+  "n": 16,
+  "type": "scene",
+  "name": "k07",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: the advance base camp below Nanda Devi in a snowstorm at dusk, a lone small figure by a rock holding a radio, the mountain lost in cloud above, wide shot, fateful",
+  "refs": []
+ },
+ {
+  "n": 17,
+  "type": "scene",
+  "name": "k08",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: mountaineers of 1965 in bulky down suits, wool balaclavas and dark snow goggles that hide their faces, descending a steep snow slope fast on fixed ropes in a blizzard, leaning into the wind, wide shot, escape",
+  "refs": []
+ },
+ {
+  "n": 18,
+  "type": "scene",
+  "name": "k09",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a bare wind-scoured ledge of ice and rock high on Nanda Devi, nothing on it, fresh snow streaming off the edge, wide shot, emptiness",
+  "refs": []
+ },
+ {
+  "n": 19,
+  "type": "scene",
+  "name": "k10",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: an elegant Washington cocktail party in 1964, men in dark suits and women in evening dresses, glasses of whisky, cigarette smoke, warm lamplight, wide shot, every face soft and out of focus",
+  "refs": []
+ },
+ {
+  "n": 20,
+  "type": "scene",
+  "name": "k11",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: close view of the weathered hands of a Sherpa porter cupped around a short dull metal capsule, faint vapour rising from it in the cold, snow behind, close shot",
+  "refs": []
+ },
+ {
+  "n": 21,
+  "type": "scene",
+  "name": "k12",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: present-day Raini village in Chamoli, Uttarakhand: stone and slate houses clinging to a steep slope above the Rishiganga gorge, terraced fields, the snow peaks of the Nanda Devi range behind, overcast, wide shot, quiet unease",
+  "refs": []
+ },
+ {
+  "n": 22,
+  "type": "scene",
+  "name": "k13",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: Indian soldiers of 1962 in woollen greatcoats on a bleak snowy Himalayan ridge, seen from behind, looking across a misty border valley, wide shot, defeat and cold",
+  "refs": []
+ },
+ {
+  "n": 23,
+  "type": "scene",
+  "name": "k14",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a dim intelligence office in 1964, a desk lamp over a large relief map of the Himalaya and Tibet with no readable writing, a man's hands in shirt sleeves spreading it flat, close-medium shot, tense",
+  "refs": []
+ },
+ {
+  "n": 24,
+  "type": "scene",
+  "name": "k15",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a stout American Air Force general of the 1960s in dress uniform, seen from behind, holding a cocktail glass and talking with a lean bearded man in a tweed jacket who is also seen from behind, both faces turned away from the camera, at a crowded Washington cocktail party, the guests around them soft and out of focus, warm lamps, medium shot from behind the two men",
+  "refs": []
+ },
+ {
+  "n": 25,
+  "type": "scene",
+  "name": "k17",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: the view from the summit of Everest across the Tibetan plateau, endless brown and white ranges fading into haze, a climber's gloved hand in the foreground, wide shot, vast",
+  "refs": []
+ },
+ {
+  "n": 26,
+  "type": "scene",
+  "name": "k19",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a lone Himalayan summit ridge above the clouds in deep snow, a thin metal antenna mast standing alone in the snow, no people, wide shot, cold blue light",
+  "refs": []
+ },
+ {
+  "n": 27,
+  "type": "scene",
+  "name": "k21",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: an Indian naval officer and mountaineer in his thirties, a Sikh with a full dark beard in a dark blue turban and a white naval uniform, seen from behind, standing at the window of a government office in Delhi in 1965, a file in his hand, medium shot",
+  "refs": [
+   1
+  ]
+ },
+ {
+  "n": 28,
+  "type": "scene",
+  "name": "k22",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: Indian climbers of 1965 in down suits and goggles on the summit ridge of Everest, tiny figures against a deep blue sky, wide shot, triumph",
+  "refs": []
+ },
+ {
+  "n": 29,
+  "type": "scene",
+  "name": "k25",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: Nanda Devi, the twin-summited Himalayan peak, rising sharp and white above a ring of other snow peaks, clouds at its base, late afternoon light, wide shot, mythic",
+  "refs": []
+ },
+ {
+  "n": 30,
+  "type": "scene",
+  "name": "k27",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a 1965 meeting room, a file closed on a desk, a man in a dark suit walking out of the door, seen from behind, an empty chair, medium shot, dismissal",
+  "refs": []
+ },
+ {
+  "n": 31,
+  "type": "scene",
+  "name": "k28",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a small 1960s helicopter setting down on a high snowy meadow below Nanda Devi in September 1965, mountaineers of 1965 in bulky down suits, wool balaclavas and dark snow goggles that hide their faces ducking under the rotor wash with crates, wide shot",
+  "refs": []
+ },
+ {
+  "n": 32,
+  "type": "scene",
+  "name": "k30",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a narrow knife-edge snow ridge of Nanda Devi with a line of roped climbers far below the summit, sheer drops on both sides, wide shot, danger",
+  "refs": []
+ },
+ {
+  "n": 33,
+  "type": "scene",
+  "name": "k32",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: Sherpa porters of 1965 in thick wool sweaters, quilted jackets and wool caps, gathered around a small open wooden crate holding seven short metal capsules, two of them reaching for it at once, medium shot, eager",
+  "refs": []
+ },
+ {
+  "n": 34,
+  "type": "scene",
+  "name": "k33",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: night inside a canvas tent at a high camp in 1965, Sherpa porters of 1965 in thick wool sweaters, quilted jackets and wool caps asleep huddled close around a small finned metal generator in the middle, the light of one candle lantern, frost on the tent walls, medium shot, tender and uneasy",
+  "refs": []
+ },
+ {
+  "n": 35,
+  "type": "scene",
+  "name": "k34",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a single Sherpa porter of 1965 in a wool cap sitting in the snow outside his tent, holding a short metal capsule against his chest, looking up at the mountain, medium wide shot, innocent",
+  "refs": []
+ },
+ {
+  "n": 36,
+  "type": "scene",
+  "name": "k35",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a very old Sikh man in a white turban and a grey cardigan, seen from behind, sitting in his study in Delhi in the evening, shelves of mountaineering books and a painting of a Himalayan peak on the wall, medium shot, memory",
+  "refs": []
+ },
+ {
+  "n": 37,
+  "type": "scene",
+  "name": "k36",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a weathered notebook and a pencil lying on a sleeping bag in a tent lit by a headlamp, frost crystals on the canvas, the page too dark to read, close shot",
+  "refs": []
+ },
+ {
+  "n": 38,
+  "type": "scene",
+  "name": "k37",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: mountaineers of 1965 in bulky down suits, wool balaclavas and dark snow goggles that hide their faces and Sherpa porters of 1965 in thick wool sweaters, quilted jackets and wool caps, spread along the steep snow and rock south-west ridge of Nanda Devi in October 1965, tents pitched on a narrow ledge, heavy packs, grey sky, wide shot",
+  "refs": []
+ },
+ {
+  "n": 39,
+  "type": "scene",
+  "name": "k38",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a Ladakhi climber in his twenties in a dark blue down suit, his face hidden by a wool balaclava and dark snow goggles, huddled in deep snow near the summit ridge of Nanda Devi in a blizzard, gripping a rope, medium shot",
+  "refs": [
+   3
+  ]
+ },
+ {
+  "n": 40,
+  "type": "scene",
+  "name": "k39",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: mountaineers of 1965 in bulky down suits, wool balaclavas and dark snow goggles that hide their faces, wading through thigh-deep snow on a steep ridge in a blizzard, medium shot, exhaustion",
+  "refs": []
+ },
+ {
+  "n": 41,
+  "type": "scene",
+  "name": "k40",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a fixed rope disappearing into a total whiteout on a Himalayan ridge, a single climber's silhouette barely visible two metres away, medium shot",
+  "refs": []
+ },
+ {
+  "n": 42,
+  "type": "scene",
+  "name": "k41",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a tall lean American climber in his thirties in a red down jacket and a black wool cap, seen from behind, walking into advance base camp under a heavy pack in a snowstorm, medium wide shot",
+  "refs": [
+   2
+  ]
+ },
+ {
+  "n": 43,
+  "type": "scene",
+  "name": "k42",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: an Indian naval officer and mountaineer in his thirties, a Sikh with a full dark beard in a dark blue turban and a heavy olive-green down parka, and a tall lean American climber in his thirties in a red down jacket and a black wool cap, facing each other a few steps apart by a rock at base camp in the blowing snow, both dark silhouettes against the white with no faces visible, medium shot, tense",
+  "refs": [
+   1,
+   2
+  ]
+ },
+ {
+  "n": 44,
+  "type": "scene",
+  "name": "k43",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a squat dull-grey metal generator the size of a beach ball with short radiating cooling fins, strapped to a wooden pack frame, the whole pack resting against a rock at a high camp, a coil of rope beside it, medium close shot",
+  "refs": [
+   4
+  ]
+ },
+ {
+  "n": 45,
+  "type": "scene",
+  "name": "k44",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: mountaineers of 1965 in bulky down suits, wool balaclavas and dark snow goggles that hide their faces, pushing wooden boxes and a squat dull-grey metal generator the size of a beach ball with short radiating cooling fins, strapped to a wooden pack frame into a small ice cave on a narrow ledge at a high camp in a blizzard, medium shot",
+  "refs": [
+   4
+  ]
+ },
+ {
+  "n": 46,
+  "type": "scene",
+  "name": "k45",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: close view of metal stakes driven into ice and orange nylon rope lashed tight around wooden boxes inside a small ice cave, snow blowing in, close shot",
+  "refs": []
+ },
+ {
+  "n": 47,
+  "type": "scene",
+  "name": "k46",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: the upper ridge of Nanda Devi under heavy winter cloud, snow plastered over everything, no tents, no people, wide shot, closed",
+  "refs": []
+ },
+ {
+  "n": 48,
+  "type": "scene",
+  "name": "k47",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a frozen Himalayan valley below Nanda Devi in deep winter, the peak in cloud, an empty base camp site buried under snow, wide shot, waiting",
+  "refs": []
+ },
+ {
+  "n": 49,
+  "type": "scene",
+  "name": "k48",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: mountaineers of 1965 in bulky down suits, wool balaclavas and dark snow goggles that hide their faces, climbing back up the steep snow and rock south-west ridge of Nanda Devi in May 1966 under a clear blue sky, the summit bright above, wide shot, hope",
+  "refs": []
+ },
+ {
+  "n": 50,
+  "type": "scene",
+  "name": "k49",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a fresh scar of bare rock and broken ice where a whole ledge has sheared away from the face of Nanda Devi, a sheer drop below, wide shot, shock",
+  "refs": []
+ },
+ {
+  "n": 51,
+  "type": "scene",
+  "name": "k50",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: close view of a few short scraps of wire sticking out of hard snow on a high mountain ledge, close shot, loss",
+  "refs": []
+ },
+ {
+  "n": 52,
+  "type": "scene",
+  "name": "k51",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a huge winter avalanche pouring down the face of Nanda Devi in a cloud of snow, wide shot, overwhelming power",
+  "refs": []
+ },
+ {
+  "n": 53,
+  "type": "scene",
+  "name": "k52",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: deep inside a blue Himalayan glacier, layered ice and a dark crevasse falling away into blackness, wide shot, mystery",
+  "refs": []
+ },
+ {
+  "n": 54,
+  "type": "scene",
+  "name": "k53",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: Nanda Kot, a broad snow-capped Himalayan peak with a flat icy shoulder near its summit, seen across a deep valley, clear morning, wide shot",
+  "refs": []
+ },
+ {
+  "n": 55,
+  "type": "scene",
+  "name": "k54",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a small monitoring station on a flat ice shelf near a Himalayan summit in 1967: a finned metal generator, a short antenna and two metal boxes in the snow, mountaineers of 1965 in bulky down suits, wool balaclavas and dark snow goggles that hide their faces finishing the work, wide shot",
+  "refs": []
+ },
+ {
+  "n": 56,
+  "type": "scene",
+  "name": "k56",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: mountaineers of 1965 in bulky down suits, wool balaclavas and dark snow goggles that hide their faces, digging into deep snow with ice axes and shovels on a flat ice shelf near a summit in 1968, medium shot",
+  "refs": []
+ },
+ {
+  "n": 57,
+  "type": "scene",
+  "name": "k57",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a round dome-shaped cave melted inside deep snow, smooth wet walls, and in the middle a finned metal generator with faint steam rising from it, daylight falling through the hole above, medium shot, eerie",
+  "refs": []
+ },
+ {
+  "n": 58,
+  "type": "scene",
+  "name": "k58",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: Nanda Devi under a cold night sky full of stars, the peak a pale silhouette, wide shot, a silent secret",
+  "refs": []
+ },
+ {
+  "n": 59,
+  "type": "scene",
+  "name": "k59",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a crowd of Indian protesters on a Delhi street in 1978, men in kurtas and women in saris holding blank placards and raising fists, dusty light, wide shot, anger",
+  "refs": []
+ },
+ {
+  "n": 60,
+  "type": "scene",
+  "name": "k61",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: an elderly Indian statesman in a white Gandhi cap and a white kurta, seen from behind, standing to speak in Parliament in 1978, rows of members facing him, medium shot",
+  "refs": []
+ },
+ {
+  "n": 61,
+  "type": "scene",
+  "name": "k62",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: the Nanda Devi Sanctuary in silence, a ring of snow peaks above empty meadows, no people, soft evening light, wide shot, forgotten",
+  "refs": []
+ },
+ {
+  "n": 62,
+  "type": "scene",
+  "name": "k63",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a Garhwali village woman in a shawl, seen from behind, spreading fertiliser by hand on a small terraced field on a steep slope above a river gorge, February morning, wide shot",
+  "refs": []
+ },
+ {
+  "n": 63,
+  "type": "scene",
+  "name": "k64",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a giant wedge of rock and ice breaking away from a Himalayan mountainside high above a narrow gorge, dust exploding, wide shot",
+  "refs": []
+ },
+ {
+  "n": 64,
+  "type": "scene",
+  "name": "k65",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a roaring surge of grey water, mud, ice and boulders thundering through the narrow Rishiganga gorge, wide shot, terror",
+  "refs": []
+ },
+ {
+  "n": 65,
+  "type": "scene",
+  "name": "k66",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: Garhwali villagers on a steep hillside in winter clothes shouting and waving their arms toward the valley below, seen from behind, wide shot, panic",
+  "refs": []
+ },
+ {
+  "n": 66,
+  "type": "scene",
+  "name": "k67",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: terraced fields and a riverbank buried under grey mud and boulders after a flash flood in the Rishiganga valley, broken trees, wide shot, grief",
+  "refs": []
+ },
+ {
+  "n": 67,
+  "type": "scene",
+  "name": "k68",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a huge crack running across a Himalayan glacier and the rock above it, meltwater streaks, wide shot, fragile",
+  "refs": []
+ },
+ {
+  "n": 68,
+  "type": "scene",
+  "name": "k72",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a faded red down jacket hanging alone on a hook in a dim American house, light through a window, medium shot, quiet",
+  "refs": []
+ },
+ {
+  "n": 69,
+  "type": "scene",
+  "name": "k73",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a glass-fronted chest of climbing medals and a painting of a Himalayan peak in a quiet Delhi hallway in the evening, an empty chair, medium shot, farewell",
+  "refs": []
+ },
+ {
+  "n": 70,
+  "type": "scene",
+  "name": "k74",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: the white glacier at the foot of Nanda Devi stretching into mist, no people, wide shot, unanswerable",
+  "refs": []
+ },
+ {
+  "n": 71,
+  "type": "scene",
+  "name": "k76",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: the snout of a melting Himalayan glacier today, grey ice cliffs dripping, a river pouring out from beneath it, wide shot",
+  "refs": []
+ },
+ {
+  "n": 72,
+  "type": "scene",
+  "name": "k78",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: the closed heavy door of a government building at dusk, a single lit window above, no people, medium shot, silence",
+  "refs": []
+ },
+ {
+  "n": 73,
+  "type": "scene",
+  "name": "k79",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a Garhwali villager in a woollen jacket, seen from behind, crouching on a melting glacier and reaching toward a strange finned metal object half buried in the snow, wide shot",
+  "refs": []
+ },
+ {
+  "n": 74,
+  "type": "scene",
+  "name": "k80",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: close view of a bare weathered hand resting on a finned metal object in the snow, the snow around it melted into a small wet ring, faint vapour rising, close shot",
+  "refs": []
+ }
+]

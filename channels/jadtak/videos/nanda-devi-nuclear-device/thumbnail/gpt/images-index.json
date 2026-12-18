@@ -1,0 +1,36 @@
+[
+ {
+  "n": 1,
+  "type": "character",
+  "name": "device",
+  "prompt": "device: reference sheet from the video",
+  "status": "have"
+ },
+ {
+  "n": 2,
+  "type": "scene",
+  "name": "A-garam-machine",
+  "refs": [
+   1
+  ],
+  "prompt": "Wide 16:9 landscape YouTube thumbnail artwork, hyper-detailed cinematic digital painting, vivid saturated colours, high contrast, dramatic rim light, sharp focus, no text, no letters, no words, no logos, no flags, no emblems anywhere in the image. The machine must look exactly like the generator in the attached reference sheet: a squat dull-grey metal generator the size of a beach ball with short radiating cooling fins. Deep inside a cracked blue glacier on Nanda Devi in the Himalaya, the generator lies half-buried in clear blue ice and glows from within with an intense orange-red heat; the ice around it has melted into a round hollow with dripping water and wisps of steam, cracks radiate outward, and the warm glow lights the blue ice. Above, through a crevasse opening, the sharp twin summit of Nanda Devi under a dark stormy sky. Mysterious, ominous, beautiful. The machine sits in the right half of the frame; the left 45% is darker, calmer blue ice, for a big title."
+ },
+ {
+  "n": 3,
+  "type": "scene",
+  "name": "B-ledge-storm",
+  "refs": [
+   1
+  ],
+  "prompt": "Wide 16:9 landscape YouTube thumbnail artwork, hyper-detailed cinematic digital painting, vivid saturated colours, high contrast, dramatic rim light, sharp focus, no text, no letters, no words, no logos, no flags, no emblems anywhere in the image. The machine must look exactly like the generator in the attached reference sheet: a squat dull-grey metal generator the size of a beach ball with short radiating cooling fins. A huge dramatic view of Nanda Devi, the twin-summited Himalayan peak, at dusk, a storm blowing snow off its ridge. On a narrow snow ledge high on the ridge, small in the frame but clearly visible, the generator, strapped to a wooden pack frame and tied down with nylon rope to iron pegs, glows orange through the blowing snow. Strong contrast of the blue-white storm and the orange glow. The peak and the glowing machine fill the right 60%; the top-left is darker sky, for a big title."
+ },
+ {
+  "n": 4,
+  "type": "scene",
+  "name": "C-left-behind",
+  "refs": [
+   1
+  ],
+  "prompt": "Wide 16:9 landscape YouTube thumbnail artwork, hyper-detailed cinematic digital painting, vivid saturated colours, high contrast, dramatic rim light, sharp focus, no text, no letters, no words, no logos, no flags, no emblems anywhere in the image. The machine must look exactly like the generator in the attached reference sheet: a squat dull-grey metal generator the size of a beach ball with short radiating cooling fins. October 1965: three mountaineers in bulky down suits, wool balaclavas and dark snow goggles that hide their faces, roped together, struggle down a steep snow ridge of Nanda Devi in a violent blizzard; the nearest one shouts into a 1960s walkie-talkie. Behind them, left behind in the snow on the ridge, the generator glows orange. Desperate and cinematic. The climbers are on the right, the glowing machine in the middle distance; the left 40% is darker storm, for a big title."
+ }
+]

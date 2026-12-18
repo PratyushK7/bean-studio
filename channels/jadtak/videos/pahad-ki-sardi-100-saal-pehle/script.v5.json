@@ -1,0 +1,1944 @@
+{
+ "title": "100 saal pehle sardi aate hi pahad ke poore gaon kahan chale jaate the?",
+ "alt_titles": [
+  "100 साल पहले सर्दी आते ही पहाड़ के पूरे गाँव कहाँ चले जाते थे?",
+  "जब हर सर्दी पहाड़ के गाँव ख़ाली हो जाते थे"
+ ],
+ "channel": "jadtak",
+ "language": "hi-Latn (Hinglish on screen, Devanagari to the voice)",
+ "band": "short",
+ "target_minutes": 11,
+ "question": "Sardi aate hi pahad ke gaon kahan chale jaate the, aur jo ruk gaye unhone sardi kaise kaati?",
+ "answer": "Har sardi do badi lehrein neeche utarti thin: Tibet ki seema ke Bhotia November mein apne barf se dhake gaon chhodkar neeche deron mein aate, aur Riuni jaise neeche ke gaon se parivaar apne Bhabar ke khet jotne utar jaate. Zyadatar log phir bhi pahad mein rukte: goth ke upar, ek-doosre se sat kar, haath ki buni oon odhkar; aur jab sardi ki baarish na aati, toh unhe bhi anaaj ke liye neeche hi utarna padta.",
+ "gain": "Pahad ne sardi se ladna nahi, uske saath chalna seekha tha: jo ja sakte the woh neeche utre, aur jo ruke unhone ghar aur ek-doosre ko sardi ke hisaab se dhaala.",
+ "ledger": "pahad-ki-sardi-100-saal-pehle-ledger.md",
+ "references": [
+  "V1",
+  "V2",
+  "V3",
+  "V4"
+ ],
+ "end_screen": 20,
+ "status": "v5 draft for the owner's approval (9 Dec 2026; v4.1 in script-*-source.v41.txt)",
+ "sources": [
+  "H. G. Walton, Almora: A Gazetteer, 1911",
+  "H. G. Walton, British Garhwal: A Gazetteer, 1910",
+  "E. T. Atkinson, The Himalayan Districts of the North-Western Provinces, vols II and III, 1884 and 1886",
+  "Dr. Renny, Notes for a Report on the Mahamurree in Gurhwal, 1849-50, in Official Reports on the Province of Kumaon, 1851",
+  "E. S. Oakley, Holy Himalaya, 1905",
+  "C. A. Sherring, Western Tibet and the British Borderland, 1906",
+  "N. P. Dhobekar and J. Gupta, Journal of the Indian Institute of Architects, June 2022",
+  "PTI, 734 villages depopulated, 9 Dec 2018"
+ ],
+ "lines": [
+  {
+   "text": "1901. Kumaon ke pahadon mein angrez sarkar log gin rahi hai.",
+   "kind": "card",
+   "chapter": "Khaali gaon",
+   "card": {
+    "type": "date",
+    "props": {
+     "big": "1901",
+     "sub": "Kumaon"
+    }
+   },
+   "visual": "date card: 1901",
+   "facts": [
+    "F40"
+   ],
+   "beat": "stamp",
+   "say": "1901। कुमाऊँ के पहाड़ों में अंग्रेज़ सरकार लोग गिन रही है।"
+  },
+  {
+   "text": "Almora zile mein ek gaon hai, Riuni.",
+   "kind": "still",
+   "frame": "frames/q01",
+   "visual": "Riuni in winter: a lower-hill village of stone houses, no people, no smoke",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a lower Kumaon hill village of two-storey stone houses with grey slate roofs on terraced slopes, oak and pine around in the dry winter around 1901, every door shut, no smoke from any roof, no people, bare trees, pale winter sun, wide shot, eerie stillness",
+   "facts": [
+    "F45"
+   ],
+   "beat": "setup",
+   "say": "अल्मोड़ा ज़िले में एक गाँव है, रियूनी।"
+  },
+  {
+   "text": "Ghar hain, aangan hain, khet hain.",
+   "kind": "still",
+   "frame": "frames/q02",
+   "visual": "An empty courtyard, doors shut, a broom leaning on the wall",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: an empty paved courtyard of a Kumaon stone house in winter around 1901, wooden doors shut with iron latches, a broom leaning on the wall, dry leaves, terraced fields beyond, no people, medium shot",
+   "facts": [
+    "F45"
+   ],
+   "beat": "setup",
+   "say": "घर हैं, आँगन हैं, खेत हैं।"
+  },
+  {
+   "text": "Bas log nahi hain.",
+   "kind": "still",
+   "frame": "frames/q03",
+   "visual": "Empty terraced fields with dry stubble below a silent village",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: empty terraced fields with dry stubble below a silent Kumaon hill village in winter, a single stone house, no people, no animals, pale haze, wide shot",
+   "facts": [
+    "F45"
+   ],
+   "beat": "reveal",
+   "say": "बस लोग नहीं हैं।"
+  },
+  {
+   "text": "Poori sardi, is gaon mein sirf ek-do boodhe aadmi rehte hain.",
+   "kind": "still",
+   "frame": "frames/q04",
+   "visual": "The old man alone on the steps of a shut house",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a frail old Kumaoni man in his seventies with a thin white beard, a white cloth cap and a coarse grey woollen blanket around his shoulders, sitting alone on the stone steps of a shut two-storey stone house in an emptied lower-hill village in winter around 1901, every other door closed, wide shot, deep loneliness",
+   "facts": [
+    "F45"
+   ],
+   "beat": "reveal",
+   "say": "पूरी सर्दी, इस गाँव में सिर्फ़ एक-दो बूढ़े आदमी रहते हैं।"
+  },
+  {
+   "text": "Woh bhi apne liye nahi, baaki sabke gharon aur saamaan ki rakhwali ke liye.",
+   "kind": "still",
+   "frame": "frames/q05",
+   "visual": "The old man with his staff, looking along a row of shut doors",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a frail old Kumaoni man in his seventies with a thin white beard, a white cloth cap and a coarse grey woollen blanket around his shoulders, holding a wooden staff, looking along a row of shut doors in an empty village lane in winter, medium close shot, watchful",
+   "facts": [
+    "F45"
+   ],
+   "beat": "explainer",
+   "say": "वो भी अपने लिए नहीं, बाक़ी सबके घरों और सामान की रखवाली के लिए।"
+  },
+  {
+   "text": "Toh baaki poora gaon gaya kahan?",
+   "kind": "card",
+   "card": {
+    "type": "question",
+    "props": {
+     "text": "Sardi mein poora gaon kahan gaya?"
+    }
+   },
+   "visual": "question card: Sardi mein poora gaon kahan gaya?",
+   "facts": [
+    "F45"
+   ],
+   "beat": "question",
+   "opens": [
+    "L0"
+   ],
+   "say": "तो बाक़ी पूरा गाँव गया कहाँ?"
+  },
+  {
+   "text": "Riuni akela nahi tha.",
+   "kind": "still",
+   "frame": "frames/q06",
+   "visual": "A census clerk with a ledger counting a family at their door",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: an Indian census clerk in a dark coat and cap writing in a large ledger while a Kumaoni hill family stands at the door of their stone house in the autumn of 1900, the father giving names, terraced fields behind, medium wide shot, matter of fact",
+   "facts": [
+    "F40"
+   ],
+   "beat": "rehook",
+   "say": "रियूनी अकेला नहीं था।"
+  },
+  {
+   "text": "Sardi se pehle, Almora zile mein karib paanch lakh log gine gaye the.",
+   "kind": "card",
+   "card": {
+    "type": "figure",
+    "props": {
+     "num": 501938,
+     "unit": "log",
+     "sub": "Almora zila, sardi se pehle"
+    }
+   },
+   "visual": "figure card: 501,938 log (Almora zila, sardi se pehle)",
+   "facts": [
+    "F40"
+   ],
+   "beat": "stamp",
+   "say": "सर्दी से पहले, अल्मोड़ा ज़िले में क़रीब पाँच लाख लोग गिने गए थे।"
+  },
+  {
+   "text": "Sardi ke aakhir mein, 1 March 1901 ko, dobara gina gaya, toh chhattees hazaar se zyada log kam the.",
+   "kind": "card",
+   "card": {
+    "type": "figure",
+    "props": {
+     "num": 36045,
+     "unit": "log kam",
+     "sub": "1 March 1901 ki ginti"
+    }
+   },
+   "visual": "figure card: 36,045 log kam (1 March 1901 ki ginti)",
+   "facts": [
+    "F40"
+   ],
+   "beat": "reveal",
+   "say": "सर्दी के आख़िर में, 1 मार्च 1901 को, दोबारा गिना गया, तो छत्तीस हज़ार से ज़्यादा लोग कम थे।"
+  },
+  {
+   "text": "Ek ghaati mein toh, har sau mein se sirf do log bache the.",
+   "kind": "still",
+   "frame": "frames/q07",
+   "visual": "A high Himalayan valley village under deep snow, empty",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a high Himalayan valley village of flat-roofed stone houses under deep snow, no footprints, no smoke, a frozen river below, huge white peaks around, wide shot, complete emptiness",
+   "facts": [
+    "F41"
+   ],
+   "beat": "reveal",
+   "opens": [
+    "L1"
+   ],
+   "say": "एक घाटी में तो, हर सौ में से सिर्फ़ दो लोग बचे थे।"
+  },
+  {
+   "text": "Is kahani mein woh raasta hai, jis par November mein poore ke poore parivaar pahad se neeche utarte the.",
+   "kind": "still",
+   "frame": "frames/q08",
+   "visual": "Families walking down a steep mountain road in November, plough cattle in front, loads on their heads",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a long line of Kumaoni hill families walking down a steep mountain road in early November around 1905, the plough cattle walking in front carrying almost nothing, men, women and children behind them with bundles on their heads, wide shot, morning light",
+   "frame2": "frames/q130",
+   "visual2": "Plough cattle walking in front down a mountain road, the family's loads behind",
+   "prompt2": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: close to medium view of two plough bullocks walking in front down a stony mountain road in early November, a family behind them with bundles on their heads, morning light, medium shot",
+   "facts": [
+    "F26",
+    "F43"
+   ],
+   "beat": "promise",
+   "say": "इस कहानी में वो रास्ता है, जिस पर नवंबर में पूरे के पूरे परिवार पहाड़ से नीचे उतरते थे।"
+  },
+  {
+   "text": "Woh ghar hai, jiske ek purane rivaaj ko angrez afsar band karwana chahte the.",
+   "kind": "still",
+   "frame": "frames/q85",
+   "visual": "A two-storey stone house at dusk, a dark low doorway below, lamplight upstairs",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a traditional two-storey Kumaon hill house with thick dry-stone walls, a grey slate roof and a carved wooden verandah along the upper floor at dusk in winter around 1901, the low dark doorway of the ground floor half open, warm lamplight in the small upper window, frost on the courtyard, medium wide shot, a quiet secret",
+   "facts": [
+    "F64"
+   ],
+   "beat": "promise",
+   "say": "वो घर है, जिसके एक पुराने रिवाज को अंग्रेज़ अफ़सर बंद करवाना चाहते थे।"
+  },
+  {
+   "text": "Aur woh sardi hai, jab baarish aur barf ka na aana, thand se bhi bura nikla.",
+   "kind": "still",
+   "frame": "frames/q10",
+   "visual": "Dry hill terraces under a heavy grey sky, bare soil",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: steep Kumaon hill terraces in early winter under a heavy grey overcast sky, the soil dry and bare where the wheat should have come up, wide shot, anxious stillness",
+   "facts": [
+    "F47",
+    "F49"
+   ],
+   "beat": "promise",
+   "say": "और वो सर्दी है, जब बारिश और बर्फ़ का न आना, ठंड से भी बुरा निकला।"
+  },
+  {
+   "text": "Yeh kahani zyadatar us daur ke sarkari record se nikli hai.",
+   "kind": "card",
+   "card": {
+    "type": "title",
+    "props": {
+     "kicker": "Jad Tak",
+     "title": "Jab pahad ke gaon khaali ho jaate the"
+    }
+   },
+   "visual": "title card: Jab pahad ke gaon khaali ho jaate the",
+   "facts": [
+    "F40",
+    "F42"
+   ],
+   "beat": "promise",
+   "say": "ये कहानी ज़्यादातर उस दौर के सरकारी रिकॉर्ड से निकली है।"
+  },
+  {
+   "text": "1911 ki ek sarkari kitaab batati hai, ki har sardi pahad se logon ki do badi lehrein neeche utarti thin.",
+   "kind": "still",
+   "frame": "frames/q89",
+   "visual": "Two streams of people coming down: one from snowy heights with sheep, one from terraced hills with cattle",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a wide panoramic view of the Kumaon Himalaya in early winter: from the snowy high valleys a line of people with pack sheep winds down, and from the terraced lower hills another line of families with cattle winds toward the forested plain below, wide shot, epic and calm",
+   "frame2": "frames/q110",
+   "visual2": "The first wave up close: laden pack sheep coming down from the snows",
+   "prompt2": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: close view of a line of laden pack sheep and goats with small twin saddle bags coming down a stony high path at the start of winter, first snow on the slopes behind, medium close shot, steady",
+   "facts": [
+    "F40"
+   ],
+   "beat": "reveal",
+   "say": "1911 की एक सरकारी किताब बताती है, कि हर सर्दी पहाड़ से लोगों की दो बड़ी लहरें नीचे उतरती थीं।"
+  },
+  {
+   "text": "Pehli lehar Tibet ki seema ke paas, Bhotiyon ki thi.",
+   "kind": "still",
+   "frame": "frames/q13",
+   "visual": "A Bhotia trader leading pack sheep over a high pass in summer",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a Bhotia trader of the Kumaon Himalaya with a weathered face and a short dark moustache, in a long coarse grey-brown woollen coat, woollen trousers and a round woollen cap, leading a line of pack sheep and goats with small twin saddle bags over a high stony pass in summer, the bare Tibetan plateau behind, wide shot, bright thin light",
+   "facts": [
+    "F42",
+    "F52"
+   ],
+   "beat": "explainer",
+   "say": "पहली लहर तिब्बत की सीमा के पास, भोटियों की थी।"
+  },
+  {
+   "text": "Johar, Darma aur Byans ki oonchi ghaatiyon mein rehne waale yeh log, garmiyon mein Tibet tak vyapar karte.",
+   "kind": "still",
+   "frame": "frames/q14",
+   "visual": "A high Bhotia village in summer above a river gorge, pack sheep resting",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a high Himalayan village of flat-roofed stone houses above a deep river gorge in summer around 1900, pack sheep resting in a yard, women spinning wool on a roof, wide shot, clear light",
+   "frame2": "frames/q111",
+   "visual2": "A Bhotia trader bargaining at a summer mart tent on the Tibetan side",
+   "prompt2": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a Bhotia trader of the Kumaon Himalaya with a weathered face and a short dark moustache, in a long coarse grey-brown woollen coat, woollen trousers and a round woollen cap, bargaining beside bales of wool and sacks of salt at a summer trading camp of tents on a bare high plateau, yaks resting far behind, medium shot, busy",
+   "facts": [
+    "F52",
+    "F53"
+   ],
+   "beat": "explainer",
+   "say": "जोहार, दारमा और ब्यांस की ऊँची घाटियों में रहने वाले ये लोग, गर्मियों में तिब्बत तक व्यापार करते।"
+  },
+  {
+   "text": "Wahan se oon, namak aur suhaga laate, aur raaste ke gaon aur neeche ki mandiyon mein bechte.",
+   "kind": "still",
+   "frame": "frames/q15",
+   "visual": "Pack sheep unloaded in a hill village, villagers buying salt",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a Bhotia trader of the Kumaon Himalaya with a weathered face and a short dark moustache, in a long coarse grey-brown woollen coat, woollen trousers and a round woollen cap, unloading small bags of salt and wool from pack sheep in a Kumaon hill village, villagers holding brass bowls to buy salt, medium shot, busy",
+   "frame2": "frames/q131",
+   "visual2": "Coarse salt poured from a saddle bag into a villager's brass bowl",
+   "prompt2": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: close view of coarse grey salt being poured from a small woollen saddle bag into a villager's brass bowl, a pack sheep's flank beside it, close shot",
+   "facts": [
+    "F53"
+   ],
+   "beat": "explainer",
+   "say": "वहाँ से ऊन, नमक और सुहागा लाते, और रास्ते के गाँवों और नीचे की मंडियों में बेचते।"
+  },
+  {
+   "text": "Par November ke beech tak, unke oonche gaon barf mein dab jaate.",
+   "kind": "still",
+   "frame": "frames/q16",
+   "visual": "A heavy snowstorm burying a high village",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a heavy snowstorm sweeping over a high Himalayan stone village in November, roofs disappearing under snow, a lone figure struggling between houses, wide shot, harsh white light",
+   "facts": [
+    "F42"
+   ],
+   "beat": "rehook",
+   "say": "पर नवंबर के बीच तक, उनके ऊँचे गाँव बर्फ़ में दब जाते।"
+  },
+  {
+   "text": "Toh poora gaon, apne jaanwaron aur saamaan ke saath, dakshin ki taraf chal padta.",
+   "kind": "still",
+   "frame": "frames/q17",
+   "visual": "A Bhotia family leaving the high village with loaded sheep, goats and ponies",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a Bhotia trader of the Kumaon Himalaya with a weathered face and a short dark moustache, in a long coarse grey-brown woollen coat, woollen trousers and a round woollen cap and his family leading loaded sheep, goats and ponies down the path out of their high stone village at the start of winter around 1901, doors shut behind them, first snow on the slopes, wide shot, quiet farewell",
+   "facts": [
+    "F42"
+   ],
+   "beat": "explainer",
+   "say": "तो पूरा गाँव, अपने जानवरों और सामान के साथ, दक्षिण की तरफ़ चल पड़ता।"
+  },
+  {
+   "text": "Byans mein sardi se pehle teen hazaar se zyada log the.",
+   "kind": "card",
+   "card": {
+    "type": "figure",
+    "props": {
+     "num": 3226,
+     "unit": "log",
+     "sub": "Byans, sardi se pehle"
+    }
+   },
+   "visual": "figure card: 3,226 log (Byans, sardi se pehle)",
+   "facts": [
+    "F41"
+   ],
+   "beat": "setup",
+   "say": "ब्यांस में सर्दी से पहले तीन हज़ार से ज़्यादा लोग थे।"
+  },
+  {
+   "text": "1 March ko wahan bache the, sirf adsath.",
+   "kind": "card",
+   "card": {
+    "type": "figure",
+    "props": {
+     "num": 68,
+     "unit": "log",
+     "sub": "Byans, 1 March 1901"
+    }
+   },
+   "visual": "figure card: 68 log (Byans, 1 March 1901)",
+   "facts": [
+    "F41"
+   ],
+   "beat": "reveal",
+   "closes": [
+    "L1"
+   ],
+   "say": "1 मार्च को वहाँ बचे थे, सिर्फ़ अड़सठ।"
+  },
+  {
+   "text": "Auratein aur bachche raaste mein deron par ruk jaate, apni bhed-bakriyon ke saath.",
+   "kind": "still",
+   "frame": "frames/q18",
+   "visual": "A winter camp: Bhotia women and children with their flocks by a river",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: Bhotia women of the Kumaon Himalaya in long dark woollen robes, silver ornaments and head cloths and children sitting outside tents and low stone shelters at a winter camp beside a wide river in a lower valley around 1905, flocks of sheep and goats, smoke from cooking fires, wide shot",
+   "facts": [
+    "F42"
+   ],
+   "beat": "explainer",
+   "say": "औरतें और बच्चे रास्ते में डेरों पर रुक जाते, अपनी भेड़-बकरियों के साथ।"
+  },
+  {
+   "text": "Kali nadi ke kinare Dharchula, sardiyon mein bahut saare Bhotiyon ka thikana ban jaata.",
+   "kind": "map",
+   "card": {
+    "type": "map",
+    "props": {
+     "places": [
+      [
+       80.54,
+       29.85,
+       "Dharchula"
+      ],
+      [
+       79.66,
+       29.6,
+       "Almora"
+      ],
+      [
+       80.11,
+       29.07,
+       "Tanakpur"
+      ]
+     ],
+     "focus": [
+      80.54,
+      29.85
+     ],
+     "zoom": [
+      1,
+      1.5
+     ],
+     "bbox": [
+      79.2,
+      28.9,
+      80.8,
+      30.1
+     ]
+    }
+   },
+   "visual": "map card: Dharchula · Almora · Tanakpur",
+   "facts": [
+    "F24"
+   ],
+   "beat": "stamp",
+   "say": "काली नदी के किनारे धारचूला, सर्दियों में बहुत सारे भोटियों का ठिकाना बन जाता।"
+  },
+  {
+   "text": "Ek angrez afsar, Charles Sherring, ne 1906 mein Darma aur Byans ke deron ke baare mein ek pyaari baat likhi.",
+   "kind": "still",
+   "frame": "frames/q20",
+   "visual": "An English officer writing at a camp table, a Bhotia camp beyond",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: an Englishman of the 1900s in a tweed coat and a pith helmet, seen from behind, writing in a notebook at a folding camp table outside his tent, a Bhotia winter camp of tents and smoke beyond him by a river, around 1905, medium wide shot",
+   "frame2": "frames/q112",
+   "visual2": "An officer's hand writing in a field notebook, a camp blurred behind",
+   "prompt2": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: close view of an Englishman's hand writing with a pen in a leather field notebook on a camp table, a blurred winter camp of tents and smoke behind, the page unreadable, close shot",
+   "facts": [
+    "F54"
+   ],
+   "beat": "attribution",
+   "say": "एक अंग्रेज़ अफ़सर, चार्ल्स शेरिंग, ने 1906 में दारमा और ब्यांस के डेरों के बारे में एक प्यारी बात लिखी।"
+  },
+  {
+   "text": "Dere mein pahunchte hi, pehle kaamon mein ek tha, Rambang ki jagah chunna.",
+   "kind": "still",
+   "frame": "frames/q21",
+   "visual": "People marking out a flat spot at the edge of the winter camp",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: Bhotia men and women marking out a flat open spot at the edge of their winter camp, laying a ring of stones, others watching from the tents, afternoon light, medium wide shot",
+   "facts": [
+    "F54"
+   ],
+   "beat": "reveal",
+   "say": "डेरे में पहुँचते ही, पहले कामों में एक था, रमबंग की जगह चुनना।"
+  },
+  {
+   "text": "Rambang yaani woh jagah, jahan gaon ke jawan ladke-ladkiyan milte, raat bhar gaate, aur jahan rishte tay hote.",
+   "kind": "still",
+   "frame": "frames/q22",
+   "visual": "Night in the camp: young people singing around a fire",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: night at a Bhotia winter camp around 1905: young men and women in woollen robes sitting around a fire, singing, their faces lit warm by the flames, stars above the dark hills, medium shot, joyful and respectful",
+   "frame2": "frames/q113",
+   "visual2": "Two young Bhotia women laughing by the fire",
+   "prompt2": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: two young Bhotia women in dark woollen robes and silver ornaments laughing together by a camp fire at night, warm firelight on their faces, close shot, joyful and respectful",
+   "facts": [
+    "F54"
+   ],
+   "beat": "explainer",
+   "say": "रमबंग यानी वो जगह, जहाँ गाँव के जवान लड़के-लड़कियाँ मिलते, रात भर गाते, और जहाँ रिश्ते तय होते।"
+  },
+  {
+   "text": "Doosre gaon ke ladkon ko bulana ho, toh do ladkiyan ek lambi chaadar ke do sire pakadkar use hilaatin.",
+   "kind": "still",
+   "frame": "frames/q23",
+   "visual": "Two young women on a ridge waving a long white sheet held at both ends",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: two young Bhotia women in dark woollen robes standing on a grassy ridge, each holding one end of a long white sheet and waving it high in the wind, a wide valley below, medium wide shot, playful",
+   "frame2": "frames/q114",
+   "visual2": "Hands gripping the corner of a long white sheet snapping in the wind",
+   "prompt2": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: close view of two hands gripping the corner of a long white sheet snapping in the mountain wind, the blue valley far below, close shot",
+   "facts": [
+    "F54"
+   ],
+   "beat": "explainer",
+   "say": "दूसरे गाँव के लड़कों को बुलाना हो, तो दो लड़कियाँ एक लंबी चादर के दो सिरे पकड़कर उसे हिलातीं।"
+  },
+  {
+   "text": "Woh chaadar meelon door se dikhti thi.",
+   "kind": "still",
+   "frame": "frames/q24",
+   "visual": "The tiny white waving sheet seen from far across the valley",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: an extreme wide view across a Himalayan valley: on the far ridge a tiny white sheet waving between two small figures, the whole valley between, soft afternoon light, sense of distance",
+   "facts": [
+    "F54"
+   ],
+   "beat": "reveal",
+   "say": "वो चादर मीलों दूर से दिखती थी।"
+  },
+  {
+   "text": "Barf ne unke gaon chheen liye the, unka gaana nahi.",
+   "kind": "still",
+   "frame": "frames/q25",
+   "visual": "An older Bhotia woman singing by firelight, others around",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: an older Bhotia woman singing by firelight with her eyes closed, silver ornaments catching the light, other faces around the fire smiling, close shot, warm",
+   "facts": [
+    "F54"
+   ],
+   "beat": "payoff",
+   "say": "बर्फ़ ने उनके गाँव छीन लिए थे, उनका गाना नहीं।"
+  },
+  {
+   "text": "Riuni ke log toh Tibet ki seema par nahi rehte the.",
+   "kind": "still",
+   "frame": "frames/q01",
+   "visual": "Riuni in winter: a lower-hill village of stone houses, no people, no smoke",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a lower Kumaon hill village of two-storey stone houses with grey slate roofs on terraced slopes, oak and pine around in the dry winter around 1901, every door shut, no smoke from any roof, no people, bare trees, pale winter sun, wide shot, eerie stillness",
+   "facts": [
+    "F45",
+    "F60"
+   ],
+   "beat": "rehook",
+   "say": "रियूनी के लोग तो तिब्बत की सीमा पर नहीं रहते थे।"
+  },
+  {
+   "text": "Woh Ranikhet jaane waali sadak par rehte the.",
+   "kind": "still",
+   "frame": "frames/q93",
+   "visual": "A cart road winding past a prosperous hill village",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: an unpaved cart road winding along a Kumaon ridge past a prosperous village of large stone houses with slate roofs around 1905, pine trees, a low stone parapet along the road, wide shot, clear light",
+   "facts": [
+    "F60"
+   ],
+   "beat": "setup",
+   "say": "वो रानीखेत जाने वाली सड़क पर रहते थे।"
+  },
+  {
+   "text": "Aur Riuni koi gareeb gaon nahi tha.",
+   "kind": "still",
+   "frame": "frames/q93",
+   "visual": "A cart road winding past a prosperous hill village",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: an unpaved cart road winding along a Kumaon ridge past a prosperous village of large stone houses with slate roofs around 1905, pine trees, a low stone parapet along the road, wide shot, clear light",
+   "facts": [
+    "F60"
+   ],
+   "beat": "rehook",
+   "say": "और रियूनी कोई ग़रीब गाँव नहीं था।"
+  },
+  {
+   "text": "Us zamaane mein aam pakka ghar teen-chaar sau rupaye mein banta tha.",
+   "kind": "still",
+   "frame": "frames/q94",
+   "visual": "Masons building an ordinary stone house",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: Kumaoni masons building an ordinary two-storey stone house around 1905, stacking dressed stones, wooden scaffolding, a slate pile beside them, medium shot",
+   "facts": [
+    "F60"
+   ],
+   "beat": "explainer",
+   "say": "उस ज़माने में आम पक्का घर तीन-चार सौ रुपये में बनता था।"
+  },
+  {
+   "text": "Riuni mein kuch ghar paanch hazaar rupaye, ya usse bhi zyada ke the.",
+   "kind": "still",
+   "frame": "frames/q95",
+   "visual": "A large fine stone house with carved wooden windows",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a large, fine two-storey Kumaon stone house of a prosperous family around 1905, deeply carved wooden windows and doors, a wide slate roof, a paved courtyard, medium wide shot, pride",
+   "facts": [
+    "F60"
+   ],
+   "beat": "reveal",
+   "say": "रियूनी में कुछ घर पाँच हज़ार रुपये, या उससे भी ज़्यादा के थे।"
+  },
+  {
+   "text": "Tab poore zile mein gini-chuni gaadiyan thin, par Riuni ke log gaadiyon se maal dhokar achha kamaate the.",
+   "kind": "still",
+   "frame": "frames/q96",
+   "visual": "Two loaded wooden carts on the hill cart road, men walking beside them",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: two loaded wooden carts on an unpaved hill cart road near Almora around 1905, sacks and bales of goods, Kumaoni men walking beside the carts, seen from behind, pine forest, medium wide shot",
+   "frame2": "frames/q115",
+   "visual2": "A loaded cart arriving at a bustling foothill market",
+   "prompt2": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a loaded wooden cart arriving at a bustling foothill market town around 1905, men unloading sacks, traders' stalls, dust in the sunlight, medium wide shot",
+   "facts": [
+    "F60"
+   ],
+   "beat": "explainer",
+   "say": "तब पूरे ज़िले में गिनी-चुनी गाड़ियाँ थीं, पर रियूनी के लोग गाड़ियों से माल ढोकर अच्छा कमाते थे।"
+  },
+  {
+   "text": "Toh itna khushhaal gaon, har sardi khaali kyun ho jaata?",
+   "kind": "still",
+   "frame": "frames/q05",
+   "visual": "The old man with his staff, looking along a row of shut doors",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a frail old Kumaoni man in his seventies with a thin white beard, a white cloth cap and a coarse grey woollen blanket around his shoulders, holding a wooden staff, looking along a row of shut doors in an empty village lane in winter, medium close shot, watchful",
+   "facts": [
+    "F45",
+    "F60"
+   ],
+   "beat": "question",
+   "opens": [
+    "L5"
+   ],
+   "say": "तो इतना ख़ुशहाल गाँव, हर सर्दी ख़ाली क्यों हो जाता?"
+  },
+  {
+   "text": "Kyunki Riuni ke logon ke khet neeche Bhabar mein bhi the.",
+   "kind": "still",
+   "chapter": "Jo gaye, jo ruke",
+   "frame": "frames/q30",
+   "visual": "Green fields at the edge of the forest in the Bhabar",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: green fields of young crops at the edge of a sal forest in the Bhabar at the foot of the hills, a small thatched hut, warm winter sun, wide shot",
+   "facts": [
+    "F61"
+   ],
+   "beat": "reveal",
+   "closes": [
+    "L5"
+   ],
+   "say": "क्योंकि रियूनी के लोगों के खेत नीचे भाबर में भी थे।"
+  },
+  {
+   "text": "Pahad mein rabi bokar woh October-November mein neeche chale jaate, aur March-April mein lautkar fasal kaatte.",
+   "kind": "still",
+   "frame": "frames/q27",
+   "visual": "The hills falling away to the flat forested Bhabar plain",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a wide view from the last ridge of the Kumaon hills down to the flat forested Bhabar plain at their foot, morning haze over the forest, a path winding down, wide shot",
+   "frame2": "frames/q116",
+   "visual2": "Back in the hills in April: reaping the wheat sown before they left",
+   "prompt2": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: Kumaoni men and women reaping golden wheat with sickles on a terraced hill field below their stone village in April, bundles from the journey resting at the edge of the field, wide shot, warm",
+   "facts": [
+    "F61",
+    "F27"
+   ],
+   "beat": "explainer",
+   "say": "पहाड़ में रबी बोकर वो अक्टूबर-नवंबर में नीचे चले जाते, और मार्च-अप्रैल में लौटकर फ़सल काटते।"
+  },
+  {
+   "text": "Woh doosri lehar ka hissa the, neeche ke Kumaon se Bhabar ki taraf.",
+   "kind": "still",
+   "frame": "frames/q34",
+   "visual": "A zigzag mountain path falling toward the plains",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a zigzag mountain bridle path dropping steeply through oak and pine toward the plains, a suspension bridge over a river far below, early morning, wide shot",
+   "facts": [
+    "F43",
+    "F27"
+   ],
+   "beat": "explainer",
+   "say": "वो दूसरी लहर का हिस्सा थे, नीचे के कुमाऊँ से भाबर की तरफ़।"
+  },
+  {
+   "text": "Bhabar, yaani pahadon ke theek neeche ka garam jungal aur maidan.",
+   "kind": "map",
+   "card": {
+    "type": "map",
+    "props": {
+     "places": [
+      [
+       80.11,
+       29.07,
+       "Tanakpur"
+      ],
+      [
+       79.52,
+       29.22,
+       "Haldwani"
+      ],
+      [
+       79.13,
+       29.39,
+       "Ramnagar"
+      ],
+      [
+       79.66,
+       29.6,
+       "Almora"
+      ]
+     ],
+     "focus": [
+      79.6,
+      29.2
+     ],
+     "zoom": [
+      1,
+      1.4
+     ],
+     "bbox": [
+      78.9,
+      28.8,
+      80.6,
+      30.0
+     ]
+    }
+   },
+   "visual": "map card: Tanakpur · Haldwani · Ramnagar · Almora",
+   "facts": [
+    "F25"
+   ],
+   "beat": "explainer",
+   "say": "भाबर, यानी पहाड़ों के ठीक नीचे का गरम जंगल और मैदान।"
+  },
+  {
+   "text": "Ab maan lijiye, aap 1901 mein Riuni mein rehte hain.",
+   "kind": "still",
+   "frame": "frames/q28",
+   "visual": "The family in their courtyard in autumn, in Riuni",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a Kumaoni hill family: a Kumaoni man in his thirties in a white cap and a brown woollen coat, his wife in a long dark skirt, blouse and head scarf, a boy and a girl, and a grandmother in a grey shawl, in the courtyard of their slate-roofed stone house in Riuni, a prosperous village on the Ranikhet cart road, in the autumn of 1901, terraced fields behind, medium wide shot, ordinary day",
+   "facts": [
+    "F61"
+   ],
+   "beat": "setup",
+   "say": "अब मान लीजिए, आप 1901 में रियूनी में रहते हैं।"
+  },
+  {
+   "text": "Baarish khatam ho chuki hai, aur bukhaar ka mausam bhi utar gaya hai.",
+   "kind": "still",
+   "frame": "frames/q29",
+   "visual": "Clear autumn sky over harvested terraces, mist lifting",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a clear autumn sky over harvested terraced fields in the Kumaon hills, mist lifting from the valley below, sheaves of millet drying, wide shot, fresh light",
+   "facts": [
+    "F43"
+   ],
+   "beat": "setup",
+   "say": "बारिश ख़त्म हो चुकी है, और बुख़ार का मौसम भी उतर गया है।"
+  },
+  {
+   "text": "Jaane se pehle, aap pahad ke khet mein rabi ke beej daal dete hain.",
+   "kind": "still",
+   "frame": "frames/q31",
+   "visual": "The father scattering seed by hand on a hill terrace",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a Kumaoni man in his thirties in a white cap and a brown woollen coat, alone, scattering wheat seed by hand on a freshly ploughed hill terrace in autumn, his stone house above, medium shot",
+   "facts": [
+    "F61"
+   ],
+   "beat": "explainer",
+   "say": "जाने से पहले, आप पहाड़ के खेत में रबी के बीज डाल देते हैं।"
+  },
+  {
+   "text": "November ki shuruaat mein, poora parivaar ghar ka saamaan baandhkar neeche utarta hai.",
+   "kind": "still",
+   "frame": "frames/q33",
+   "visual": "The family packing bedding, pots and grain into baskets",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a Kumaoni hill family: a Kumaoni man in his thirties in a white cap and a brown woollen coat, his wife in a long dark skirt, blouse and head scarf, a boy and a girl, and a grandmother in a grey shawl, packing bedding, brass pots and grain into conical baskets in their courtyard and tying them with rope, cattle waiting by the gate, early November morning, medium shot",
+   "facts": [
+    "F26"
+   ],
+   "beat": "explainer",
+   "say": "नवंबर की शुरुआत में, पूरा परिवार घर का सामान बाँधकर नीचे उतरता है।"
+  },
+  {
+   "text": "Raaste par ek nazara aam tha: hal ke bail aage-aage chalte, un par bojh bahut halka hota.",
+   "kind": "still",
+   "frame": "frames/q97",
+   "visual": "Plough bullocks walking ahead down a cart road, carrying only small light bundles",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: two plough bullocks walking ahead down a winding hill cart road in early November, carrying only small, light bundles, a man walking behind them with a bundle on his head, wide shot, morning light",
+   "frame2": "frames/q132",
+   "visual2": "Bullocks' hooves on the cart road, small light bundles on their backs",
+   "prompt2": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: close view of two plough bullocks' legs and hooves on a dusty hill cart road, small light bundles tied on their backs, close shot",
+   "facts": [
+    "F62"
+   ],
+   "beat": "reveal",
+   "say": "रास्ते पर एक नज़ारा आम था: हल के बैल आगे-आगे चलते, उन पर बोझ बहुत हल्का होता।"
+  },
+  {
+   "text": "Aur aadmi, auratein, yahan tak ki chhote bachche bhi, ghar ka saamaan sar par uthaaye peeche chalte.",
+   "kind": "still",
+   "frame": "frames/q98",
+   "visual": "A family walking behind their cattle, everyone carrying household goods on the head",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a Kumaoni family walking down a hill cart road in early November, the man, the woman and even the small children carrying bundles of bedding, brass pots and baskets on their heads, medium shot, determined",
+   "frame2": "frames/q133",
+   "visual2": "A small girl steadying a bundle on her head with both hands",
+   "prompt2": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a small Kumaoni girl of about seven steadying a bundle of bedding on her head with both hands as she walks down a hill road behind her family, medium close shot, determined",
+   "facts": [
+    "F62"
+   ],
+   "beat": "reveal",
+   "say": "और आदमी, औरतें, यहाँ तक कि छोटे बच्चे भी, घर का सामान सर पर उठाए पीछे चलते।"
+  },
+  {
+   "text": "Raaste par aap akele nahi hain.",
+   "kind": "still",
+   "frame": "frames/q102",
+   "visual": "A long mountain road full of groups going down",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a long mountain road seen from above in early November, groups of families with loads and cattle spread along it going down toward the plains, wide shot, morning haze",
+   "facts": [
+    "F26"
+   ],
+   "beat": "rehook",
+   "say": "रास्ते पर आप अकेले नहीं हैं।"
+  },
+  {
+   "text": "Almora mein rehne waale ek angrez padri, Oakley, ne 1905 mein isi taraf ke raaste ka haal likha.",
+   "kind": "still",
+   "frame": "frames/q83",
+   "visual": "An English missionary on a pony on the mountain path, villagers passing",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: an English missionary of the 1900s in a dark coat and hat riding a hill pony up a mountain bridle path, seen from behind, Kumaoni villagers with loads passing him on their way down, medium wide shot",
+   "frame2": "frames/q118",
+   "visual2": "Seen over a rider's shoulder: villagers with loads coming down the path",
+   "prompt2": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: seen over the shoulder of a rider on a hill pony, a stream of Kumaoni villagers with loads, children and cattle coming down the bridle path toward him in early November, medium wide shot",
+   "facts": [
+    "F26"
+   ],
+   "beat": "attribution",
+   "say": "अल्मोड़ा में रहने वाले एक अंग्रेज़ पादरी, ओकली, ने 1905 में इसी तरफ़ के रास्ते का हाल लिखा।"
+  },
+  {
+   "text": "November ki shuruaat mein us raaste par, gaon waalon ke jhund ke jhund neeche utarte.",
+   "kind": "still",
+   "frame": "frames/q35",
+   "visual": "Crowds of families on the path with loads and cattle",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: groups of Kumaoni villagers on a mountain path in early November around 1905, families with bundles and baskets, a boy driving cattle, an old woman with a stick, medium wide shot, busy",
+   "facts": [
+    "F26"
+   ],
+   "beat": "reveal",
+   "say": "नवंबर की शुरुआत में उस रास्ते पर, गाँव वालों के झुंड के झुंड नीचे उतरते।"
+  },
+  {
+   "text": "Chhote bachche saamaan ke saath jaanwaron par bandhe hote.",
+   "kind": "still",
+   "frame": "frames/q99",
+   "visual": "An infant tied safely onto a baggage pony among the bundles",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a small infant wrapped in wool tied safely among bundles on the back of a baggage pony walking down a mountain path, a mother's hand on the load, close to medium shot, tender",
+   "facts": [
+    "F63"
+   ],
+   "beat": "explainer",
+   "say": "छोटे बच्चे सामान के साथ जानवरों पर बँधे होते।"
+  },
+  {
+   "text": "Aur kabhi koi jawan apne boodhe baap ko peeth par uthaaye neeche utarta dikhta.",
+   "kind": "still",
+   "frame": "frames/q100",
+   "visual": "A young hill man carrying his old father on his back down the path",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a sturdy young Kumaoni hill man carrying his frail old father, bare-headed and clean-shaven, wrapped in a brown blanket, on his back down a steep mountain path, seen from the side, other travellers behind, medium shot, devotion",
+   "facts": [
+    "F63"
+   ],
+   "beat": "reveal",
+   "say": "और कभी कोई जवान अपने बूढ़े बाप को पीठ पर उठाए नीचे उतरता दिखता।"
+  },
+  {
+   "text": "Usi raaste par, usi mausam mein, Bhotiyon ke jhund bhi utarte, aur unke jaanwaron ke gale mein ghantiyaan bajtin.",
+   "kind": "still",
+   "frame": "frames/q101",
+   "visual": "A Bhotia drove of laden sheep and goats coming down a forest road in dust, bells on their necks",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a drove of laden Bhotia sheep and goats coming down a forest road in a cloud of dust, small bells on the animals' necks, drovers in long woollen coats whistling, sunlight through pine trees, wide shot",
+   "frame2": "frames/q119",
+   "visual2": "Small brass bells on a goat's neck, dust in the sunlight",
+   "prompt2": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: close view of small brass bells hanging on the neck of a laden pack goat walking down a forest road, dust glowing in the sunlight, close shot",
+   "facts": [
+    "F63"
+   ],
+   "beat": "explainer",
+   "say": "उसी रास्ते पर, उसी मौसम में, भोटियों के झुंड भी उतरते, और उनके जानवरों के गले में घंटियाँ बजतीं।"
+  },
+  {
+   "text": "Doosri lehar kitni badi thi, iska ek hisaab Tanakpur ke ilaake se milta hai.",
+   "kind": "still",
+   "frame": "frames/q36",
+   "visual": "Women carrying heavy loads on their backs downhill",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: Kumaoni hill women carrying heavy loads in baskets on their backs with straps across their foreheads, walking downhill in single file, medium shot, determined",
+   "facts": [
+    "F44"
+   ],
+   "beat": "rehook",
+   "say": "दूसरी लहर कितनी बड़ी थी, इसका एक हिसाब टनकपुर के इलाक़े से मिलता है।"
+  },
+  {
+   "text": "Wahan sardi se pehle saadhe paanch hazaar log the, aur 1 March tak baarah hazaar se zyada.",
+   "kind": "card",
+   "card": {
+    "type": "figure",
+    "props": {
+     "num": 12812,
+     "unit": "log",
+     "sub": "Tanakpur: 5,515 se 12,812"
+    }
+   },
+   "visual": "figure card: 12,812 log (Tanakpur: 5,515 se 12,812)",
+   "facts": [
+    "F44"
+   ],
+   "beat": "reveal",
+   "say": "वहाँ सर्दी से पहले साढ़े पाँच हज़ार लोग थे, और 1 मार्च तक बारह हज़ार से ज़्यादा।"
+  },
+  {
+   "text": "Bhabar mein aap padosi gaon waalon ke saath, tehniyon aur ghaas-patton ke kachche ghar banaate.",
+   "kind": "still",
+   "frame": "frames/q37",
+   "visual": "Shelters of branches roofed with thatch in the Bhabar",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: temporary shelters of tree branches roofed with thatch and leaves in the flat Bhabar forest at the foot of the Kumaon hills in winter around 1905, cattle tethered, smoke from cooking fires, wide shot",
+   "frame2": "frames/q120",
+   "visual2": "Men tying a roof of leaves onto a branch shelter",
+   "prompt2": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: two Kumaoni men tying a roof of leaves and thatch onto a frame of branches for a winter shelter in the Bhabar forest, medium shot",
+   "facts": [
+    "F28"
+   ],
+   "beat": "explainer",
+   "say": "भाबर में आप पड़ोसी गाँव वालों के साथ, टहनियों और घास-पत्तों के कच्चे घर बनाते।"
+  },
+  {
+   "text": "Log wahan fasal ugaate, aur kai aadmi jungle mein ped kaatkar achhi mazdoori kamaate.",
+   "kind": "still",
+   "frame": "frames/q134",
+   "visual": "Hill men ploughing a green field in the Bhabar in winter",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: two Kumaoni hill men ploughing a field with bullocks at the edge of the sal forest in the Bhabar in winter sun, green crops in the next field, wide shot",
+   "frame2": "frames/q39",
+   "visual2": "Hill men sawing a felled log in the forest",
+   "prompt2": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: two Kumaoni hill men sawing a felled sal log with a long two-man saw in a forest clearing in winter, sawdust in the sunlight, medium shot",
+   "facts": [
+    "F43",
+    "F25",
+    "F46"
+   ],
+   "beat": "explainer",
+   "say": "लोग वहाँ फ़सल उगाते, और कई आदमी जंगल में पेड़ काटकर अच्छी मज़दूरी कमाते।"
+  },
+  {
+   "text": "Saal bhar ka namak, cheeni, loha aur kapda bhi isi mausam mein Bhabar ke bazaaron se aata.",
+   "kind": "still",
+   "frame": "frames/q40",
+   "visual": "A foothill winter market: salt, jaggery, iron tools, cloth",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a winter market in the foothills around 1910, hill men in woollens buying salt from sacks, lumps of jaggery, iron tools and bolts of cotton cloth at traders' stalls, medium wide shot, busy",
+   "frame2": "frames/q135",
+   "visual2": "A sack of salt and a bolt of cloth tied onto a pony for the climb home",
+   "prompt2": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: close view of a sack of salt and a bolt of cotton cloth being tied onto a hill pony at a foothill market, hands pulling the rope tight, medium close shot",
+   "facts": [
+    "F29"
+   ],
+   "beat": "explainer",
+   "say": "साल भर का नमक, चीनी, लोहा और कपड़ा भी इसी मौसम में भाबर के बाज़ारों से आता।"
+  },
+  {
+   "text": "Toh sardi aate hi, pahad ke kai gaon sach mein khaali ho jaate the.",
+   "kind": "still",
+   "frame": "frames/q41",
+   "visual": "An emptied upper village, and tiny figures far below on the path",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a wide view of an emptied hill village of stone houses at the start of winter, and far below on the mountain path a long line of tiny figures with loads walking down toward the plains, wide shot, pale light",
+   "facts": [
+    "F45",
+    "F42",
+    "F43"
+   ],
+   "beat": "payoff",
+   "say": "तो सर्दी आते ही, पहाड़ के कई गाँव सच में ख़ाली हो जाते थे।"
+  },
+  {
+   "text": "Ek baat ulti hai.",
+   "kind": "still",
+   "frame": "frames/q42",
+   "visual": "A winter village where people stayed: smoke from the roofs",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a Kumaon hill village in winter with thin smoke rising from several slate roofs, a woman carrying water, children in a courtyard, frost on the terraces, wide shot, alive",
+   "facts": [
+    "F40"
+   ],
+   "beat": "rehook",
+   "say": "एक बात उल्टी है।"
+  },
+  {
+   "text": "Is sab ke baad bhi, zile ke zyadatar log sardi mein pahad mein hi rehte the.",
+   "kind": "still",
+   "frame": "frames/q42",
+   "visual": "A winter village where people stayed: smoke from the roofs",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a Kumaon hill village in winter with thin smoke rising from several slate roofs, a woman carrying water, children in a courtyard, frost on the terraces, wide shot, alive",
+   "facts": [
+    "F40"
+   ],
+   "beat": "reveal",
+   "say": "इस सब के बाद भी, ज़िले के ज़्यादातर लोग सर्दी में पहाड़ में ही रहते थे।"
+  },
+  {
+   "text": "Na barf unhe bhaga paayi, na Bhabar unhe bula paaya.",
+   "kind": "still",
+   "frame": "frames/q43",
+   "visual": "An old woman and her husband sitting in the winter sun on their verandah",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: an old Kumaoni woman in a dark shawl and her bare-headed, clean-shaven husband in a brown blanket, sitting in the winter sun on the wooden verandah of their stone house, seen from the side, medium shot, calm",
+   "facts": [
+    "F40"
+   ],
+   "beat": "rehook",
+   "say": "न बर्फ़ उन्हें भगा पाई, न भाबर उन्हें बुला पाया।"
+  },
+  {
+   "text": "Toh jo ruk gaye, unhone bina heater ke, itni lambi sardi kaise kaati?",
+   "kind": "card",
+   "card": {
+    "type": "question",
+    "props": {
+     "text": "Jo ruk gaye, unhone sardi kaise kaati?"
+    }
+   },
+   "visual": "question card: Jo ruk gaye, unhone sardi kaise kaati?",
+   "beat": "question",
+   "opens": [
+    "L4"
+   ],
+   "say": "तो जो रुक गए, उन्होंने बिना हीटर के, इतनी लंबी सर्दी कैसे काटी?"
+  },
+  {
+   "text": "Riuni ke woh ek-do boodhe bhi unhi mein the.",
+   "kind": "still",
+   "frame": "frames/q04",
+   "visual": "The old man alone on the steps of a shut house",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a frail old Kumaoni man in his seventies with a thin white beard, a white cloth cap and a coarse grey woollen blanket around his shoulders, sitting alone on the stone steps of a shut two-storey stone house in an emptied lower-hill village in winter around 1901, every other door closed, wide shot, deep loneliness",
+   "facts": [
+    "F45"
+   ],
+   "beat": "rehook",
+   "say": "रियूनी के वो एक-दो बूढ़े भी उन्हीं में थे।"
+  },
+  {
+   "text": "Iska pehla jawab ek aisi jagah mein hai, jo aaj bhi pahad ke kai purane gharon mein dikhti hai.",
+   "kind": "still",
+   "frame": "frames/q44",
+   "visual": "The dark low doorway of a ground-floor cattle room in an old stone house",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: the dark low doorway of the ground-floor cattle room of an old two-storey Kumaon stone house, worn wooden door frame, straw on the threshold, slate roof above, medium shot, quiet",
+   "frame2": "frames/q85",
+   "visual2": "A two-storey stone house at dusk, a dark low doorway below, lamplight upstairs",
+   "prompt2": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a traditional two-storey Kumaon hill house with thick dry-stone walls, a grey slate roof and a carved wooden verandah along the upper floor at dusk in winter around 1901, the low dark doorway of the ground floor half open, warm lamplight in the small upper window, frost on the courtyard, medium wide shot, a quiet secret",
+   "facts": [
+    "F55"
+   ],
+   "beat": "rehook",
+   "say": "इसका पहला जवाब एक ऐसी जगह में है, जो आज भी पहाड़ के कई पुराने घरों में दिखती है।"
+  },
+  {
+   "text": "Us jagah tak chalne se pehle, bas ek chhoti si baat.",
+   "kind": "card",
+   "card": {
+    "type": "title",
+    "props": {
+     "kicker": "Jad Tak",
+     "title": "Har kahani, uski jad tak"
+    }
+   },
+   "visual": "title card: Har kahani, uski jad tak",
+   "beat": "handoff",
+   "say": "उस जगह तक चलने से पहले, बस एक छोटी सी बात।"
+  },
+  {
+   "text": "Jad Tak par hum har kahani ko uski jad tak le jaate hain.",
+   "kind": "still",
+   "frame": "frames/q26",
+   "visual": "Lower Kumaon hills in winter: terraces, haze, no snow",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: the lower Kumaon hills in winter: terraced slopes, oak and pine forest, a stone village on a spur, soft haze in the valleys, no snow, wide shot, mild winter light",
+   "beat": "setup",
+   "say": "जड़ तक पर हम हर कहानी को उसकी जड़ तक ले जाते हैं।"
+  },
+  {
+   "text": "Agar yeh safar aapko achha lag raha hai, toh channel ko subscribe kar lijiye.",
+   "kind": "card",
+   "card": {
+    "type": "title",
+    "props": {
+     "kicker": "Jad Tak",
+     "title": "Subscribe kijiye",
+     "sub": "Har kahani, uski jad tak"
+    }
+   },
+   "visual": "title card: Subscribe kijiye",
+   "beat": "midroll",
+   "say": "अगर ये सफ़र आपको अच्छा लग रहा है, तो चैनल को सब्सक्राइब कर लीजिए।"
+  },
+  {
+   "text": "Woh jagah thi, ghar ki neeche wali manzil, jise goth kehte the.",
+   "kind": "card",
+   "card": {
+    "type": "define",
+    "props": {
+     "word": "Goth",
+     "meaning": "Ghar ki neeche wali manzil, jahan jaanwar rehte the"
+    }
+   },
+   "visual": "define card: Goth",
+   "facts": [
+    "F4"
+   ],
+   "beat": "reveal",
+   "say": "वो जगह थी, घर की नीचे वाली मंज़िल, जिसे गोठ कहते थे।"
+  },
+  {
+   "text": "Kumaon ke ghar aam taur par do manzil ke hote, patthar ki deewarein aur slate ki chhat.",
+   "kind": "still",
+   "frame": "frames/q45",
+   "visual": "A two-storey Kumaon stone house: slate roof, wooden verandah upstairs",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a traditional two-storey Kumaon hill house with thick dry-stone walls, a grey slate roof and a carved wooden verandah along the upper floor around 1901, a low dark doorway to the cattle room at ground level, an outside stone staircase to the upper floor, a paved courtyard, clear winter morning light, medium wide shot",
+   "facts": [
+    "F3",
+    "F5"
+   ],
+   "beat": "explainer",
+   "say": "कुमाऊँ के घर आम तौर पर दो मंज़िल के होते, पत्थर की दीवारें और स्लेट की छत।"
+  },
+  {
+   "text": "Parivaar upar sota, aur neeche goth mein gaayein aur bail rehte.",
+   "kind": "still",
+   "frame": "frames/q46",
+   "visual": "The goth below: cows and a bullock on straw, light between the planks above",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: the low dark stone ground-floor cattle room of a Kumaon hill house at night, two small hill cows and a bullock lying on straw, their breath visible in the cold air, wooden ceiling planks above with a thin line of amber light from the family room, medium shot",
+   "facts": [
+    "F4",
+    "F5"
+   ],
+   "beat": "reveal",
+   "say": "परिवार ऊपर सोता, और नीचे गोठ में गायें और बैल रहते।"
+  },
+  {
+   "text": "Garhwal mein, kehte hain, ek angrez Commissioner ne is rivaaj par rok laga di thi.",
+   "kind": "still",
+   "frame": "frames/q85",
+   "visual": "A two-storey stone house at dusk, a dark low doorway below, lamplight upstairs",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a traditional two-storey Kumaon hill house with thick dry-stone walls, a grey slate roof and a carved wooden verandah along the upper floor at dusk in winter around 1901, the low dark doorway of the ground floor half open, warm lamplight in the small upper window, frost on the courtyard, medium wide shot, a quiet secret",
+   "facts": [
+    "F64"
+   ],
+   "beat": "reveal",
+   "say": "गढ़वाल में, कहते हैं, एक अंग्रेज़ कमिश्नर ने इस रिवाज पर रोक लगा दी थी।"
+  },
+  {
+   "text": "1910 tak wahan zyadatar gaon mein gaushala ghar se alag ban chuki thi.",
+   "kind": "still",
+   "frame": "frames/q104",
+   "visual": "A separate cowshed built beside a stone house",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a small separate stone cowshed with a slate roof built beside a two-storey Garhwal stone house around 1910, cattle inside the shed, the house's ground floor used for storage, medium wide shot",
+   "frame2": "frames/q136",
+   "visual2": "The doorway of a separate cowshed, cattle inside, the house beyond",
+   "prompt2": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: the open doorway of a small separate stone cowshed with cattle inside on straw, a two-storey Garhwal stone house beyond it across a paved courtyard, around 1910, medium shot",
+   "facts": [
+    "F64"
+   ],
+   "beat": "explainer",
+   "say": "1910 तक वहाँ ज़्यादातर गाँवों में गौशाला घर से अलग बन चुकी थी।"
+  },
+  {
+   "text": "Par 2022 ki ek study, Garhwal ke purane gharon ke baare mein ek baat likhti hai.",
+   "kind": "still",
+   "frame": "frames/q88",
+   "visual": "A tall old stone-and-timber Garhwal house in winter, smoke from the roof",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a tall old stone-and-timber Garhwal village house in winter, thin smoke rising from the slate roof, a low dark ground-floor doorway, frost on the courtyard, snow on the ridge behind, no people, wide shot, enduring",
+   "frame2": "frames/q137",
+   "visual2": "Old Garhwal village rooftops in winter today, smoke rising",
+   "prompt2": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: present day, the slate rooftops of an old Garhwal hill village in winter seen from above, thin smoke rising from a few houses, snow on the ridge behind, wide shot",
+   "facts": [
+    "F55"
+   ],
+   "beat": "rehook",
+   "say": "पर 2022 की एक स्टडी, गढ़वाल के पुराने घरों के बारे में एक बात लिखती है।"
+  },
+  {
+   "text": "Garmiyon mein jaanwar baahar rehte hain, par sardi aate hi goth ke andar aa jaate hain.",
+   "kind": "still",
+   "frame": "frames/q47",
+   "visual": "Today: a villager leading two cows into the ground floor of an old house at dusk",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: present day: a Garhwali villager in a woollen jacket leading two cows into the low ground-floor doorway of an old stone-and-timber house at dusk in winter, frost on the courtyard, medium shot",
+   "facts": [
+    "F55"
+   ],
+   "beat": "reveal",
+   "say": "गर्मियों में जानवर बाहर रहते हैं, पर सर्दी आते ही गोठ के अंदर आ जाते हैं।"
+  },
+  {
+   "text": "Aur sardi mein kai ghar khaana bhi neeche hi pakaate hain, taaki upar ki manzil garam rahe.",
+   "kind": "still",
+   "frame": "frames/q48",
+   "visual": "A small cooking fire on the earthen floor beside the cattle",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a small cooking fire on the earthen floor of a dim ground-floor room of a stone house, a pot on three stones, cattle resting nearby, smoke rising to the wooden plank ceiling, medium shot, warm",
+   "facts": [
+    "F55"
+   ],
+   "beat": "reveal",
+   "say": "और सर्दी में कई घर खाना भी नीचे ही पकाते हैं, ताकि ऊपर की मंज़िल गरम रहे।"
+  },
+  {
+   "text": "Jis rivaaj ko angrez afsar band karwana chahte the, woh aaj bhi kai pahadi gharon mein zinda hai.",
+   "kind": "still",
+   "frame": "frames/q49",
+   "visual": "The family resting upstairs under thick woollen blankets, warm light through the floor planks",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: inside the low upper room of an old Kumaon stone house on a winter night, wooden ceiling beams, small shuttered window, a hill family resting close together under thick dark woollen blankets on a wooden plank floor, warm firelight from the ground floor showing through gaps in the planks, medium wide shot",
+   "frame2": "frames/q121",
+   "visual2": "Today: cattle inside the ground floor of an old hill house, a small cooking fire beside them",
+   "prompt2": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: present day, the dim ground floor of an old Garhwal stone house in winter, two cows inside on straw, a woman tending a small cooking fire in a corner, smoke rising to the wooden ceiling, medium shot, real and quiet",
+   "facts": [
+    "F55",
+    "F64"
+   ],
+   "beat": "payoff",
+   "say": "जिस रिवाज को अंग्रेज़ अफ़सर बंद करवाना चाहते थे, वो आज भी कई पहाड़ी घरों में ज़िंदा है।"
+  },
+  {
+   "text": "Garmi ka doosra zariya bhi, ghar ke andar hi tha.",
+   "kind": "still",
+   "frame": "frames/q146",
+   "visual": "A shut stone house at night, warm light under the door",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a shut two-storey Kumaon stone house at night in deep winter, warm firelight showing under the wooden door and through the cracks of a small shutter, frost on the steps, medium shot, quiet",
+   "facts": [
+    "F56"
+   ],
+   "beat": "rehook",
+   "say": "गर्मी का दूसरा ज़रिया भी, घर के अंदर ही था।"
+  },
+  {
+   "text": "1850 mein ek angrez doctor ko Garhwal mein ek bimari ki jaanch ke liye bheja gaya.",
+   "kind": "still",
+   "frame": "frames/q51",
+   "visual": "An English doctor walking up a mountain path with a porter",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: an English doctor of 1850 in a dark frock coat and a wide hat, seen from behind, walking up a steep Garhwal mountain path in 1850 behind a hill porter carrying a wooden medicine chest, wide shot",
+   "frame2": "frames/q122",
+   "visual2": "The English doctor arriving at a small Garhwal village of low stone houses",
+   "prompt2": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: an English doctor of 1850 in a dark frock coat and a wide hat, seen from behind, arriving at a small Garhwal village of low stone houses in 1850, villagers watching from low doorways, wide shot",
+   "facts": [
+    "F56"
+   ],
+   "beat": "setup",
+   "say": "1850 में एक अंग्रेज़ डॉक्टर को गढ़वाल में एक बीमारी की जाँच के लिए भेजा गया।"
+  },
+  {
+   "text": "Usne likha ki log neechi chhat ke band gharon mein, thand se bachne ke liye sat kar rehte hain.",
+   "kind": "still",
+   "frame": "frames/q52",
+   "visual": "A low dark room with people huddled close together",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a low, dark, smoky room of a Garhwal village house in 1850, several people huddled close together for warmth, a small window letting in thin light, faces half in shadow, medium shot",
+   "frame2": "frames/q138",
+   "visual2": "Children asleep between their parents under one blanket in a low room",
+   "prompt2": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: two small children asleep between their parents under one thick woollen blanket in a low dark room of a Garhwal village house in 1850, a small window with thin light, medium close shot, tender",
+   "facts": [
+    "F56"
+   ],
+   "beat": "reveal",
+   "say": "उसने लिखा कि लोग नीची छत के बंद घरों में, ठंड से बचने के लिए सटकर रहते हैं।"
+  },
+  {
+   "text": "Odhne ke liye kambal the, aur unke sabse bade bunkar wahi Bhotia the, jinhe humne abhi pahad se utarte dekha.",
+   "kind": "still",
+   "frame": "frames/q123",
+   "visual": "A stack of finished thick woollen blankets at a camp",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a stack of finished thick grey-brown woollen blankets beside a simple loom at a Bhotia camp, a ball of wool and a spindle on top, medium close shot",
+   "frame2": "frames/q54",
+   "visual2": "The Bhotia trader spinning wool as he walks behind his pack sheep",
+   "prompt2": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a Bhotia trader of the Kumaon Himalaya with a weathered face and a short dark moustache, in a long coarse grey-brown woollen coat, woollen trousers and a round woollen cap, walking on a mountain path behind a line of pack sheep and goats, spinning wool on a hand spindle as he walks, medium shot, steady rhythm",
+   "facts": [
+    "F15"
+   ],
+   "beat": "setup",
+   "say": "ओढ़ने के लिए कंबल थे, और उनके सबसे बड़े बुनकर वही भोटिया थे, जिन्हें हमने अभी पहाड़ से उतरते देखा।"
+  },
+  {
+   "text": "Bhotia jaanwar haankta ho ya bhedein charata, uske haath mein takli hamesha ghoomti rehti.",
+   "kind": "still",
+   "frame": "frames/q139",
+   "visual": "A shepherd on a high meadow with his flock, spindle turning",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a Bhotia trader of the Kumaon Himalaya with a weathered face and a short dark moustache, in a long coarse grey-brown woollen coat, woollen trousers and a round woollen cap, standing on a high meadow with his flock of sheep around him, spinning wool on a hand spindle, snow peaks behind, wide shot",
+   "frame2": "frames/q55",
+   "visual2": "A hand spindle turning, wool drawn from a bundle",
+   "prompt2": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: close view of weathered hands turning a wooden hand spindle, coarse grey wool drawn out from a bundle under the arm, close shot",
+   "facts": [
+    "F16"
+   ],
+   "beat": "reveal",
+   "say": "भोटिया जानवर हाँकता हो या भेड़ें चराता, उसके हाथ में तकली हमेशा घूमती रहती।"
+  },
+  {
+   "text": "Subah kareeb nau baje tak din ka safar khatam ho jaata, aur phir woh baaki din karghe par bunta.",
+   "kind": "still",
+   "frame": "frames/q56",
+   "visual": "The Bhotia trader weaving a thick blanket at a simple loom by his tent",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a Bhotia trader of the Kumaon Himalaya with a weathered face and a short dark moustache, in a long coarse grey-brown woollen coat, woollen trousers and a round woollen cap, sitting at a simple wooden loom outside a small tent on a mountain meadow in the late morning, weaving a thick grey-brown woollen blanket, pack sheep resting, medium shot",
+   "frame2": "frames/q140",
+   "visual2": "A hand passing the shuttle through coarse wool on a simple loom",
+   "prompt2": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: close view of a weathered hand passing a wooden shuttle through coarse grey-brown wool on a simple loom, close shot",
+   "facts": [
+    "F16"
+   ],
+   "beat": "explainer",
+   "say": "सुबह क़रीब नौ बजे तक दिन का सफ़र ख़त्म हो जाता, और फिर वो बाक़ी दिन करघे पर बुनता।"
+  },
+  {
+   "text": "Deron mein ruki auratein bhi din bhar bunti thin.",
+   "kind": "still",
+   "frame": "frames/q103",
+   "visual": "Bhotia women weaving and spinning at a winter camp",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: Bhotia women of the Kumaon Himalaya in long dark woollen robes, silver ornaments and head cloths weaving on simple looms and spinning wool outside tents at a winter camp by a river, children beside them, flocks resting, afternoon light, medium shot",
+   "facts": [
+    "F17"
+   ],
+   "beat": "explainer",
+   "say": "डेरों में रुकी औरतें भी दिन भर बुनती थीं।"
+  },
+  {
+   "text": "Zile ke har chhe kambal bunkaron mein se paanch auratein thin.",
+   "kind": "card",
+   "card": {
+    "type": "figure",
+    "props": {
+     "num": 2412,
+     "unit": "auratein",
+     "sub": "2,870 kambal bunkaron mein se, Almora zila"
+    }
+   },
+   "visual": "figure card: 2,412 auratein (2,870 kambal bunkaron mein se, Almora zila)",
+   "facts": [
+    "F17"
+   ],
+   "beat": "reveal",
+   "say": "ज़िले के हर छह कंबल बुनकरों में से पाँच औरतें थीं।"
+  },
+  {
+   "text": "Razai bhi hoti thi.",
+   "kind": "still",
+   "frame": "frames/q107",
+   "visual": "A thick quilt with simple stitching folded on a wooden chest",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: close view of a thick cotton-filled quilt with simple running stitches, folded on an old carved wooden chest in a dim stone room, warm side light, close shot",
+   "facts": [
+    "F66"
+   ],
+   "beat": "reveal",
+   "say": "रज़ाई भी होती थी।"
+  },
+  {
+   "text": "1905 mein Oakley ne likha ki sardi mein purohit ko daan mein razai milti thi.",
+   "kind": "still",
+   "frame": "frames/q106",
+   "visual": "A householder giving the family priest a folded quilt and a blanket",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a Kumaoni householder handing a folded cotton quilt and a woollen blanket to a clean-shaven, bare-headed elderly family priest in a white dhoti and an off-white shawl in a stone courtyard on a winter morning around 1905, medium shot, respectful",
+   "frame2": "frames/q124",
+   "visual2": "An elderly priest's hands receiving a folded quilt",
+   "prompt2": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: close view of an elderly priest's hands receiving a folded cotton quilt from a householder's hands, a stone courtyard behind, winter light, close shot",
+   "facts": [
+    "F66"
+   ],
+   "beat": "explainer",
+   "say": "1905 में ओकली ने लिखा कि सर्दी में पुरोहित को दान में रज़ाई मिलती थी।"
+  },
+  {
+   "text": "Khaane mein roz mandua hota, ek mota bhoora anaaj, aur saath mein bhat ya gahat ki daal.",
+   "kind": "still",
+   "frame": "frames/q59",
+   "visual": "A plain meal: dark finger-millet rotis and thick dal",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a simple meal on a brass plate in a Kumaon hill kitchen, dark brown finger millet rotis, a bowl of thick dark lentil soup, a little ghee, beside a clay hearth with glowing embers, close shot, warm",
+   "frame2": "frames/q141",
+   "visual2": "A pot of dark gahat dal on a clay hearth",
+   "prompt2": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: close view of a small brass pot of thick dark gahat dal simmering on a clay hearth with glowing embers, close shot, warm",
+   "facts": [
+    "F10",
+    "F11"
+   ],
+   "beat": "explainer",
+   "say": "खाने में रोज़ मंडुआ होता, एक मोटा भूरा अनाज, और साथ में भट या गहत की दाल।"
+  },
+  {
+   "text": "Aise, bina kisi heater ke, pahad ki lambi sardi kat jaati thi.",
+   "kind": "still",
+   "frame": "frames/q105",
+   "visual": "A stone house at night in winter, smoke rising, a warm window",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a lone Kumaon stone house at night in deep winter, thin smoke rising from the slate roof, a warm amber glow in the small window, snow on the terraces around, wide shot, quiet endurance",
+   "facts": [
+    "F55",
+    "F56",
+    "F15"
+   ],
+   "beat": "payoff",
+   "closes": [
+    "L4"
+   ],
+   "say": "ऐसे, बिना किसी हीटर के, पहाड़ की लंबी सर्दी कट जाती थी।"
+  },
+  {
+   "text": "Par usi doctor ne likha, yeh mota anaaj itni thandi, seeli jagah ke liye kaafi nahi tha.",
+   "kind": "still",
+   "frame": "frames/q53",
+   "visual": "The doctor writing notes by an oil lamp at night",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: an English doctor of 1850 in a dark frock coat and a wide hat, seen from behind, writing notes by an oil lamp at a camp table at night, a sheet of paper and an inkpot, medium close shot",
+   "frame2": "frames/q142",
+   "visual2": "A bowl of dark millet porridge on a plank floor",
+   "prompt2": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: close view of a plain bowl of dark finger-millet porridge on a wooden plank floor beside a clay hearth, dim light, close shot",
+   "facts": [
+    "F59"
+   ],
+   "beat": "rehook",
+   "say": "पर उसी डॉक्टर ने लिखा, ये मोटा अनाज इतनी ठंडी, सीली जगह के लिए काफ़ी नहीं था।"
+  },
+  {
+   "text": "Yeh khaana bhi, baarish ke bharose tha.",
+   "kind": "still",
+   "frame": "frames/q10",
+   "visual": "Dry hill terraces under a heavy grey sky, bare soil",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: steep Kumaon hill terraces in early winter under a heavy grey overcast sky, the soil dry and bare where the wheat should have come up, wide shot, anxious stillness",
+   "facts": [
+    "F47",
+    "F51"
+   ],
+   "beat": "rehook",
+   "say": "ये खाना भी, बारिश के भरोसे था।"
+  },
+  {
+   "text": "Pahad mein gehun October mein boya jaata, aur April mein kat-ta, yaani poori sardi khet mein rehta.",
+   "kind": "still",
+   "chapter": "Jab baarish nahi aayi",
+   "frame": "frames/q61",
+   "visual": "Young wheat in rows on a hill terrace in early winter",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: rows of young green wheat on a Kumaon hill terrace in early winter, a stone wall at the edge, cool light, wide shot",
+   "frame2": "frames/q143",
+   "visual2": "The same terrace in April: ripe wheat, a sickle at the edge",
+   "prompt2": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a Kumaon hill terrace of ripe golden wheat in April, a sickle resting on the stone wall at the edge, clear light, wide shot",
+   "facts": [
+    "F51"
+   ],
+   "beat": "explainer",
+   "say": "पहाड़ में गेहूँ अक्टूबर में बोया जाता, और अप्रैल में कटता, यानी पूरी सर्दी खेत में रहता।"
+  },
+  {
+   "text": "Use sardi ki baarish aur barf chahiye thi.",
+   "kind": "still",
+   "frame": "frames/q62",
+   "visual": "Light snow over green wheat seedlings",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a light layer of snow over green wheat seedlings on a hill terrace, the green tips showing through, soft morning light, close to medium shot",
+   "facts": [
+    "F48",
+    "F37"
+   ],
+   "beat": "explainer",
+   "say": "उसे सर्दी की बारिश और बर्फ़ चाहिए थी।"
+  },
+  {
+   "text": "1907 mein woh nahi aayi.",
+   "kind": "card",
+   "card": {
+    "type": "date",
+    "props": {
+     "big": "1907",
+     "sub": "Almora zila"
+    }
+   },
+   "visual": "date card: 1907",
+   "facts": [
+    "F47"
+   ],
+   "beat": "stamp",
+   "say": "1907 में वो नहीं आई।"
+  },
+  {
+   "text": "Monsoon pehle hi der se aakar jaldi chala gaya tha, aur dhaan aur mote anaaj ki fasal kharab ho chuki thi.",
+   "kind": "still",
+   "frame": "frames/q63",
+   "visual": "A thin, stunted rice and millet crop under a hard sky",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a thin, patchy, stunted rice and millet crop on Kumaon hill terraces under a hard pale sky in the autumn of 1907, bare patches of dry earth, wide shot, worry",
+   "frame2": "frames/q126",
+   "visual2": "A nearly empty grain basket in a dim room in the autumn of 1907",
+   "prompt2": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a nearly empty woven grain basket in a dim stone storeroom in the autumn of 1907, a few grains at the bottom, an empty brass measure beside it, close to medium shot, worry",
+   "facts": [
+    "F47",
+    "F49"
+   ],
+   "beat": "setup",
+   "say": "मानसून पहले ही देर से आकर जल्दी चला गया था, और धान और मोटे अनाज की फ़सल ख़राब हो चुकी थी।"
+  },
+  {
+   "text": "Ab gehun bhi zameen se nahi nikla.",
+   "kind": "still",
+   "frame": "frames/q64",
+   "visual": "A hand crumbling dry soil on a bare terrace",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: close view of a farmer's hand crumbling dry, cracked soil on a bare hill terrace where nothing has sprouted, close shot",
+   "facts": [
+    "F47"
+   ],
+   "beat": "setup",
+   "say": "अब गेहूँ भी ज़मीन से नहीं निकला।"
+  },
+  {
+   "text": "Aasmaan aksar baadalon se ghira rehta, par baarish nahi hoti, aur log himmat haarne lage.",
+   "kind": "still",
+   "frame": "frames/q65",
+   "visual": "A farmer at the edge of his field looking up at grey clouds",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a Kumaoni farmer standing at the edge of his bare terraced field looking up at heavy grey clouds that bring no rain, his face turned away, wide shot, anxious",
+   "frame2": "frames/q144",
+   "visual2": "Heavy grey clouds over a dry ridge, no rain falling",
+   "prompt2": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: heavy grey clouds over a dry Kumaon ridge and bare brown terraces, no rain falling, a single bare tree, wide shot, waiting",
+   "facts": [
+    "F47"
+   ],
+   "beat": "escalation",
+   "say": "आसमान अक्सर बादलों से घिरा रहता, पर बारिश नहीं होती, और लोग हिम्मत हारने लगे।"
+  },
+  {
+   "text": "Phir 1908 ki January ke doosre hafte, poore zile mein baarish hui, aur kahin barf giri.",
+   "kind": "still",
+   "frame": "frames/q66",
+   "visual": "Rain over the terraces, snow dusting the higher ridge",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: rain falling over Kumaon hill terraces in January, a fresh dusting of snow on the higher ridge, villagers watching from a doorway, wide shot, relief",
+   "frame2": "frames/q127",
+   "visual2": "Raindrops and wet snowflakes falling on dark terrace soil",
+   "prompt2": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: close view of raindrops and wet snowflakes falling on dark terrace soil, a few drops caught on a stone wall, close shot, relief",
+   "facts": [
+    "F48"
+   ],
+   "beat": "rehook",
+   "say": "फिर 1908 की जनवरी के दूसरे हफ़्ते, पूरे ज़िले में बारिश हुई, और कहीं बर्फ़ गिरी।"
+  },
+  {
+   "text": "Do mahine se zameen mein soya beej, ab jaakar phoota.",
+   "kind": "still",
+   "frame": "frames/q67",
+   "visual": "Thin green wheat shoots breaking through damp soil",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: close view of thin green wheat shoots breaking through dark damp soil on a hill terrace after rain, drops of water on the leaves, close shot, fragile hope",
+   "facts": [
+    "F48"
+   ],
+   "beat": "reveal",
+   "say": "दो महीने से ज़मीन में सोया बीज, अब जाकर फूटा।"
+  },
+  {
+   "text": "Sarkari kitaab ke shabdon mein, har jagah ummeed laut aayi.",
+   "kind": "still",
+   "frame": "frames/q68",
+   "visual": "Villagers working again in green fields in the winter sun",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: Kumaoni villagers working again on green terraced fields in bright winter sun, women weeding, a man with a hoe, smiles, wide shot",
+   "facts": [
+    "F48"
+   ],
+   "beat": "payoff",
+   "say": "सरकारी किताब के शब्दों में, हर जगह उम्मीद लौट आई।"
+  },
+  {
+   "text": "Lekin February aur March sookhe nikle, aur nayi naazuk fasal khet mein hi sookh gayi.",
+   "kind": "still",
+   "frame": "frames/q69",
+   "visual": "Withered young wheat on dry, cracked terraces in March",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: withered, yellowed young wheat on dry cracked hill terraces under a harsh March sun, wide shot, loss",
+   "facts": [
+    "F49"
+   ],
+   "beat": "reveal",
+   "say": "लेकिन फ़रवरी और मार्च सूखे निकले, और नई नाज़ुक फ़सल खेत में ही सूख गई।"
+  },
+  {
+   "text": "Sarkar ne anaaj udhaar par dene ka intezaam kiya, par upar gaon tak nahi.",
+   "kind": "still",
+   "frame": "frames/q70",
+   "visual": "Sacks of grain at a dusty depot at the foot of the hills",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: sacks of grain stacked under a tin-roofed shed at a dusty market town at the foot of the Kumaon hills in the spring of 1908, a clerk with a ledger, medium wide shot, weary",
+   "facts": [
+    "F50",
+    "F65"
+   ],
+   "beat": "explainer",
+   "say": "सरकार ने अनाज उधार पर देने का इंतज़ाम किया, पर ऊपर गाँवों तक नहीं।"
+  },
+  {
+   "text": "Use pahadon ke neeche, Ramnagar, Haldwani aur Tanakpur mein rakha gaya.",
+   "kind": "map",
+   "card": {
+    "type": "map",
+    "props": {
+     "places": [
+      [
+       79.13,
+       29.39,
+       "Ramnagar"
+      ],
+      [
+       79.52,
+       29.22,
+       "Haldwani"
+      ],
+      [
+       80.11,
+       29.07,
+       "Tanakpur"
+      ],
+      [
+       79.66,
+       29.6,
+       "Almora"
+      ]
+     ],
+     "focus": [
+      79.6,
+      29.25
+     ],
+     "zoom": [
+      1,
+      1.3
+     ],
+     "bbox": [
+      78.9,
+      28.8,
+      80.6,
+      30.0
+     ]
+    }
+   },
+   "visual": "map card: Ramnagar · Haldwani · Tanakpur · Almora",
+   "facts": [
+    "F50"
+   ],
+   "beat": "explainer",
+   "say": "उसे पहाड़ों के नीचे, रामनगर, हल्द्वानी और टनकपुर में रखा गया।"
+  },
+  {
+   "text": "Afsaron ne socha, jo sach mein bhookha hoga, wahi garmi mein itni door tak utrega.",
+   "kind": "still",
+   "frame": "frames/q71",
+   "visual": "Tired hill men walking down a dusty road in the heat with empty sacks",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: tired Kumaoni hill men walking down a dusty hill road in the heat with empty sacks over their shoulders, heat haze, wide shot, exhaustion",
+   "facts": [
+    "F50"
+   ],
+   "beat": "reveal",
+   "say": "अफ़सरों ने सोचा, जो सच में भूखा होगा, वही गर्मी में इतनी दूर तक उतरेगा।"
+  },
+  {
+   "text": "Yaani udhaar ka anaaj bhi tabhi milta, jab aap garmi mein pahad se utarkar apni bhookh saabit karte.",
+   "kind": "still",
+   "frame": "frames/q72",
+   "visual": "Bare dusty feet on a hot stony path",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: close view of bare dusty feet and worn leather sandals walking on a hot stony mountain path, heat haze, close shot",
+   "frame2": "frames/q128",
+   "visual2": "A queue of tired hill men with folded papers outside a grain shed in the heat",
+   "prompt2": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a long queue of tired Kumaoni hill men holding folded grain orders outside a tin-roofed grain shed at the foot of the hills in the heat of 1908, medium wide shot, weary",
+   "facts": [
+    "F50",
+    "F65"
+   ],
+   "beat": "payoff",
+   "say": "यानी उधार का अनाज भी तभी मिलता, जब आप गर्मी में पहाड़ से उतरकर अपनी भूख साबित करते।"
+  },
+  {
+   "text": "Garhwal mein fasal aane se pehle ke mahino ke liye ek kahawat thi.",
+   "kind": "still",
+   "frame": "frames/q73",
+   "visual": "A peach tree in pink blossom beside a stone house",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a peach tree in pink blossom beside a Kumaon stone house in March, thin late winter light, wide shot, beauty with unease",
+   "facts": [
+    "F13"
+   ],
+   "beat": "setup",
+   "say": "गढ़वाल में फ़सल आने से पहले के महीनों के लिए एक कहावत थी।"
+  },
+  {
+   "text": "Jab aaru ke ped par phool aate hain, tab bhookh ghoomti hai.",
+   "kind": "still",
+   "frame": "frames/q74",
+   "visual": "An empty grain basket upturned at a doorway, petals on the ground",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: an empty woven grain basket upturned at the doorway of a stone house, pink peach petals scattered on the ground, medium close shot, quiet",
+   "facts": [
+    "F13"
+   ],
+   "beat": "reveal",
+   "say": "जब आड़ू के पेड़ पर फूल आते हैं, तब भूख घूमती है।"
+  },
+  {
+   "text": "Aisi sardi pehle bhi aayi thi, 1889 mein.",
+   "kind": "card",
+   "card": {
+    "type": "date",
+    "props": {
+     "big": "1889",
+     "sub": "Sardi ki baarish nahi aayi"
+    }
+   },
+   "visual": "date card: 1889",
+   "facts": [
+    "F37"
+   ],
+   "beat": "stamp",
+   "say": "ऐसी सर्दी पहले भी आई थी, 1889 में।"
+  },
+  {
+   "text": "Tab neeche ke Kumaon ke kuch parivaaron ke paas Bhabar mein khet nahi the.",
+   "kind": "still",
+   "frame": "frames/q91",
+   "visual": "A hill family at the edge of their bare winter terrace, watching others go down toward the plains",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a Kumaoni hill family standing at the edge of their bare winter terrace around 1889, watching a line of other families with cattle going down the path toward the plains far below, medium wide shot, left behind",
+   "facts": [
+    "F37"
+   ],
+   "beat": "setup",
+   "say": "तब नीचे के कुमाऊँ के कुछ परिवारों के पास भाबर में खेत नहीं थे।"
+  },
+  {
+   "text": "Us sardi, unke paas paisa toh tha, par khaana nahi.",
+   "kind": "still",
+   "frame": "frames/q129",
+   "visual": "Silver coins in an open palm over an empty brass plate",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: close view of a few silver rupee coins in an open palm held over an empty brass plate, dim light, close shot, helpless",
+   "facts": [
+    "F37"
+   ],
+   "beat": "reveal",
+   "say": "उस सर्दी, उनके पास पैसा तो था, पर खाना नहीं।"
+  },
+  {
+   "text": "Yaani Riuni jaison ke liye, neeche utarna sirf thand se bachna nahi, bhookh se bachna bhi tha.",
+   "kind": "still",
+   "frame": "frames/q27",
+   "visual": "The hills falling away to the flat forested Bhabar plain",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a wide view from the last ridge of the Kumaon hills down to the flat forested Bhabar plain at their foot, morning haze over the forest, a path winding down, wide shot",
+   "frame2": "frames/q38",
+   "visual2": "Cattle grazing green grass in the Bhabar, the hills behind",
+   "prompt2": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: hill cattle grazing on green grass in the Bhabar in winter, the blue Kumaon hills rising behind, warm sun, wide shot",
+   "facts": [
+    "F37",
+    "F43",
+    "F61",
+    "F27"
+   ],
+   "beat": "payoff",
+   "say": "यानी रियूनी जैसों के लिए, नीचे उतरना सिर्फ़ ठंड से बचना नहीं, भूख से बचना भी था।"
+  },
+  {
+   "text": "Toh sardi aate hi pahad ke gaon kahan chale jaate the?",
+   "kind": "still",
+   "frame": "frames/q41",
+   "visual": "An emptied upper village, and tiny figures far below on the path",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a wide view of an emptied hill village of stone houses at the start of winter, and far below on the mountain path a long line of tiny figures with loads walking down toward the plains, wide shot, pale light",
+   "beat": "question",
+   "say": "तो सर्दी आते ही पहाड़ के गाँव कहाँ चले जाते थे?"
+  },
+  {
+   "text": "Oonche gaon, Tibet ki seema se neeche, deron mein.",
+   "kind": "still",
+   "frame": "frames/q18",
+   "visual": "A winter camp: Bhotia women and children with their flocks by a river",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: Bhotia women of the Kumaon Himalaya in long dark woollen robes, silver ornaments and head cloths and children sitting outside tents and low stone shelters at a winter camp beside a wide river in a lower valley around 1905, flocks of sheep and goats, smoke from cooking fires, wide shot",
+   "facts": [
+    "F42"
+   ],
+   "beat": "payoff",
+   "say": "ऊँचे गाँव, तिब्बत की सीमा से नीचे, डेरों में।"
+  },
+  {
+   "text": "Jo ruk gaye, woh goth ke upar, haath ki buni oon odhkar, ek-doosre se sat kar.",
+   "kind": "still",
+   "frame": "frames/q50",
+   "visual": "A family sleeping huddled close together under blankets",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a Kumaoni family sleeping huddled close together on a floor under coarse woollen blankets in a low-ceilinged room on a winter night, a child between the parents, dim warm light, medium shot, tender",
+   "facts": [
+    "F4",
+    "F15",
+    "F56"
+   ],
+   "beat": "payoff",
+   "say": "जो रुक गए, वो गोठ के ऊपर, हाथ की बुनी ऊन ओढ़कर, एक-दूसरे से सटकर।"
+  },
+  {
+   "text": "Aur neeche ke gaon, Bhabar ke garam jungal mein, apni fasal ke paas.",
+   "kind": "still",
+   "frame": "frames/q37",
+   "visual": "Shelters of branches roofed with thatch in the Bhabar",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: temporary shelters of tree branches roofed with thatch and leaves in the flat Bhabar forest at the foot of the Kumaon hills in winter around 1905, cattle tethered, smoke from cooking fires, wide shot",
+   "facts": [
+    "F43",
+    "F61",
+    "F27"
+   ],
+   "beat": "payoff",
+   "closes": [
+    "L0"
+   ],
+   "say": "और नीचे के गाँव, भाबर के गरम जंगल में, अपनी फ़सल के पास।"
+  },
+  {
+   "text": "Aaj Uttarakhand ke kai gaon phir khaali hain.",
+   "kind": "still",
+   "frame": "frames/q78",
+   "visual": "An empty Kumaon village today: old stone houses, broken doors, weeds",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: an abandoned Kumaon hill village in the present day, old two-storey stone houses with slate roofs, wooden doors broken, weeds and young trees growing through the courtyards, the dark low doorway of a ground-floor cattle room, no people, overcast light, wide shot, melancholy",
+   "facts": [
+    "F38"
+   ],
+   "beat": "callback",
+   "say": "आज उत्तराखंड के कई गाँव फिर ख़ाली हैं।"
+  },
+  {
+   "text": "2011 se 2018 ke beech, saat saal mein, 734 gaon poori tarah khaali ho gaye.",
+   "kind": "card",
+   "card": {
+    "type": "figure",
+    "props": {
+     "num": 734,
+     "unit": "gaon",
+     "sub": "Uttarakhand, 2011 se 2018, poori tarah khaali"
+    }
+   },
+   "visual": "figure card: 734 gaon (Uttarakhand, 2011 se 2018, poori tarah khaali)",
+   "facts": [
+    "F38"
+   ],
+   "beat": "reveal",
+   "say": "2011 से 2018 के बीच, सात साल में, सात सौ चौंतीस गाँव पूरी तरह ख़ाली हो गए।"
+  },
+  {
+   "text": "Par yeh khaali-pan sardi ka nahi hai, aur March mein khatam nahi hota.",
+   "kind": "still",
+   "frame": "frames/q92",
+   "visual": "An abandoned courtyard today: a locked door, a dry tree",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a present-day abandoned Kumaon courtyard, a rusted lock on an old carved wooden door, a dry peach tree, weeds between the paving stones, no people, overcast light, medium shot, stillness",
+   "facts": [
+    "F38",
+    "F61"
+   ],
+   "beat": "callback",
+   "say": "पर ये ख़ालीपन सर्दी का नहीं है, और मार्च में ख़त्म नहीं होता।"
+  },
+  {
+   "text": "Us zamaane mein, Riuni ka khaali-pan March-April tak khatam ho jaata tha.",
+   "kind": "still",
+   "frame": "frames/q79",
+   "visual": "Riuni in spring: smoke from the roofs, people arriving, peach blossom",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a lower Kumaon hill village of two-storey stone houses with grey slate roofs on terraced slopes, oak and pine around in March, thin smoke rising again from the roofs, families arriving on the path with baskets and cattle, a peach tree in blossom, wide shot, homecoming",
+   "facts": [
+    "F45",
+    "F61"
+   ],
+   "beat": "reveal",
+   "say": "उस ज़माने में, रियूनी का ख़ालीपन मार्च-अप्रैल तक ख़त्म हो जाता था।"
+  },
+  {
+   "text": "Bhabar mein fasal kat-ti, aur aap apne gaon laut aate.",
+   "kind": "still",
+   "frame": "frames/q80",
+   "visual": "The family and their cattle climbing back up the path in spring, rhododendron in bloom",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a Kumaoni hill family: a Kumaoni man in his thirties in a white cap and a brown woollen coat, his wife in a long dark skirt, blouse and head scarf, a boy and a girl, and a grandmother in a grey shawl, walking back up a mountain path in spring with their cattle and loads, red rhododendron trees in bloom, wide shot, hopeful morning light",
+   "facts": [
+    "F43",
+    "F61"
+   ],
+   "beat": "callback",
+   "say": "भाबर में फ़सल कटती, और आप अपने गाँव लौट आते।"
+  },
+  {
+   "text": "Aur un boodhon ka intezaar bhi khatam ho jaata.",
+   "kind": "still",
+   "frame": "frames/q81",
+   "visual": "The old man smiling at his gate as the family arrives",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a frail old Kumaoni man in his seventies with a thin white beard, a white cloth cap and a coarse grey woollen blanket around his shoulders, smiling at the gate of his stone house as a Kumaoni hill family: a Kumaoni man in his thirties in a white cap and a brown woollen coat, his wife in a long dark skirt, blouse and head scarf, a boy and a girl, and a grandmother in a grey shawl, arrives up the path in spring with loaded baskets, medium shot, warm",
+   "facts": [
+    "F45"
+   ],
+   "beat": "callback",
+   "say": "और उन बूढ़ों का इंतज़ार भी ख़त्म हो जाता।"
+  },
+  {
+   "text": "Kya aapke gaon mein bhi koi aisa mausam aata tha, jab aadha gaon kahin aur chala jaata tha?",
+   "kind": "still",
+   "frame": "frames/q102",
+   "visual": "A long mountain road full of groups going down",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a long mountain road seen from above in early November, groups of families with loads and cattle spread along it going down toward the plains, wide shot, morning haze",
+   "frame2": "frames/q145",
+   "visual2": "Today: a grandmother telling stories to her grandchildren by a hearth",
+   "prompt2": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: present day, an old Kumaoni grandmother in a shawl telling stories to two grandchildren by a hearth in a hill house on a winter evening, warm firelight, medium shot",
+   "beat": "question",
+   "say": "क्या आपके गाँव में भी कोई ऐसा मौसम आता था, जब आधा गाँव कहीं और चला जाता था?"
+  },
+  {
+   "text": "Neeche comment mein apni kahani likhiye.",
+   "kind": "still",
+   "frame": "frames/q43",
+   "visual": "An old woman and her husband sitting in the winter sun on their verandah",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: an old Kumaoni woman in a dark shawl and her bare-headed, clean-shaven husband in a brown blanket, sitting in the winter sun on the wooden verandah of their stone house, seen from the side, medium shot, calm",
+   "beat": "cta",
+   "say": "नीचे कमेंट में अपनी कहानी लिखिए।"
+  },
+  {
+   "text": "Video achha laga ho toh like kijiye, aur Jad Tak ko subscribe kijiye.",
+   "kind": "card",
+   "card": {
+    "type": "title",
+    "props": {
+     "kicker": "Jad Tak",
+     "title": "Subscribe kijiye",
+     "sub": "Har kahani, uski jad tak"
+    }
+   },
+   "visual": "title card: Subscribe kijiye",
+   "beat": "cta",
+   "say": "वीडियो अच्छा लगा हो तो लाइक कीजिए, और जड़ तक को सब्सक्राइब कीजिए।"
+  },
+  {
+   "text": "Kumaon ki ek aur kahani bhi dekhiye: woh sant, jinhe unke bhakt Hanuman ka roop maante hain.",
+   "kind": "card",
+   "card": {
+    "type": "title",
+    "props": {
+     "kicker": "Agli kahani",
+     "title": "Neem Karoli Baba"
+    }
+   },
+   "visual": "title card: Neem Karoli Baba",
+   "facts": [
+    "F57"
+   ],
+   "beat": "cta",
+   "say": "कुमाऊँ की एक और कहानी भी देखिए: वो संत, जिन्हें उनके भक्त हनुमान का रूप मानते हैं।"
+  },
+  {
+   "text": "Unke bhakt batate hain ki woh khud kehte the, yahan koi Baba nahi hai.",
+   "kind": "card",
+   "card": {
+    "type": "label",
+    "props": {
+     "kicker": "Agli kahani",
+     "text": "Neem Karoli Baba",
+     "sub": "Kainchi Dham, Kumaon"
+    }
+   },
+   "visual": "label card: Neem Karoli Baba",
+   "facts": [
+    "F57"
+   ],
+   "beat": "cta",
+   "say": "उनके भक्त बताते हैं कि वो ख़ुद कहते थे, यहाँ कोई बाबा नहीं है।"
+  },
+  {
+   "text": "Agli kahani mein phir milenge, ek naye sawal ke saath.",
+   "kind": "card",
+   "card": {
+    "type": "title",
+    "props": {
+     "title": "Jad Tak",
+     "sub": "Agli kahani mein phir milenge"
+    }
+   },
+   "visual": "title card: Jad Tak",
+   "beat": "signoff",
+   "say": "अगली कहानी में फिर मिलेंगे, एक नए सवाल के साथ।"
+  },
+  {
+   "text": "Tab tak ke liye, apne gaon ko yaad rakhiye.",
+   "kind": "card",
+   "card": {
+    "type": "title",
+    "props": {
+     "title": "Jad Tak",
+     "sub": "Agli kahani mein phir milenge"
+    }
+   },
+   "visual": "title card: Jad Tak",
+   "beat": "signoff",
+   "say": "तब तक के लिए, अपने गाँव को याद रखिए।"
+  }
+ ]
+}

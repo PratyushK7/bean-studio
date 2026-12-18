@@ -1,0 +1,44 @@
+[
+ {
+  "n": 1,
+  "type": "character",
+  "name": "old man",
+  "prompt": "old man: reference sheet from the video",
+  "status": "have"
+ },
+ {
+  "n": 2,
+  "type": "character",
+  "name": "family",
+  "prompt": "family: reference sheet from the video",
+  "status": "have"
+ },
+ {
+  "n": 3,
+  "type": "scene",
+  "name": "A-empty-village",
+  "refs": [
+   1
+  ],
+  "prompt": "Wide 16:9 landscape YouTube thumbnail artwork, hyper-detailed cinematic digital painting, vivid saturated colours, high contrast, dramatic rim light, sharp focus, no text, no letters, no words, no logos anywhere in the image. Setting: a Kumaoni hill village in the Himalaya around 1901: two-storey houses of grey stone with slate roofs and carved wooden doors and windows, terraced fields, pine and oak forest. Period-true clothes: coarse wool blankets, white cloth caps, long skirts and head scarves. The old man must look exactly like the man in the attached reference sheet: frail, in his seventies, thin white beard, white cloth cap, coarse grey woollen blanket. A winter dusk in the village after everyone has left: every house shut, doors bolted, no smoke, fresh light snow on the slate roofs and the stone lane, frost on the terraces, cold blue shadows. On the right third of the frame, the old man stands alone in the empty lane, leaning on a wooden stick, looking down the valley, lit by one warm amber lantern hanging by a door. Snowy Himalayan peaks glowing pink-gold behind. Lonely, haunting, beautiful. The left 45% of the frame is calmer, darker blue sky and shut houses, for a big title."
+ },
+ {
+  "n": 4,
+  "type": "scene",
+  "name": "B-goth-night",
+  "refs": [
+   2
+  ],
+  "prompt": "Wide 16:9 landscape YouTube thumbnail artwork, hyper-detailed cinematic digital painting, vivid saturated colours, high contrast, dramatic rim light, sharp focus, no text, no letters, no words, no logos anywhere in the image. Setting: a Kumaoni hill village in the Himalaya around 1901: two-storey houses of grey stone with slate roofs and carved wooden doors and windows, terraced fields, pine and oak forest. Period-true clothes: coarse wool blankets, white cloth caps, long skirts and head scarves. The family must look exactly like the people in the attached reference sheet: the man in a white cap and brown woollen coat, his wife in a long dark skirt and head scarf, a boy, a girl and a grandmother in a grey shawl. A cutaway cross-section of one two-storey stone house on a freezing winter night, like a dollhouse with the front wall removed, snow falling outside in blue moonlight. Upstairs, on the wooden floor of a low room, the family sleeps close together under thick hand-woven wool blankets, faces peaceful, lit by a small warm oil lamp. Downstairs, on the ground floor (the goth), two cows and an ox lie on straw, their warm breath steaming, glowing in warm orange light. The warmth of the animals below rises to the family above. Cosy, warm interior against the cold blue night. The house fills the lower two thirds of the frame; keep the top third simple dark night sky for a title."
+ },
+ {
+  "n": 5,
+  "type": "scene",
+  "name": "C-left-behind",
+  "refs": [
+   1,
+   2
+  ],
+  "prompt": "Wide 16:9 landscape YouTube thumbnail artwork, hyper-detailed cinematic digital painting, vivid saturated colours, high contrast, dramatic rim light, sharp focus, no text, no letters, no words, no logos anywhere in the image. Setting: a Kumaoni hill village in the Himalaya around 1901: two-storey houses of grey stone with slate roofs and carved wooden doors and windows, terraced fields, pine and oak forest. Period-true clothes: coarse wool blankets, white cloth caps, long skirts and head scarves. The old man must look exactly like the man in the attached reference sheet: frail, in his seventies, thin white beard, white cloth cap, coarse grey woollen blanket. The family must look exactly like the people in the attached reference sheet: the man in a white cap and brown woollen coat, his wife in a long dark skirt and head scarf, a boy, a girl and a grandmother in a grey shawl. Early November morning, golden low sunlight. In the left foreground, seen from behind at three-quarter view, the old man stands at a wooden village gate beside a stone house, one hand on the gate, watching. Down the steep mountain path in the middle distance, the family walks away down towards the warm valley: the man leading two oxen loaded with bundles, the wife and grandmother with baskets on their heads, the children carrying bedding; the girl turns back to look at the old man. Mist in the deep valley below, layered blue Himalayan ridges. Bittersweet, emotional. Keep the top right quarter calmer sky for a title."
+ }
+]

@@ -1,0 +1,139 @@
+# Script v4 source (Hinglish, script-base + jadtak-documentary). DRAFT for the owner's approval; nothing is produced from it yet.
+# v4 (8 Dec 2026), from the independent review of v3 (pahad-ki-sardi-100-saal-pehle-review-v3.md): Riuni as the thread (a rich
+# village that still emptied: its fields were in the Bhabar), one shared road for both waves, the goth told as a ban that failed,
+# 1907/1889 tied back to the title, the competitors' payoff lines gone. v3 is in *.v3.txt.
+# TEXT || KIND || ASSET (picture key, or card JSON) || FACTS || BEAT || EXTRA (opens=L1 closes=L1)
+
+@CH|Khaali gaon
+Poori sardi, is gaon mein sirf ek-do boodhe aadmi rehte hain. || still || q04 || F45 || hook
+Ghar hain, aangan hain, khet hain. || still || q02 || F45 || setup
+Bas baaki log nahi hain. || still || q03 || F45 || reveal
+Woh bhi apne liye nahi, baaki sabke gharon aur saamaan ki rakhwali ke liye ruke hain. || still || q05 || F45 || reveal
+Gaon ka naam hai Riuni, Almora zile mein, aur saal hai 1901. || card || {"type":"date","props":{"big":"1901","sub":"Riuni, Almora zila"}} || F45, F40 || stamp
+Toh baaki poora gaon gaya kahan? || card || {"type":"question","props":{"text":"Sardi mein poora gaon kahan gaya?"}} || F45 || question || opens=L0
+Riuni akela nahi tha. || still || q41 || F40 || rehook
+Us saal angrez sarkar Kumaon ke pahadon mein log gin rahi thi. || still || q06 || F40 || setup
+Sardi se pehle, Almora zile mein karib paanch lakh log gine gaye the. || card || {"type":"figure","props":{"num":501938,"unit":"log","sub":"Almora zila, sardi se pehle"}} || F40 || stamp
+Sardi ke aakhir mein, 1 March 1901 ko, dobara gina gaya, toh chhattees hazaar se zyada log kam the. || card || {"type":"figure","props":{"num":36045,"unit":"log kam","sub":"1 March 1901 ki ginti"}} || F40 || reveal
+Har gaon Riuni jaisa khaali nahi hota tha, par ek ghaati mein har sau mein se sirf do log bache the. || still || q07 || F40, F41 || reveal || opens=L1
+Is kahani mein ek raasta hai, jis par November mein poore ke poore parivaar pahad se neeche utarte the. || still || q08 + q130 || F26, F43 || promise
+Ek ghar hai, jiske ek purane rivaaj ko angrez afsar band karwana chahte the. || still || q85 || F64 || promise
+Aur ek sardi hai, jab baarish aur barf ka na aana, thand se bhi bura nikla. || still || q10 || F47, F49 || promise
+Yeh kahani zyadatar us daur ke sarkari record se nikli hai. || card || {"type":"title","props":{"kicker":"Jad Tak","title":"Jab pahad ke gaon khaali ho jaate the"}} || F40, F42 || promise
+1911 ki ek sarkari kitaab batati hai, ki har sardi pahad se logon ki do badi lehrein neeche utarti thin. || still || q89 + q110 || F40 || reveal
+Pehli lehar Tibet ki seema ke paas, Bhotiyon ki thi. || still || q13 || F42, F52 || explainer
+Johar, Darma aur Byans ki oonchi ghaatiyon ke yeh log, garmiyon mein Tibet tak vyapar karte the. || still || q14 + q111 || F52, F53 || explainer
+Wahan se oon, namak aur suhaga laate, aur raaste ke gaon aur neeche ki mandiyon mein bechte. || still || q15 + q131 || F53 || explainer
+Par November ke beech tak, unke oonche gaon barf mein dab jaate. || still || q16 || F42 || rehook
+Toh poora gaon, apne jaanwaron aur saamaan ke saath, dakshin ki taraf chal padta. || still || q17 || F42 || explainer
+Byans mein sardi se pehle teen hazaar se zyada log the. || card || {"type":"figure","props":{"num":3226,"unit":"log","sub":"Byans, sardi se pehle"}} || F41 || setup
+1 March ko wahan bache the, sirf adsath. || card || {"type":"figure","props":{"num":68,"unit":"log","sub":"Byans, 1 March 1901"}} || F41 || reveal || closes=L1
+Auratein aur bachche raaste mein deron par ruk jaate, apni bhed-bakriyon ke saath. || still || q18 || F42 || explainer
+Har saal ka yahi chakkar tha, aur May mein yeh log phir upar laut jaate. || still || q19 || F42, F53 || explainer
+Kali nadi ke kinare Dharchula, sardiyon mein bahut saare Bhotiyon ka thikana ban jaata. || map || {"type":"map","props":{"places":[[80.54,29.85,"Dharchula"],[79.66,29.6,"Almora"],[80.11,29.07,"Tanakpur"]],"focus":[80.54,29.85],"zoom":[1,1.5],"bbox":[79.2,28.9,80.8,30.1]}} || F24 || stamp
+Ek angrez afsar, Charles Sherring, ne 1906 mein Darma aur Byans ke deron ki ek pyaari baat likhi. || still || q20 + q112 || F54 || attribution
+Dere mein pahunchte hi, pehle kaamon mein ek tha, Rambang ki jagah chunna. || still || q21 || F54 || reveal
+Rambang, jahan gaon ke jawan ladke-ladkiyan milte, raat bhar gaate, aur rishte tay hote. || still || q22 + q113 || F54 || explainer
+Doosre gaon ke ladkon ko bulana ho, toh do ladkiyan ek lambi chaadar ke do sire pakadkar use hilaatin. || still || q23 + q114 || F54 || explainer
+Woh chaadar meelon door se dikhti thi. || still || q24 || F54 || reveal
+Barf ne unke gaon chheen liye the, unka gaana nahi. || still || q25 || F54 || payoff
+Riuni ke log toh Tibet ki seema par nahi rehte the. || still || q93 || F45, F60 || rehook
+Woh Ranikhet jaane waali sadak par rehte the, aur Riuni koi gareeb gaon nahi tha. || still || q93 || F60 || rehook
+Us zamaane mein aam pakka ghar teen-chaar sau rupaye mein banta tha. || still || q94 || F60 || explainer
+Riuni mein kuch ghar paanch hazaar rupaye, ya usse bhi zyada ke the. || still || q95 || F60 || reveal
+Tab poore zile mein gini-chuni gaadiyan thin, par Riuni ke log gaadiyon se maal dhokar achha kamaate the. || still || q96 + q115 || F60 || explainer
+Toh itna khushhaal gaon, har sardi khaali kyun ho jaata? || still || q01 || F45, F60 || question || opens=L5
+
+@CH|Jo gaye, jo ruke
+Kyunki Riuni ke logon ke khet neeche Bhabar mein bhi the. || still || q30 || F61 || reveal || closes=L5
+Yahan wajah vyapar nahi, kheti thi. || still || q30 || F61 || explainer
+Woh doosri lehar ka hissa the, neeche ke Kumaon se Bhabar ki taraf. || still || q34 || F43, F61, F27 || explainer
+Bhabar, yaani pahadon ke theek neeche ka garam jungal aur maidan. || map || {"type":"map","props":{"places":[[80.11,29.07,"Tanakpur"],[79.52,29.22,"Haldwani"],[79.13,29.39,"Ramnagar"],[79.66,29.6,"Almora"]],"focus":[79.6,29.2],"zoom":[1,1.4],"bbox":[78.9,28.8,80.6,30.0]}} || F25 || explainer
+Ab maan lijiye, aap 1901 mein Riuni mein rehte hain. || still || q28 || F61 || setup
+October khatam ho raha hai. Baarish ja chuki hai, aur bukhaar ka mausam bhi. || still || q29 || F61, F43 || setup
+Jaane se pehle, aap pahad ke khet mein rabi ke beej daal dete hain. || still || q31 || F61 || explainer
+Fasal March-April mein kategi, jab aap laut kar aayenge. || still || q32 || F61 || rehook
+November ki shuruaat mein, poora parivaar ghar ka saamaan baandhkar neeche utarta hai. || still || q33 || F26 || explainer
+Gaon mein peeche reh jaate hain, bas ek-do boodhe. || still || q147 || F45 || reveal
+Raaste par ek nazara aam tha: hal ke bail aage-aage chalte, un par bojh bahut halka hota. || still || q97 + q132 || F62 || reveal
+Aur aadmi, auratein, yahan tak ki chhote bachche bhi, ghar ka saamaan sar par uthaaye peeche chalte. || still || q98 + q133 || F62 || reveal
+Raaste par aap akele nahi hain. || still || q102 || F26 || rehook
+Almora mein rehne waale ek angrez padri, Oakley, ne 1905 mein isi taraf ke raaste ka haal likha. || still || q83 + q118 || F26 || attribution
+November ki shuruaat mein us raaste par, gaon waalon ke jhund ke jhund neeche utarte. || still || q35 || F26 || reveal
+Chhote bachche saamaan ke saath jaanwaron par bandhe hote. || still || q99 || F63 || explainer
+Aur kabhi koi jawan apne boodhe baap ko peeth par uthaaye neeche utarta dikhta. || still || q100 || F63 || reveal
+Usi raaste par, usi mausam mein, Bhotiyon ke jhund bhi utarte, aur unke jaanwaron ke gale mein ghantiyaan bajtin. || still || q101 + q119 || F63 || explainer
+Neeche Tanakpur ke ilaake mein sardi se pehle saadhe paanch hazaar log the, 1 March tak baarah hazaar se zyada. || card || {"type":"figure","props":{"num":12812,"unit":"log","sub":"Tanakpur: 5,515 se 12,812"}} || F44 || reveal
+Bhabar mein aap padosi gaon waalon ke saath, tehniyon aur ghaas-patton ke kachche ghar banaate. || still || q37 + q120 || F28 || explainer
+Log wahan fasal ugaate, aur kai aadmi jungle mein ped kaatkar achhi mazdoori kamaate. || still || q134 + q39 || F43, F25, F46 || explainer
+Saal bhar ka namak, cheeni, loha aur kapda bhi isi mausam mein Bhabar ke bazaaron se aata. || still || q40 + q135 || F29 || explainer
+Aap aur aapka parivaar ab March-April tak yahin hain. || still || q38 || F61 || setup
+Zile ki ginti ek ulti baat bhi batati hai. || still || q06 || F40 || rehook
+Is sab ke baad bhi, zile ke zyadatar log sardi mein pahad mein hi rehte the. || still || q42 || F40 || reveal
+
+Toh jo ruk gaye, unhone bina heater ke, itni lambi sardi kaise kaati? || card || {"type":"question","props":{"text":"Jo ruk gaye, unhone sardi kaise kaati?"}} || || question || opens=L4
+Riuni ke woh ek-do boodhe bhi unhi mein the. || still || q04 || F45 || rehook
+Iska pehla jawab ek aisi jagah mein hai, jo aaj bhi pahad ke kai purane gharon mein dikhti hai. || still || q44 || F55 || rehook
+Woh jagah thi, ghar ki neeche wali manzil, jise goth kehte the. || card || {"type":"define","props":{"word":"Goth","meaning":"Ghar ki neeche wali manzil, jahan jaanwar rehte the"}} || F4 || reveal
+Kumaon ke ghar aam taur par do manzil ke hote, patthar ki deewarein aur slate ki chhat. || still || q45 || F3, F5 || explainer
+Parivaar upar sota, aur neeche goth mein gaayein aur bail rehte. || still || q46 || F4, F5 || reveal
+Yahi rivaaj Garhwal mein bhi tha, aur wahan, kehte hain, ek angrez Commissioner ne is par rok laga di thi. || still || q85 || F64 || reveal
+1910 tak wahan zyadatar gaon mein gaushala ghar se alag ban chuki thi. || still || q104 + q136 || F64 || explainer
+Par 2022 ki ek study ke mutabik, Garhwal ke purane gharon mein aaj bhi garmiyon mein jaanwar baahar rehte hain. || still || q88 + q137 || F55 || rehook
+Aur sardi aate hi, goth ke andar aa jaate hain. || still || q47 || F55 || reveal
+Kai ghar khaana bhi neeche hi pakaate hain, taaki upar ki manzil garam rahe. || still || q48 || F55 || reveal
+Jis rivaaj ko angrez afsar band karwana chahte the, woh aaj bhi Garhwal ke kai gharon mein zinda hai. || still || q121 || F55, F64 || payoff
+Ab, jab aapka parivaar Bhabar mein hai, upar pahad ke aise hi kisi ghar mein, ek sardi ki raat chaliye. || still || q146 || F4, F5, F61 || rehook
+Neeche goth mein jaanwar hain, aur upar poora parivaar. || still || q49 || F4, F5 || setup
+1850 mein ek angrez doctor Garhwal aaya tha. || still || q122 || F56 || attribution
+Usne likha ki log neechi chhat ke band gharon mein, thand se bachne ke liye sat kar rehte hain. || still || q52 || F56 || reveal
+Odhne ke liye oon ke kambal the, aur unki kahani phir pahad ke raaste par le jaati hai. || still || q123 || F15 || rehook
+Zile ke sabse bade bunkar wahi Bhotia the, jinhe humne neeche utarte dekha. || still || q54 || F15 || reveal
+Bhotia jaanwar haankta ho ya bhedein charata, uske haath mein takli hamesha ghoomti rehti. || still || q139 + q55 || F16 || reveal
+Subah kareeb nau baje tak din ka safar khatam ho jaata, aur phir woh baaki din karghe par bunta. || still || q56 + q140 || F16 || explainer
+Deron mein ruki auratein bhi din bhar bunti thin. || still || q103 || F17 || explainer
+Zile ke har chhe kambal bunkaron mein se paanch auratein thin. || card || {"type":"figure","props":{"num":2412,"unit":"auratein","sub":"2,870 kambal bunkaron mein se, Almora zila"}} || F17 || reveal
+Razai bhi hoti thi. || still || q107 || F66 || reveal
+1905 mein Oakley ne likha ki sardi mein purohit ko daan mein razai milti thi. || still || q106 + q124 || F66 || explainer
+Aur chulhe par roz mandua pakta, ek mota bhoora anaaj, saath mein bhat ya gahat ki daal. || still || q59 + q141 || F10, F11 || explainer
+Aise, bina kisi heater ke, pahad ki lambi sardi kat jaati thi. || still || q105 || F55, F56, F15 || payoff || closes=L4
+Par usi doctor ne likha, yeh mota anaaj itni thandi, seeli jagah ke liye kaafi nahi tha. || still || q53 + q142 || F59 || rehook
+Aur jab ghar ke andar sardi kat rahi hoti, bahar khet mein gehun baarish ka intezaar kar raha hota. || still || q61 || F51, F48 || handoff
+@CH|Jab baarish nahi aayi
+Pahad mein gehun October mein boya jaata, aur April mein kat-ta, yaani poori sardi khet mein rehta. || still || q61 || F51 || explainer
+Use sardi ki baarish aur barf chahiye thi. || still || q62 || F48, F37 || explainer
+Garhwal mein fasal aane se pehle ke mahino ke liye ek kahawat thi. || still || q73 || F13 || setup
+Jab aaru ke ped par phool aate hain, tab bhookh ghoomti hai. || still || q74 || F13 || reveal
+Yeh bhookh har saal, fasal se pehle aati thi. || still || q126 || F13, F14 || rehook
+Ab 1901 se chhe saal aage chaliye. || still || q10 || F47 || rehook
+1907 mein toh woh baarish hi nahi aayi. || card || {"type":"date","props":{"big":"1907","sub":"Almora zila"}} || F47 || stamp
+Monsoon pehle hi der se aakar jaldi chala gaya tha, aur dhaan aur mote anaaj ki fasal kharab ho chuki thi. || still || q63 || F47, F49 || setup
+Ab gehun bhi zameen se nahi nikla. || still || q64 || F47 || setup
+Aasmaan aksar baadalon se ghira rehta, par baarish nahi hoti, aur log himmat haarne lage. || still || q65 + q144 || F47 || escalation
+Phir 1908 ki January ke doosre hafte, poore zile mein baarish hui, aur kahin barf giri. || still || q66 + q127 || F48 || rehook
+Do mahine se zameen mein soya beej, ab jaakar phoota. || still || q67 || F48 || reveal
+Sarkari kitaab ke shabdon mein, har jagah ummeed laut aayi. || still || q68 || F48 || payoff
+Lekin February aur March sookhe nikle, aur nayi naazuk fasal khet mein hi sookh gayi. || still || q69 || F49 || reveal
+Sarkar ne anaaj udhaar par dene ka intezaam kiya, par upar gaon tak nahi. || still || q70 || F50, F65 || explainer
+Use pahadon ke neeche, Ramnagar, Haldwani aur Tanakpur mein rakha gaya. || map || {"type":"map","props":{"places":[[79.13,29.39,"Ramnagar"],[79.52,29.22,"Haldwani"],[80.11,29.07,"Tanakpur"],[79.66,29.6,"Almora"]],"focus":[79.6,29.25],"zoom":[1,1.3],"bbox":[78.9,28.8,80.6,30.0]}} || F50 || explainer
+Afsaron ne socha, jo sach mein bhookha hoga, wahi garmi mein itni door tak utrega. || still || q71 || F50 || reveal
+Yaani udhaar ka anaaj bhi tabhi milta, jab aap garmi mein pahad se utarkar apni bhookh saabit karte. || still || q72 + q128 || F50, F65 || payoff
+1907 jaisi sardi pehle bhi aayi thi, 1889 mein. || card || {"type":"date","props":{"big":"1889","sub":"Sardi ki baarish nahi aayi"}} || F37 || stamp
+Tab neeche ke Kumaon ke kuch parivaaron ke paas Bhabar mein khet nahi the. || still || q91 || F37 || setup
+Us sardi, unke paas paisa toh tha, par khaana nahi. || still || q129 || F37 || reveal
+Farq paise ka nahi, Bhabar ke khet ka tha. || still || q27 || F37 || payoff
+Toh 1901 ki us sardi mein, pahad ke log teen jagah the. || map || {"type":"map","props":{"places":[[80.54,29.85,"Dharchula"],[79.66,29.6,"Almora"],[80.11,29.07,"Tanakpur"]],"focus":[80.0,29.45],"zoom":[1.5,1],"bbox":[79.2,28.9,80.8,30.1]}} || F42, F43, F40 || payoff
+Oonche gaon, Tibet ki seema se neeche, deron mein. || still || q18 || F42 || payoff
+Jo ruk gaye, woh goth ke upar, haath ki buni oon odhkar, ek-doosre se sat kar. || still || q49 || F4, F15, F56 || payoff
+Aur neeche ke gaon, Bhabar ke garam jungal mein, apni fasal ke paas. || still || q37 || F43, F61, F27 || payoff || closes=L0
+2011 se 2018 ke beech, Uttarakhand ke 734 gaon poori tarah khaali ho gaye. || card || {"type":"figure","props":{"num":734,"unit":"gaon","sub":"Uttarakhand, 2011 se 2018, poori tarah khaali"}} || F38 || callback
+Par yeh khaali-pan sardi ka nahi hai, aur March mein khatam nahi hota. || still || q92 || F38, F61 || callback
+Us zamaane mein khaali gaon ka matlab tha, ki log laut kar aane waale hain. || still || q01 || F45, F61 || callback
+March-April aate hi, Riuni phir bharne lagta. || still || q79 || F45, F61 || reveal
+Bhabar mein fasal kat-ti, aur aap parivaar ke saath phir upar chadhte. || still || q80 || F43, F61 || callback
+Pahad ke khet mein jo rabi aap jaate hue bo gaye the, woh ab katne ko taiyaar hota. || still || q143 || F61 || callback
+Aur gaon ke darwaaze par, un boodhon ka intezaar khatam hota, jinhone poori sardi sabke ghar sambhale the. || still || q81 || F45 || payoff
+Kya aapke gaon mein bhi koi aisa mausam aata tha, jab aadha gaon kahin aur chala jaata tha? || still || q145 || || question
+Neeche comment mein apni kahani likhiye. || still || q43 || || cta
+Video achha laga ho toh like kijiye, aur Jad Tak ko subscribe kijiye. || card || {"type":"title","props":{"kicker":"Jad Tak","title":"Subscribe kijiye","sub":"Har kahani, uski jad tak"}} || || cta
+Agli kahani mein phir milenge. || card || {"type":"title","props":{"title":"Jad Tak","sub":"Agli kahani mein phir milenge"}} || || signoff

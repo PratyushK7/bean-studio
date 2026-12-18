@@ -1,0 +1,155 @@
+# Script v6 source (Hinglish, script-base + jadtak-documentary). DRAFT for the owner's approval; nothing is produced from it yet.
+# Written fresh on the script-base method (plan: neem-karoli-baba-hanuman-ansh-plan-v6.md). Same research and ledger ids as v5.
+# TEXT || KIND || ASSET (frame key, or card JSON) || FACTS || BEAT || EXTRA (opens=L1 closes=L1)
+# "@CH|title" starts a section. Each sentence becomes one script line when built; the Devanagari voice source is made after approval.
+
+@CH|Ek sawal
+Jis aadmi ko aaj lakhon log Hanuman ji ka roop maante hain, usne apni poori zindagi mein ek baar bhi nahi kaha ki woh Hanuman hain. || still || T01 || F9, F8 || hook || opens=L0
+Ulta, jo log unke darshan ko aate, unse woh kehte, "Yahan koi Baba nahi hai. Jao, Hanuman ji ki murti ke darshan karo." || card || {"type":"quote","props":{"text":"Yahan koi Baba nahi hai. Jao, Hanuman ji ki murti ke darshan karo.","source":"Neem Karoli Baba"}} || F56 || reveal
+Phir bhi aaj unke Kainchi Dham mein, sirf chhe mahine mein, chaubis lakh se zyada log pahunche. || card || {"type":"figure","props":{"num":24.34,"unit":"lakh","sub":"Kainchi Dham, Jan se June 2026"}} || F26 || stamp
+2026 mein unpar ek film bhi aayi, jiska naam hi hai, Hanuman Ansh. || card || {"type":"words","props":{"items":["Hanuman Ansh"]}} || F20 || stamp
+Toh ek kambal odhne wale saadhu ko, log Hanuman kyon kehne lage? || card || {"type":"question","props":{"text":"Log unhe Hanuman kyon kehne lage?"}} || F9 || question
+Is video mein hum woh kahaniyan sunenge jinki wajah se log aisa maanne lage, unhi logon ki zubaani, jinhone Baba ko apni aankhon se dekha. || still || L102 || F9 || promise
+Ek Harvard professor, jiske mann ki baat Baba ne bina bataye jaan li. || still || n07 || F29 || promise
+Ek American doctor, jisne chupchaap Bhagwan se ek chamatkar maanga, aur agli hi subah use jawab mil gaya. || still || m11 || F65 || promise
+Ek aur professor, jisne ek din Baba ki jagah kuch aur hi dekha. || still || n55 || F18 || promise
+Aur aakhir mein, woh cheez jo Baba ne khud apne haath se likhi thi, aur jo unke jaane ke baad hi khuli. || still || L054 || F73 || promise || opens=L3
+Chaliye, is sawal ko jad tak chalte hain. || card || {"type":"title","props":{"kicker":"Jad tak","title":"Neem Karoli Baba"}} || || handoff
+
+@CH|Hanuman ji ka bhakt
+Kahani shuru hoti hai karib 1900 se, Agra ke paas Akbarpur gaon mein. || card || {"type":"date","props":{"pre":"Karib","big":"1900","sub":"Akbarpur, Agra ke paas"}} || F2 || stamp
+Ek zamindar Brahmin parivar mein ek ladka paida hua, Lakshmi Narayan Sharma. || still || n11 || F3, F58 || setup
+Baba ne baad mein ek bhakt ko bataya tha ki saat-aath saal ki umar mein, woh school chhodkar jungle mein tap karne chale jaate the. || still || m29 || F35 || setup
+Ghar unhe zyada din rok nahi paaya. Woh kaise nikle, iske kai qisse hain, aur sabse ajeeb qissa, ek chhat se juda hai. || still || m01 || F59 || rehook
+Das-gyarah saal ki umar mein, sauteli maa ki baat na maanne par, unhe rassi se baandhkar tapti chhat par chhod diya gaya. || still || m30 || F59, SM13 || escalation
+Usi raat, jab gaon andhere mein doob gaya, unhone rassiyan kholin, aur ghar chhod diya. || still || m01 || F59 || reveal
+Ghar se nikalkar woh door Gujarat pahunche, aur ek talab ke paani mein ghanton baithkar tap karne lage. || still || n15 || F36, F59, F60 || setup
+Log unhe kehne lage, Talaiya Baba, yaani talab wale baba. || card || {"type":"label","props":{"text":"Talaiya Baba","sub":"Talab wale baba"}} || F36, SM17 || name
+Unke paas jo bhi aata, use woh ji bharkar halwa, laddoo aur kheer khilaate. || still || n16 || F36 || setup
+Bhakt kehte hain, yeh khana kabhi sar par haath rakhne se aa jaata, aur kabhi usi talab se nikalta, jisme woh baithe rehte. || still || n15 || F36 || escalation
+Usi talab ke kinare, unhone ek murti rakhi. Woh murti thi, Hanuman ji ki. || still || L037 || F61, SM17 || reveal
+Yeh baat yaad rakhiye. Jis aadmi ko aage chalkar log Hanuman kehne wale the, woh shuru se khud Hanuman ji ka bhakt tha. || still || L037 || F61, F9 || payoff || opens=L2
+Barson baad, Neeb Karori gaon se Farrukhabad jaate hue, unke saath ek aisi baat hui, jisne unhe unka sabse mashhoor naam diya. || still || L090 || F39 || rehook
+Woh train ke first class mein ja baithe, aur ek saadhu ko wahan dekhkar, conductor ne unhe neeche utaar diya. || still || n22 || F39 || setup
+Baba chupchaap platform par baith gaye. || still || n23 || F39 || setup
+Engine chalu tha, par train aage nahi badhi. Do ghante tak koshish hoti rahi. || still || n24 || F39 || escalation
+Aakhir logon ne Baba se wapas baithne ki request ki, aur kisi ne poocha, kya aapke paas ticket hai? || still || n23 || F39 || escalation
+Baba ne first class ke kai asli ticket nikaal kar dikha diye. || still || n25 || F39 || reveal
+Woh wapas baithe, aur train chal padi. || still || n22 || F39 || payoff
+Us din se log unhe kehne lage, Neeb Karori wale baba, aur bolte-bolte yahi naam ban gaya, Neem Karoli Baba. || card || {"type":"morph","props":{"from":"Neeb Karori","to":"Neem Karoli"}} || F39, F40, SM23 || name
+Phir unke baare mein woh kahani phaili, jo bhakton mein aaj bhi sabse zyada sunaayi jaati hai. || still || L058 || AG13, RZ07 || rehook
+Baba ek naai ki dukaan par daadhi banwa rahe the. Naai pareshaan tha, kyunki uska beta kai din pehle doosre gaon gaya tha, aur ab tak laut kar nahi aaya tha. || still || n28 || RZ07, AG13 || setup
+Yeh sunte hi Baba uth khade hue. Aadhi daadhi bani thi, chehre par saabun laga tha, aur usi haalat mein woh dukaan se bahar nikal gaye. || still || n29 || RZ07 || escalation
+Ek-do minute mein woh laut bhi aaye. || still || n28 || RZ07 || setup
+Agle din naai ka beta ghar aa gaya. Woh bahut door phans gaya tha, aur uske paas lautne ke paise nahi the. || still || m06 || RZ07 || setup
+Usne bataya ki ek anjaan aadmi aaya, use paise diye, aur kaha, apne pita ke paas laut jao. || still || n31 || RZ07 || escalation
+Us aadmi ke chehre par, saabun laga tha. || still || n29 || RZ07 || reveal
+Bhakt maante hain ki Baba ek hi samay par do jagah ho sakte the. || still || L058 || F42 || payoff
+Unki sabse mashhoor kahaniyon mein se ek, Second World War ke time ki hai. || card || {"type":"date","props":{"big":"Second World War","sub":"Fatehgarh"}} || F46 || stamp
+Fatehgarh mein ek boodhe pati-patni rehte the, dono Baba ke bhakt. || still || n45 || F46 || setup
+Unka iklauta beta British army mein tha, aur Burma ke morche par lad raha tha. || still || n46 || F46 || setup
+Ek shaam Baba achanak unke ghar aaye, aur bole, aaj raat yahin rukunga. || still || n45 || F46 || setup
+Woh charpai par kambal odhkar let gaye, aur poori raat aise karahte rahe, jaise koi unhe maar raha ho. || still || n47 || F46 || escalation
+Subah unhone woh kambal lapeta, boodhe ko diya, aur kaha, ise kholna mat, seedhe Ganga mein baha dena. || still || n48 || F46 || escalation
+Saath mein yeh bhi kaha, tumhara beta ek mahine mein laut aayega. || still || n48 || F46 || setup
+Kambal ajeeb tarah se bhaari tha, jaise andar loha bhara ho. Phir bhi boodhe ne use khola nahi, aur Ganga mein baha diya. || still || n49 || F46 || escalation
+Ek mahine baad, beta laut aaya. || still || n51 || F46 || setup
+Usne bataya ki ek raat dushman ne unki tukdi ko chaaron taraf se gher liya tha. Saari raat goliyan chalin, aur uske saare saathi maare gaye. || still || n46 || F46 || escalation
+Bas woh akela bacha, jab tak subah madad nahi pahunchi. || still || n46 || F46 || escalation
+Woh raat, wahi raat thi, jab Baba unke ghar mein kambal odhe karahte rahe. || still || n47 || F46 || reveal
+Aise kisse jitne phaile, logon ko utna hi lagne laga ki yeh koi aam saadhu nahi hain. || still || L058 || F9 || payoff
+1960s mein Baba ko Kumaon ke pahadon mein apna ghar mila. || still || L015 || F4, F63 || setup
+Nainital se aage, jahan sadak do teekhe mod leti hai, bilkul khuli kainchi ki tarah. Isiliye is jagah ka naam pada, Kainchi. || map || {"type":"map","props":{"places":[[77.21,28.61,"Dilli"],[79.46,29.38,"Nainital"]],"focus":[79.5,29.4]}} || SM29 || setup
+Us waqt yahan na mandir tha, na basti. Bas jungle, aur neeche behti ek pahadi nadi. || still || n35 || AG16, F63 || setup
+June 1964 mein yahan pehla mandir khula, aur yahan bhi sabse pehli murti, Hanuman ji ki rakhi gayi. || still || L037 || F4, F63 || reveal
+Yahan Baba ka ek hi niyam tha, "Pehle bhojan, phir bhajan." Jo bhi aaya, bhookha nahi gaya. || card || {"type":"quote","props":{"text":"Pehle bhojan, phir bhajan.","source":"Neem Karoli Baba"}} || F64, AG12 || maxim
+1967 mein inhi pahadon mein ek American aaya, jisne Baba ka naam duniya bhar mein pahuncha diya, aur jisne aage chalkar likha ki uske guru, Hanuman hain. || still || n01 || F5, F23, F34 || handoff
+
+@CH|Log Hanuman kyon kehne lage
+Naam tha Richard Alpert, America ki Harvard University ke professor. || card || {"type":"label","props":{"kicker":"Harvard ke professor","text":"Richard Alpert"}} || F30 || name
+Nashili dawaon par prayog ki wajah se, unki naukri ja chuki thi. || still || m26 || F30 || setup
+Har baar nasha utarne par, ek hi sawal laut aata. Aakhir, main kaun hoon? || still || m27 || SM02, F30 || setup
+Kathmandu mein unki mulaqat Bhagwan Das se hui, ek American jo saadhu bankar reh rahe the, aur woh unhe apne guru ke paas le gaye. || still || n04 || F31 || setup
+Pahadon mein, kambal odhe ek boodhe saadhu baithe the. || still || T02 || F5 || setup
+Bhagwan Das unhe dekhte hi ro pade, aur unke pairon mein let gaye, jabki Alpert door khade dekhte rahe. || still || n05 || SM04 || setup
+Tabhi Baba ne Alpert se kaha, kal raat tum bahar taaron ke neeche baithe the, aur apni maa ke baare mein soch rahe the. || still || n06 || F29 || reveal
+Phir Baba ne yeh bhi bata diya ki unki maa ki maut kis beemari se hui thi. Tilli ki beemari se. || card || {"type":"words","props":{"items":["Tilli ki beemari"]}} || F29 || reveal
+Alpert ne baad mein likha ki unka dimaag tez daudne laga. Yeh aadmi kaun hai? Ise yeh sab kaise pata? || still || n07 || F29 || escalation
+Jaise kisi computer ko aisa sawal de diya jaaye, jiska koi hal nahi. Ghanti baji, batti jali, aur machine ruk gayi. || still || m28 || F29 || escalation
+Phir seene mein ek tez dard utha, aur woh rone lage. || still || n07 || F29 || escalation
+Unhone likha, "Aisa laga, jaise main ghar laut aaya hoon." || card || {"type":"quote","props":{"text":"Aisa laga, jaise main ghar laut aaya hoon.","source":"Richard Alpert, Be Here Now"}} || F29 || payoff
+Kehte hain, Baba ne Alpert ki nashili dawa maangi, aur ek saath bahut badi matra nigal li. || still || n08 || F32, SM06 || escalation
+Alpert ghanton dekhte rahe, par Baba par koi asar nahi hua. || still || T02 || F32, SM06 || reveal
+Alpert ne Baba mein ek aur cheez dekhi. Unki ungliyan har waqt angoothe par chalti rehti thin, aur unhe laga, yeh ghabrahat ki aadat hai. || still || m24 || F74 || setup || opens=L1
+Is aadat ka asli matlab, unhe bahut baad mein samajh aaya. || still || T02 || F74 || rehook
+Baba ne unhe ek naya naam diya, Ram Das, yaani Ram ka sevak. || card || {"type":"title","props":{"title":"Ram Das","sub":"Ram ka sevak"}} || F33 || name
+Ram ka sabse bada sevak kaun hai, yeh hum sab jaante hain. Hanuman. || still || L037 || F33 || payoff
+1971 mein Ram Das ki kitab aayi, "Be Here Now", aur uske baad videsh se log Baba ko dhoondhte hue India aane lage. || card || {"type":"source","props":{"title":"Be Here Now","meta":"Ram Das, 1971","head":"Kitab"}} || F34, SM08 || stamp
+Barson baad Ram Das ne likha, "Mere liye, mere guru Neem Karoli Baba, Hanuman hain, aur Ram hain." || card || {"type":"quote","props":{"text":"Mere liye, mere guru Neem Karoli Baba, Hanuman hain, aur Ram hain.","source":"Ram Das"}} || F23 || reveal
+Lekin Ram Das akele nahi the. Kainchi mein ek American doctor bhi tha, jise shuru mein Baba par bilkul bharosa nahi tha. || still || n38 || F65 || rehook
+Larry Brilliant apni patni Girija ke peechhe India aaye the. || card || {"type":"label","props":{"kicker":"American doctor","text":"Larry Brilliant"}} || F65 || name
+Hafte bhar Baba ne unki taraf dhyan tak nahi diya, aur Larry ko laga, unki patni kisi paagal panth mein phans gayi hai. || still || n38 || F65 || setup
+Ek din Nainital ki jheel ke kinare, bade hone ke baad pehli baar, unhone prarthana ki. || still || m11 || F65 || setup
+"Bhagwan, yeh aadmi kaun hai? Main yahan ka nahi hoon. Mujhmein aastha nahi hai. Mujhe ek chamatkar bhejo." || card || {"type":"quote","props":{"text":"Bhagwan, mujhmein aastha nahi hai. Mujhe ek chamatkar bhejo.","source":"Larry Brilliant"}} || F65 || escalation
+Agli subah woh vida lene aaye. Baba ka takht abhi khaali tha, aur paas mein ek seb gira pada tha. || still || m32 || F65 || setup
+Larry seb uthaane jhuke hi the, ki Baba aakar takht par baith gaye, aur unka pair Larry ke haath par tik gaya. || still || m12 || F65 || escalation
+Baba ne poocha, kal lake par gaye the? Bhagwan se baat kar rahe the? Kuch maanga tha? || still || m12 || F65 || reveal
+Larry wahin, bachche ki tarah rone lage. || still || m12 || F65 || payoff
+Kuch samay baad Baba ne unse kaha, tum UNO ke doctor banoge, gaon-gaon jaakar teeke lagaoge, aur chechak khatam karne mein madad karoge. || card || {"type":"words","props":{"items":["UNO doctor"]}} || F43 || setup
+"Chechak khatam hogi. Yeh Bhagwan ka tohfa hoga." || card || {"type":"quote","props":{"text":"Chechak khatam hogi. Yeh Bhagwan ka tohfa hoga.","source":"Neem Karoli Baba, Larry Brilliant ki yaad mein"}} || F43 || reveal
+Larry aur Girija ne yeh baat usi waqt likh li. || still || L054 || F43 || setup
+Aage chalkar Larry, World Health Organization ki chechak mitaane wali team mein shaamil hue. || still || n41 || F43, F44, AG21 || escalation
+1980 mein duniya ne elaan kiya ki chechak dharti se khatam ho chuki hai. || card || {"type":"date","props":{"big":"1980","sub":"Chechak ka ant"}} || F44 || payoff
+Inhi dinon, Baba ke kehne par, har Mangalvaar Ram Das sabko Sunderkand padhkar sunaate, Hanuman ji ki katha. || still || L102 || F77 || setup
+Girija ne baad mein kaha, "Hanuman ji ka Ram ke liye jo prem tha, wahi prem hum Maharaj ji ke liye mehsoos karte the." || card || {"type":"quote","props":{"text":"Hanuman ji ka Ram ke liye jo prem tha, wahi prem hum Maharaj ji ke liye mehsoos karte the.","source":"Girija Brilliant"}} || F77 || escalation
+"Hum kehte the, Maharaj ji bhes badle hue Hanuman hain." || card || {"type":"quote","props":{"text":"Hum kehte the, Maharaj ji bhes badle hue Hanuman hain.","source":"Girija Brilliant"}} || F77, F24 || reveal
+Lekin is vishwas ki sabse mashhoor gawahi, ek aur professor ki hai. Ek aise aadmi ki, jo ise maanta hi nahi tha. || still || L084 || F18 || rehook
+Sudhir Mukherjee, Allahabad University mein economics padhaate the, aur log unhe Dada kehte the. || card || {"type":"label","props":{"kicker":"Dada","text":"Sudhir Mukherjee","sub":"Economics ke professor"}} || F21 || name
+Dada ne suna tha ki bahut se bhakt Baba ko Hanuman ji ka avatar maante hain, par unhe is baat par yakeen nahi tha. || still || m33 || F18, F66 || setup
+15 June 1968, Kainchi ka bhandara. || card || {"type":"date","props":{"big":"15 June 1968","sub":"Kainchi"}} || F18, F66 || stamp
+Dada Baba ke paas baithe the, ki Baba ne unka haath itni zor se pakda, ki unhe laga haath toot jayega. || still || n54 || F18, F66 || escalation
+"Maine dekha, wahan Babaji nahi, ek vishal bandar baitha tha." || card || {"type":"quote","props":{"text":"Maine dekha, wahan Babaji nahi, ek vishal bandar baitha tha.","source":"Dada Mukherjee"}} || F18 || reveal
+Poore sharir par lambe sunehre baal, kaala chehra, aur poonch pairon ke neeche dabi hui. || still || n55 || F66 || escalation
+Dada ne aankhen band keen, phir bhi woh roop saamne bana raha. || still || n55 || F18 || escalation
+Uske baad unhe bas itna yaad hai ki raat ke karib das baje, woh khet ke paas akele khade the. || still || m14 || F66 || setup
+Ashram lautne par Baba ne bas itna kaha, "Achha, theek hai." || still || T03 || F18, F66 || reveal
+Agle din logon ne bataya ki dono Shiv mandir ke saamne se achanak gaayab ho gaye the, aur phir pahadi ki choti par tehalte dikhe. || still || m15 || F66 || escalation
+Teesre din Dada ne Baba se kaha, "Mujhe aapke chamatkaron mein koi dilchaspi nahi hai." || card || {"type":"quote","props":{"text":"Mujhe aapke chamatkaron mein koi dilchaspi nahi hai.","source":"Dada Mukherjee"}} || F66 || reveal
+Jis aadmi ne sabse ajeeb cheez dekhi thi, wahi chamatkar nahi chahta tha. || still || m33 || F66 || maxim
+Par Dada ki kahani ki ek baat aksar chhoot jaati hai. Unke anubhav se pehle hi, bhakt Baba ko Hanuman keh rahe the. || still || L089 || F18, F8 || reveal
+Yaani yeh naam Baba ne khud ko nahi diya tha. Yeh naam diya tha bhakton ne, apne prem aur apne anubhavon se. || still || L102 || F8, F9, F77 || payoff
+Toh jab sab unhe Hanuman keh rahe the, tab Baba khud kya keh rahe the? || still || T01 || F8 || handoff
+
+@CH|Baba khud kya kehte the
+Shuru mein humne suna, darshan ko aane walon se Baba kehte the, "Yahan koi Baba nahi hai." || still || T01 || F56 || setup
+Koi kuch poochhta, toh kehte, "Bhagwan se poochho, ya Hanuman se. Main to ek saadharan aadmi hoon." || card || {"type":"quote","props":{"text":"Bhagwan se poochho, ya Hanuman se. Main to ek saadharan aadmi hoon.","source":"Neem Karoli Baba"}} || F57 || reveal
+Koi unka pata poochhta, toh kehte, "Main kisi Baba ko nahi jaanta. Hanuman ji ke mandir jaao, unse prarthana karo." || card || {"type":"quote","props":{"text":"Main kisi Baba ko nahi jaanta. Hanuman ji ke mandir jaao, unse prarthana karo.","source":"Neem Karoli Baba"}} || F7 || reveal
+Ek baar unhone kaha, "Main na saadhu hoon, na yeh jaanta hoon ki sant kya hota hai." || card || {"type":"quote","props":{"text":"Main na saadhu hoon, na yeh jaanta hoon ki sant kya hota hai.","source":"Neem Karoli Baba"}} || F28 || reveal
+Har baar, unki ungli apni taraf nahi, Hanuman ji ki taraf uthti thi. || card || {"type":"books","props":{"items":["Yahan koi Baba nahi","Main saadharan aadmi hoon","Main kisi Baba ko nahi jaanta"]}} || F7, F56, F57 || maxim
+Toh Hanuman ko woh kya maante the? Baba aksar kehte the, Hanuman, Ram ki saans hain. || card || {"type":"words","props":{"items":["Ram ki saans"]}} || F6, F67 || reveal
+Ram ke utne hi kareeb, jitni kisi ki apni saans. || still || L150 || F67 || payoff
+Lekin agar Baba khud ko kuch nahi maante the, toh woh jee kis cheez ke liye rahe the? Iska jawab unke jaane ke baad mila. || still || T05 || F73 || handoff
+
+@CH|Aakhri panne
+September 1973. || card || {"type":"date","props":{"big":"September 1973","sub":"Kainchi"}} || F68 || stamp
+Baba ne Kainchi chhodi, aur jaate hue kaha, "Aaj main Central Jail se hamesha ke liye chhoot gaya hoon." || card || {"type":"quote","props":{"text":"Aaj main Central Jail se hamesha ke liye chhoot gaya hoon.","source":"Neem Karoli Baba"}} || F68 || reveal
+Agra se lautte hue, Vrindavan ke ek hospital ke chhote se emergency kamre mein, unhe thodi der ke liye hosh aaya. || still || m17 || F68, SM39 || setup
+Unhone Gangajal maanga, aur dheere-dheere dohraane lage, Jai Jagdish Hare. Har baar, pehle se dheemi awaaz mein. || still || L115 || F68 || escalation
+11 September 1973, raat karib sava ek baje, Baba ne sharir chhod diya. || card || {"type":"date","props":{"big":"11 September 1973","sub":"Vrindavan"}} || F1, F68 || reveal
+Jis aadmi ko lakhon log bhagwan maante the, us hospital mein use kisi ne pehchaana tak nahi. || still || n57 || F68 || payoff
+Unke jaane ke baad, bhakton ko woh cheez dikhayi gayi, jo Baba ne khud likhi thi. || still || L054 || F73 || rehook
+Apne aakhri barson mein Baba roz apne kamre ka darwaza band karte, aur diary ke do panne likhte. || still || m25 || F73 || setup
+Sochiye, ek guru ki diary mein kya hoga? Kitne log aaye, kise aashirwaad diya, kaun sa chamatkar hua? || still || m25 || F73 || question
+Har din ki tareekh thi, jagah ka naam tha, aur phir do panne, jinme us din ki sabse badi baatein likhi thin. || still || m23 || F73 || escalation
+Ram, Ram, Ram, Ram. || card || {"type":"words","props":{"items":["Ram Ram Ram Ram"]}} || F73 || reveal || closes=L3
+Do poore panne. Agle din bhi. Aur uske agle din bhi. || still || m23 || F73 || escalation
+Aur Baba ki woh ungliyan, jo har waqt angoothe par chalti rehti thin? Woh ghabrahat nahi thi. || still || m24 || F74 || reveal
+Woh ungliyan mala ke manke thin, aur har thapki par ek hi naam tha, Ram. || still || m24 || F74 || payoff || closes=L1
+Toh kya Neem Karoli Baba sach mein Hanuman ji the? || card || {"type":"question","props":{"text":"Kya Neem Karoli Baba sach mein Hanuman ji the?"}} || F9 || question
+Unki zindagi ki zyaadatar kahaniyan unke bhakton ne likhi hain, aur un kahaniyon mein bhi, Baba ne kabhi nahi kaha ki woh Hanuman hain. || still || L041 || SM47, F8 || method
+Itihas yeh bata sakta hai ki yeh maanyata kahan se aayi. Par kaun bhagwan ka roop hai aur kaun nahi, iska faisla itihas nahi kar sakta. || card || {"type":"split","props":{"left":["Itihas","Maanyata kahan se aayi"],"right":["Aastha","Har bhakt ka apna jawab"]}} || F9 || payoff
+Lekin Hanuman ji ki pehchaan kya hai? Woh, jo apne liye kuch nahi maangte, jinke dil mein bas Ram hain. || still || L150 || F67 || setup
+Jo ladka kabhi talab ke kinare Hanuman ji ki murti rakhkar baitha tha, woh zindagi bhar wahi karta raha, jo Hanuman karte hain. || still || n15 || F61, F73 || reveal || closes=L2
+Jise duniya Hanuman kehti rahi, usne apne liye kabhi kuch nahi kaha, aur uski har saans mein, har ungli par, har panne par, bas Ram tha. || still || L150 || F73, F74, F6 || payoff
+Shayad isiliye, unke bhakton ko unmein Hanuman dikhe. || still || T01 || F9, F77 || payoff || closes=L0
+Aisi hi aur sachchi kahaniyon ke liye, Jad Tak ko subscribe kar lijiye. || card || {"type":"title","props":{"title":"Jad tak"}} || || cta

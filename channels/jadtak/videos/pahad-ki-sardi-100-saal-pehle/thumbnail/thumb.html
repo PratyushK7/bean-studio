@@ -1,0 +1,76 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- Jad Tak thumbnails for "100 saal pehle sardi..." : the video's own frames (art/frames) + code text, graded warmer and punchier.
+     ?v=1 the empty village (the title's promise: whole villages gone every winter)
+     ?v=2 the trend's winning layout (1920/1925 की ठंड, 13.6M and 6.6M): year tag, what was missing, "so what did they do?" + arrow
+     ?v=3 the old men left behind (the video's opening and climax) -->
+<style>
+@font-face { font-family: Khand; src: url(fonts/Khand-Bold.ttf); }
+html, body { margin: 0; width: 1280px; height: 720px; overflow: hidden; background: #000; }
+.f { position: absolute; inset: 0; }
+.bg { position: absolute; inset: 0; background-size: cover; background-position: center; }
+.t { position: absolute; font-family: Khand; line-height: .92; white-space: nowrap; }
+.gold { background: linear-gradient(#fff3b0, #ffc928 45%, #ff8a00); -webkit-background-clip: text; background-clip: text; color: transparent;
+        padding-top: .3em; margin-top: -.3em; filter: drop-shadow(0 0 2px #2a0d00) drop-shadow(5px 6px 0 #2a0d00) drop-shadow(0 0 18px rgba(0,0,0,.6)); }
+.white { color: #fff; filter: drop-shadow(4px 5px 0 #1a0800) drop-shadow(0 0 14px rgba(0,0,0,.7)); }
+.ice { background: linear-gradient(#ffffff, #d8f1ff 50%, #8fd3ff); -webkit-background-clip: text; background-clip: text; color: transparent;
+       padding-top: .3em; margin-top: -.3em; filter: drop-shadow(0 0 2px #001a2a) drop-shadow(5px 6px 0 #001a2a) drop-shadow(0 0 18px rgba(0,0,0,.6)); }
+.badge { position: absolute; font-family: Khand; color: #fff; background: #c4120c; padding: 6px 22px 2px; font-size: 64px; line-height: 1;
+         border-radius: 8px; box-shadow: 4px 5px 0 #3a0400; }
+.box { position: absolute; font-family: Khand; color: #fff; background: #111; padding: 4px 20px 0; line-height: 1; border-radius: 6px;
+       box-shadow: 4px 5px 0 rgba(0,0,0,.5); }
+svg.arrow { position: absolute; filter: drop-shadow(4px 5px 0 #3a0400); }
+</style></head><body>
+<div id="v1" class="f" hidden>
+  <div class="bg" style="background-image:url(../art/frames/q16.png); filter: saturate(1.15) contrast(1.12) brightness(1.02)"></div>
+  <div class="bg" style="background: linear-gradient(90deg, rgba(0,8,20,.93) 0%, rgba(0,8,20,.7) 38%, transparent 60%)"></div>
+  <div class="badge" style="left:48px; top:44px">साल 1901</div>
+  <div class="t white" style="left:46px; top:175px; font-size:120px">हर सर्दी</div>
+  <div class="t white" style="left:40px; top:330px; font-size:190px">पूरा गाँव</div>
+  <div class="t gold" style="left:44px; top:530px; font-size:165px">ख़ाली!</div>
+</div>
+<div id="v2" class="f" hidden>
+  <div class="bg" style="background-image:url(../art/frames/q121.png); filter: saturate(1.3) contrast(1.1) brightness(1.18)"></div>
+  <div class="bg" style="background: linear-gradient(180deg, rgba(10,4,0,.75) 0%, rgba(10,4,0,.35) 40%, transparent 60%)"></div>
+  <div class="badge" style="left:50%; transform: translateX(-50%); top:34px; font-size:104px; padding: 10px 34px 2px">1901 की ठंड</div>
+  <div class="t gold" style="left:0; right:0; top:200px; text-align:center; font-size:132px">हीटर नहीं था</div>
+  <div class="box" style="right:56px; top:350px; font-size:84px">तो क्या करते थे?</div>
+  <svg class="arrow" style="left:330px; top:380px" width="260" height="200" viewBox="0 0 260 200">
+    <path d="M240 20 C 170 40, 110 90, 60 150" fill="none" stroke="#e11a12" stroke-width="22" stroke-linecap="round"/>
+    <path d="M20 175 L 95 168 L 48 115 Z" fill="#e11a12" stroke="#e11a12" stroke-width="10" stroke-linejoin="round"/>
+  </svg>
+</div>
+<div id="v3" class="f" hidden>
+  <div class="bg" style="background-image:url(../art/frames/q147.png); filter: saturate(1.2) contrast(1.1) brightness(1.05)"></div>
+  <div class="bg" style="background: linear-gradient(200deg, rgba(10,4,0,.88) 0%, rgba(10,4,0,.5) 34%, transparent 55%)"></div>
+  <div class="t white" style="right:50px; top:40px; font-size:118px; text-align:right">गाँव में पीछे</div>
+  <div class="t gold" style="right:44px; top:175px; font-size:200px; text-align:right">सिर्फ़ बूढ़े</div>
+</div>
+<!-- ?v=4..6: the same three ideas on ChatGPT thumbnail art (gpt/images/003..005, the video's old man and family sheets attached) -->
+<div id="v4" class="f" hidden>
+  <div class="bg" style="background-image:url(gpt/images/003.png)"></div>
+  <div class="bg" style="background: linear-gradient(90deg, rgba(0,6,20,.9) 0%, rgba(0,6,20,.62) 36%, transparent 55%)"></div>
+  <div class="badge" style="left:44px; top:40px">साल 1901</div>
+  <div class="t white" style="left:42px; top:170px; font-size:120px">हर सर्दी</div>
+  <div class="t white" style="left:36px; top:325px; font-size:185px">पूरा गाँव</div>
+  <div class="t gold" style="left:40px; top:520px; font-size:165px">ख़ाली!</div>
+</div>
+<div id="v5" class="f" hidden>
+  <div class="bg" style="background-image:url(gpt/images/004.png)"></div>
+  <div class="bg" style="background: linear-gradient(180deg, rgba(0,4,16,.7) 0%, transparent 30%)"></div>
+  <div class="badge" style="left:36px; top:26px; font-size:84px">1901 की ठंड</div>
+  <div class="t gold" style="right:36px; top:22px; font-size:128px">हीटर नहीं था</div>
+  <div class="box" style="left:24px; top:450px; font-size:70px">तो क्या करते थे?</div>
+  <svg class="arrow" style="left:205px; top:495px" width="220" height="170" viewBox="0 0 220 170">
+    <path d="M20 15 C 70 40, 120 80, 160 120" fill="none" stroke="#e11a12" stroke-width="20" stroke-linecap="round"/>
+    <path d="M200 160 L 125 150 L 178 100 Z" fill="#e11a12" stroke="#e11a12" stroke-width="10" stroke-linejoin="round"/>
+  </svg>
+</div>
+<div id="v6" class="f" hidden>
+  <div class="bg" style="background-image:url(gpt/images/005.png)"></div>
+  <div class="bg" style="background: linear-gradient(200deg, rgba(10,4,0,.75) 0%, rgba(10,4,0,.35) 30%, transparent 50%)"></div>
+  <div class="t white" style="right:50px; top:36px; font-size:118px; text-align:right">गाँव में पीछे</div>
+  <div class="t gold" style="right:44px; top:170px; font-size:200px; text-align:right">सिर्फ़ बूढ़े</div>
+</div>
+<script>document.getElementById('v' + (new URLSearchParams(location.search).get('v') || 1)).hidden = false;</script>
+</body></html>

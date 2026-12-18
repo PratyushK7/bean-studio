@@ -1,0 +1,908 @@
+[
+ {
+  "n": 1,
+  "type": "character",
+  "name": "old man",
+  "prompt": "Create a 16:9 character reference sheet in a realistic photographic film style (35mm, natural light, muted earthy colours), plain light grey background, no text, no letters, no labels: a frail old Kumaoni man in his seventies with a thin white beard, a white cloth cap and a coarse grey woollen blanket around his shoulders. Show the same person from the front, in three-quarter view and from the side, full length, plus one close-up of the face, all clearly the same man."
+ },
+ {
+  "n": 2,
+  "type": "character",
+  "name": "family",
+  "prompt": "Create a 16:9 character reference sheet in a realistic photographic film style (35mm, natural light, muted earthy colours), plain light grey background, no text, no letters, no labels: a Kumaoni hill family: a Kumaoni man in his thirties in a white cap and a brown woollen coat, his wife in a long dark skirt, blouse and head scarf, a boy and a girl, and a grandmother in a grey shawl. Show the same persons from the front, in three-quarter view and from the side, full length, plus one close-up of each face, all clearly the same people."
+ },
+ {
+  "n": 3,
+  "type": "character",
+  "name": "bhotia trader",
+  "prompt": "Create a 16:9 character reference sheet in a realistic photographic film style (35mm, natural light, muted earthy colours), plain light grey background, no text, no letters, no labels: a Bhotia trader of the Kumaon Himalaya with a weathered face and a short dark moustache, in a long coarse grey-brown woollen coat, woollen trousers and a round woollen cap. Show the same person from the front, in three-quarter view and from the side, full length, plus one close-up of the face, all clearly the same man."
+ },
+ {
+  "n": 10,
+  "type": "scene",
+  "name": "q01",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a lower Kumaon hill village of two-storey stone houses with grey slate roofs on terraced slopes, oak and pine around in the dry winter around 1901, every door shut, no smoke from any roof, no people, bare trees, pale winter sun, wide shot, eerie stillness",
+  "refs": []
+ },
+ {
+  "n": 11,
+  "type": "scene",
+  "name": "q02",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: an empty paved courtyard of a Kumaon stone house in winter around 1901, wooden doors shut with iron latches, a broom leaning on the wall, dry leaves, terraced fields beyond, no people, medium shot",
+  "refs": []
+ },
+ {
+  "n": 12,
+  "type": "scene",
+  "name": "q03",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: empty terraced fields with dry stubble below a silent Kumaon hill village in winter, a single stone house, no people, no animals, pale haze, wide shot",
+  "refs": []
+ },
+ {
+  "n": 13,
+  "type": "scene",
+  "name": "q04",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a frail old Kumaoni man in his seventies with a thin white beard, a white cloth cap and a coarse grey woollen blanket around his shoulders, sitting alone on the stone steps of a shut two-storey stone house in an emptied lower-hill village in winter around 1901, every other door closed, wide shot, deep loneliness",
+  "refs": [
+   1
+  ]
+ },
+ {
+  "n": 14,
+  "type": "scene",
+  "name": "q05",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a frail old Kumaoni man in his seventies with a thin white beard, a white cloth cap and a coarse grey woollen blanket around his shoulders, holding a wooden staff, looking along a row of shut doors in an empty village lane in winter, medium close shot, watchful",
+  "refs": [
+   1
+  ]
+ },
+ {
+  "n": 15,
+  "type": "scene",
+  "name": "q06",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: an Indian census clerk in a dark coat and cap writing in a large ledger while a Kumaoni hill family stands at the door of their stone house in the autumn of 1900, the father giving names, terraced fields behind, medium wide shot, matter of fact",
+  "refs": []
+ },
+ {
+  "n": 16,
+  "type": "scene",
+  "name": "q07",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a high Himalayan valley village of flat-roofed stone houses under deep snow, no footprints, no smoke, a frozen river below, huge white peaks around, wide shot, complete emptiness",
+  "refs": []
+ },
+ {
+  "n": 17,
+  "type": "scene",
+  "name": "q08",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a long line of Kumaoni hill families walking down a steep mountain road in early November around 1905, the plough cattle walking in front carrying almost nothing, men, women and children behind them with bundles on their heads, wide shot, morning light",
+  "refs": []
+ },
+ {
+  "n": 18,
+  "type": "scene",
+  "name": "q10",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: steep Kumaon hill terraces in early winter under a heavy grey overcast sky, the soil dry and bare where the wheat should have come up, wide shot, anxious stillness",
+  "refs": []
+ },
+ {
+  "n": 19,
+  "type": "scene",
+  "name": "q13",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a Bhotia trader of the Kumaon Himalaya with a weathered face and a short dark moustache, in a long coarse grey-brown woollen coat, woollen trousers and a round woollen cap, leading a line of pack sheep and goats with small twin saddle bags over a high stony pass in summer, the bare Tibetan plateau behind, wide shot, bright thin light",
+  "refs": [
+   3
+  ]
+ },
+ {
+  "n": 20,
+  "type": "scene",
+  "name": "q14",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a high Himalayan village of flat-roofed stone houses above a deep river gorge in summer around 1900, pack sheep resting in a yard, women spinning wool on a roof, wide shot, clear light",
+  "refs": []
+ },
+ {
+  "n": 21,
+  "type": "scene",
+  "name": "q15",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a Bhotia trader of the Kumaon Himalaya with a weathered face and a short dark moustache, in a long coarse grey-brown woollen coat, woollen trousers and a round woollen cap, unloading small bags of salt and wool from pack sheep in a Kumaon hill village, villagers holding brass bowls to buy salt, medium shot, busy",
+  "refs": [
+   3
+  ]
+ },
+ {
+  "n": 22,
+  "type": "scene",
+  "name": "q16",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a heavy snowstorm sweeping over a high Himalayan stone village in November, roofs disappearing under snow, a lone figure struggling between houses, wide shot, harsh white light",
+  "refs": []
+ },
+ {
+  "n": 23,
+  "type": "scene",
+  "name": "q17",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a Bhotia trader of the Kumaon Himalaya with a weathered face and a short dark moustache, in a long coarse grey-brown woollen coat, woollen trousers and a round woollen cap and his family leading loaded sheep, goats and ponies down the path out of their high stone village at the start of winter around 1901, doors shut behind them, first snow on the slopes, wide shot, quiet farewell",
+  "refs": [
+   3
+  ]
+ },
+ {
+  "n": 24,
+  "type": "scene",
+  "name": "q18",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: Bhotia women of the Kumaon Himalaya in long dark woollen robes, silver ornaments and head cloths and children sitting outside tents and low stone shelters at a winter camp beside a wide river in a lower valley around 1905, flocks of sheep and goats, smoke from cooking fires, wide shot",
+  "refs": []
+ },
+ {
+  "n": 25,
+  "type": "scene",
+  "name": "q19",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a Bhotia trader of the Kumaon Himalaya with a weathered face and a short dark moustache, in a long coarse grey-brown woollen coat, woollen trousers and a round woollen cap and Bhotia women of the Kumaon Himalaya in long dark woollen robes, silver ornaments and head cloths, driving a line of pack sheep and goats back up a high valley path in May, snow retreating on the peaks ahead, wide shot, the yearly climb home",
+  "refs": [
+   3
+  ]
+ },
+ {
+  "n": 26,
+  "type": "scene",
+  "name": "q20",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: an Englishman of the 1900s in a tweed coat and a pith helmet, seen from behind, writing in a notebook at a folding camp table outside his tent, a Bhotia winter camp of tents and smoke beyond him by a river, around 1905, medium wide shot",
+  "refs": []
+ },
+ {
+  "n": 27,
+  "type": "scene",
+  "name": "q21",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: Bhotia men and women marking out a flat open spot at the edge of their winter camp, laying a ring of stones, others watching from the tents, afternoon light, medium wide shot",
+  "refs": []
+ },
+ {
+  "n": 28,
+  "type": "scene",
+  "name": "q22",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: night at a Bhotia winter camp around 1905: young men and women in woollen robes sitting around a fire, singing, their faces lit warm by the flames, stars above the dark hills, medium shot, joyful and respectful",
+  "refs": []
+ },
+ {
+  "n": 29,
+  "type": "scene",
+  "name": "q23",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: two young Bhotia women in dark woollen robes standing on a grassy ridge, each holding one end of a long white sheet and waving it high in the wind, a wide valley below, medium wide shot, playful",
+  "refs": []
+ },
+ {
+  "n": 30,
+  "type": "scene",
+  "name": "q24",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: an extreme wide view across a Himalayan valley: on the far ridge a tiny white sheet waving between two small figures, the whole valley between, soft afternoon light, sense of distance",
+  "refs": []
+ },
+ {
+  "n": 31,
+  "type": "scene",
+  "name": "q25",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: an older Bhotia woman singing by firelight with her eyes closed, silver ornaments catching the light, other faces around the fire smiling, close shot, warm",
+  "refs": []
+ },
+ {
+  "n": 32,
+  "type": "scene",
+  "name": "q27",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a wide view from the last ridge of the Kumaon hills down to the flat forested Bhabar plain at their foot, morning haze over the forest, a path winding down, wide shot",
+  "refs": []
+ },
+ {
+  "n": 33,
+  "type": "scene",
+  "name": "q28",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a Kumaoni hill family: a Kumaoni man in his thirties in a white cap and a brown woollen coat, his wife in a long dark skirt, blouse and head scarf, a boy and a girl, and a grandmother in a grey shawl, in the courtyard of their slate-roofed stone house in Riuni, a prosperous village on the Ranikhet cart road, in the autumn of 1901, terraced fields behind, medium wide shot, ordinary day",
+  "refs": [
+   2
+  ]
+ },
+ {
+  "n": 34,
+  "type": "scene",
+  "name": "q29",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a clear autumn sky over harvested terraced fields in the Kumaon hills, mist lifting from the valley below, sheaves of millet drying, wide shot, fresh light",
+  "refs": []
+ },
+ {
+  "n": 35,
+  "type": "scene",
+  "name": "q30",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: green fields of young crops at the edge of a sal forest in the Bhabar at the foot of the hills, a small thatched hut, warm winter sun, wide shot",
+  "refs": []
+ },
+ {
+  "n": 36,
+  "type": "scene",
+  "name": "q31",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a Kumaoni man in his thirties in a white cap and a brown woollen coat, alone, scattering wheat seed by hand on a freshly ploughed hill terrace in autumn, his stone house above, medium shot",
+  "refs": [
+   2
+  ]
+ },
+ {
+  "n": 37,
+  "type": "scene",
+  "name": "q32",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: close view of wheat seeds lying on freshly turned dark soil of a hill terrace, a footprint beside them, soft autumn light, close shot",
+  "refs": []
+ },
+ {
+  "n": 38,
+  "type": "scene",
+  "name": "q33",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a Kumaoni hill family: a Kumaoni man in his thirties in a white cap and a brown woollen coat, his wife in a long dark skirt, blouse and head scarf, a boy and a girl, and a grandmother in a grey shawl, packing bedding, brass pots and grain into conical baskets in their courtyard and tying them with rope, cattle waiting by the gate, early November morning, medium shot",
+  "refs": [
+   2
+  ]
+ },
+ {
+  "n": 39,
+  "type": "scene",
+  "name": "q34",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a zigzag mountain bridle path dropping steeply through oak and pine toward the plains, a suspension bridge over a river far below, early morning, wide shot",
+  "refs": []
+ },
+ {
+  "n": 40,
+  "type": "scene",
+  "name": "q35",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: groups of Kumaoni villagers on a mountain path in early November around 1905, families with bundles and baskets, a boy driving cattle, an old woman with a stick, medium wide shot, busy",
+  "refs": []
+ },
+ {
+  "n": 41,
+  "type": "scene",
+  "name": "q37",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: temporary shelters of tree branches roofed with thatch and leaves in the flat Bhabar forest at the foot of the Kumaon hills in winter around 1905, cattle tethered, smoke from cooking fires, wide shot",
+  "refs": []
+ },
+ {
+  "n": 42,
+  "type": "scene",
+  "name": "q38",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: hill cattle grazing on green grass in the Bhabar in winter, the blue Kumaon hills rising behind, warm sun, wide shot",
+  "refs": []
+ },
+ {
+  "n": 43,
+  "type": "scene",
+  "name": "q39",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: two Kumaoni hill men sawing a felled sal log with a long two-man saw in a forest clearing in winter, sawdust in the sunlight, medium shot",
+  "refs": []
+ },
+ {
+  "n": 44,
+  "type": "scene",
+  "name": "q40",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a winter market in the foothills around 1910, hill men in woollens buying salt from sacks, lumps of jaggery, iron tools and bolts of cotton cloth at traders' stalls, medium wide shot, busy",
+  "refs": []
+ },
+ {
+  "n": 45,
+  "type": "scene",
+  "name": "q41",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a wide view of an emptied hill village of stone houses at the start of winter, and far below on the mountain path a long line of tiny figures with loads walking down toward the plains, wide shot, pale light",
+  "refs": []
+ },
+ {
+  "n": 46,
+  "type": "scene",
+  "name": "q42",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a Kumaon hill village in winter with thin smoke rising from several slate roofs, a woman carrying water, children in a courtyard, frost on the terraces, wide shot, alive",
+  "refs": []
+ },
+ {
+  "n": 47,
+  "type": "scene",
+  "name": "q43",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: an old Kumaoni woman in a dark shawl and her bare-headed, clean-shaven husband in a brown blanket, sitting in the winter sun on the wooden verandah of their stone house, seen from the side, medium shot, calm",
+  "refs": []
+ },
+ {
+  "n": 48,
+  "type": "scene",
+  "name": "q44",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: the dark low doorway of the ground-floor cattle room of an old two-storey Kumaon stone house, worn wooden door frame, straw on the threshold, slate roof above, medium shot, quiet",
+  "refs": []
+ },
+ {
+  "n": 49,
+  "type": "scene",
+  "name": "q45",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a traditional two-storey Kumaon hill house with thick dry-stone walls, a grey slate roof and a carved wooden verandah along the upper floor around 1901, a low dark doorway to the cattle room at ground level, an outside stone staircase to the upper floor, a paved courtyard, clear winter morning light, medium wide shot",
+  "refs": []
+ },
+ {
+  "n": 50,
+  "type": "scene",
+  "name": "q46",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: the low dark stone ground-floor cattle room of a Kumaon hill house at night, two small hill cows and a bullock lying on straw, their breath visible in the cold air, wooden ceiling planks above with a thin line of amber light from the family room, medium shot",
+  "refs": []
+ },
+ {
+  "n": 51,
+  "type": "scene",
+  "name": "q47",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: present day: a Garhwali villager in a woollen jacket leading two cows into the low ground-floor doorway of an old stone-and-timber house at dusk in winter, frost on the courtyard, medium shot",
+  "refs": []
+ },
+ {
+  "n": 52,
+  "type": "scene",
+  "name": "q48",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a small cooking fire on the earthen floor of a dim ground-floor room of a stone house, a pot on three stones, cattle resting nearby, smoke rising to the wooden plank ceiling, medium shot, warm",
+  "refs": []
+ },
+ {
+  "n": 53,
+  "type": "scene",
+  "name": "q49",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: inside the low upper room of an old Kumaon stone house on a winter night, wooden ceiling beams, small shuttered window, a hill family resting close together under thick dark woollen blankets on a wooden plank floor, warm firelight from the ground floor showing through gaps in the planks, medium wide shot",
+  "refs": []
+ },
+ {
+  "n": 54,
+  "type": "scene",
+  "name": "q52",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a low, dark, smoky room of a Garhwal village house in 1850, several people huddled close together for warmth, a small window letting in thin light, faces half in shadow, medium shot",
+  "refs": []
+ },
+ {
+  "n": 55,
+  "type": "scene",
+  "name": "q53",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: an English doctor of 1850 in a dark frock coat and a wide hat, seen from behind, writing notes by an oil lamp at a camp table at night, a sheet of paper and an inkpot, medium close shot",
+  "refs": []
+ },
+ {
+  "n": 56,
+  "type": "scene",
+  "name": "q54",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a Bhotia trader of the Kumaon Himalaya with a weathered face and a short dark moustache, in a long coarse grey-brown woollen coat, woollen trousers and a round woollen cap, walking on a mountain path behind a line of pack sheep and goats, spinning wool on a hand spindle as he walks, medium shot, steady rhythm",
+  "refs": [
+   3
+  ]
+ },
+ {
+  "n": 57,
+  "type": "scene",
+  "name": "q55",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: close view of weathered hands turning a wooden hand spindle, coarse grey wool drawn out from a bundle under the arm, close shot",
+  "refs": []
+ },
+ {
+  "n": 58,
+  "type": "scene",
+  "name": "q56",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a Bhotia trader of the Kumaon Himalaya with a weathered face and a short dark moustache, in a long coarse grey-brown woollen coat, woollen trousers and a round woollen cap, sitting at a simple wooden loom outside a small tent on a mountain meadow in the late morning, weaving a thick grey-brown woollen blanket, pack sheep resting, medium shot",
+  "refs": [
+   3
+  ]
+ },
+ {
+  "n": 59,
+  "type": "scene",
+  "name": "q59",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a simple meal on a brass plate in a Kumaon hill kitchen, dark brown finger millet rotis, a bowl of thick dark lentil soup, a little ghee, beside a clay hearth with glowing embers, close shot, warm",
+  "refs": []
+ },
+ {
+  "n": 60,
+  "type": "scene",
+  "name": "q61",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: rows of young green wheat on a Kumaon hill terrace in early winter, a stone wall at the edge, cool light, wide shot",
+  "refs": []
+ },
+ {
+  "n": 61,
+  "type": "scene",
+  "name": "q62",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a light layer of snow over green wheat seedlings on a hill terrace, the green tips showing through, soft morning light, close to medium shot",
+  "refs": []
+ },
+ {
+  "n": 62,
+  "type": "scene",
+  "name": "q63",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a thin, patchy, stunted rice and millet crop on Kumaon hill terraces under a hard pale sky in the autumn of 1907, bare patches of dry earth, wide shot, worry",
+  "refs": []
+ },
+ {
+  "n": 63,
+  "type": "scene",
+  "name": "q64",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: close view of a farmer's hand crumbling dry, cracked soil on a bare hill terrace where nothing has sprouted, close shot",
+  "refs": []
+ },
+ {
+  "n": 64,
+  "type": "scene",
+  "name": "q65",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a Kumaoni farmer standing at the edge of his bare terraced field looking up at heavy grey clouds that bring no rain, his face turned away, wide shot, anxious",
+  "refs": []
+ },
+ {
+  "n": 65,
+  "type": "scene",
+  "name": "q66",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: rain falling over Kumaon hill terraces in January, a fresh dusting of snow on the higher ridge, villagers watching from a doorway, wide shot, relief",
+  "refs": []
+ },
+ {
+  "n": 66,
+  "type": "scene",
+  "name": "q67",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: close view of thin green wheat shoots breaking through dark damp soil on a hill terrace after rain, drops of water on the leaves, close shot, fragile hope",
+  "refs": []
+ },
+ {
+  "n": 67,
+  "type": "scene",
+  "name": "q68",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: Kumaoni villagers working again on green terraced fields in bright winter sun, women weeding, a man with a hoe, smiles, wide shot",
+  "refs": []
+ },
+ {
+  "n": 68,
+  "type": "scene",
+  "name": "q69",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: withered, yellowed young wheat on dry cracked hill terraces under a harsh March sun, wide shot, loss",
+  "refs": []
+ },
+ {
+  "n": 69,
+  "type": "scene",
+  "name": "q70",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: sacks of grain stacked under a tin-roofed shed at a dusty market town at the foot of the Kumaon hills in the spring of 1908, a clerk with a ledger, medium wide shot, weary",
+  "refs": []
+ },
+ {
+  "n": 70,
+  "type": "scene",
+  "name": "q71",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: tired Kumaoni hill men walking down a dusty hill road in the heat with empty sacks over their shoulders, heat haze, wide shot, exhaustion",
+  "refs": []
+ },
+ {
+  "n": 71,
+  "type": "scene",
+  "name": "q72",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: close view of bare dusty feet and worn leather sandals walking on a hot stony mountain path, heat haze, close shot",
+  "refs": []
+ },
+ {
+  "n": 72,
+  "type": "scene",
+  "name": "q73",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a peach tree in pink blossom beside a Kumaon stone house in March, thin late winter light, wide shot, beauty with unease",
+  "refs": []
+ },
+ {
+  "n": 73,
+  "type": "scene",
+  "name": "q74",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: an empty woven grain basket upturned at the doorway of a stone house, pink peach petals scattered on the ground, medium close shot, quiet",
+  "refs": []
+ },
+ {
+  "n": 74,
+  "type": "scene",
+  "name": "q79",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a lower Kumaon hill village of two-storey stone houses with grey slate roofs on terraced slopes, oak and pine around in March, thin smoke rising again from the roofs, families arriving on the path with baskets and cattle, a peach tree in blossom, wide shot, homecoming",
+  "refs": []
+ },
+ {
+  "n": 75,
+  "type": "scene",
+  "name": "q80",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a Kumaoni hill family: a Kumaoni man in his thirties in a white cap and a brown woollen coat, his wife in a long dark skirt, blouse and head scarf, a boy and a girl, and a grandmother in a grey shawl, walking back up a mountain path in spring with their cattle and loads, red rhododendron trees in bloom, wide shot, hopeful morning light",
+  "refs": [
+   2
+  ]
+ },
+ {
+  "n": 76,
+  "type": "scene",
+  "name": "q81",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a frail old Kumaoni man in his seventies with a thin white beard, a white cloth cap and a coarse grey woollen blanket around his shoulders, smiling at the gate of his stone house as a Kumaoni hill family: a Kumaoni man in his thirties in a white cap and a brown woollen coat, his wife in a long dark skirt, blouse and head scarf, a boy and a girl, and a grandmother in a grey shawl, arrives up the path in spring with loaded baskets, medium shot, warm",
+  "refs": [
+   1,
+   2
+  ]
+ },
+ {
+  "n": 77,
+  "type": "scene",
+  "name": "q83",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: an English missionary of the 1900s in a dark coat and hat riding a hill pony up a mountain bridle path, seen from behind, Kumaoni villagers with loads passing him on their way down, medium wide shot",
+  "refs": []
+ },
+ {
+  "n": 78,
+  "type": "scene",
+  "name": "q85",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a traditional two-storey Kumaon hill house with thick dry-stone walls, a grey slate roof and a carved wooden verandah along the upper floor at dusk in winter around 1901, the low dark doorway of the ground floor half open, warm lamplight in the small upper window, frost on the courtyard, medium wide shot, a quiet secret",
+  "refs": []
+ },
+ {
+  "n": 79,
+  "type": "scene",
+  "name": "q88",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a tall old stone-and-timber Garhwal village house in winter, thin smoke rising from the slate roof, a low dark ground-floor doorway, frost on the courtyard, snow on the ridge behind, no people, wide shot, enduring",
+  "refs": []
+ },
+ {
+  "n": 80,
+  "type": "scene",
+  "name": "q89",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a wide panoramic view of the Kumaon Himalaya in early winter: from the snowy high valleys a line of people with pack sheep winds down, and from the terraced lower hills another line of families with cattle winds toward the forested plain below, wide shot, epic and calm",
+  "refs": []
+ },
+ {
+  "n": 81,
+  "type": "scene",
+  "name": "q91",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a Kumaoni hill family standing at the edge of their bare winter terrace around 1889, watching a line of other families with cattle going down the path toward the plains far below, medium wide shot, left behind",
+  "refs": []
+ },
+ {
+  "n": 82,
+  "type": "scene",
+  "name": "q92",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a present-day abandoned Kumaon courtyard, a rusted lock on an old carved wooden door, a dry peach tree, weeds between the paving stones, no people, overcast light, medium shot, stillness",
+  "refs": []
+ },
+ {
+  "n": 83,
+  "type": "scene",
+  "name": "q93",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: an unpaved cart road winding along a Kumaon ridge past a prosperous village of large stone houses with slate roofs around 1905, pine trees, a low stone parapet along the road, wide shot, clear light",
+  "refs": []
+ },
+ {
+  "n": 84,
+  "type": "scene",
+  "name": "q94",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: Kumaoni masons building an ordinary two-storey stone house around 1905, stacking dressed stones, wooden scaffolding, a slate pile beside them, medium shot",
+  "refs": []
+ },
+ {
+  "n": 85,
+  "type": "scene",
+  "name": "q95",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a large, fine two-storey Kumaon stone house of a prosperous family around 1905, deeply carved wooden windows and doors, a wide slate roof, a paved courtyard, medium wide shot, pride",
+  "refs": []
+ },
+ {
+  "n": 86,
+  "type": "scene",
+  "name": "q96",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: two loaded wooden carts on an unpaved hill cart road near Almora around 1905, sacks and bales of goods, Kumaoni men walking beside the carts, seen from behind, pine forest, medium wide shot",
+  "refs": []
+ },
+ {
+  "n": 87,
+  "type": "scene",
+  "name": "q97",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: two plough bullocks walking ahead down a winding hill cart road in early November, carrying only small, light bundles, a man walking behind them with a bundle on his head, wide shot, morning light",
+  "refs": []
+ },
+ {
+  "n": 88,
+  "type": "scene",
+  "name": "q98",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a Kumaoni family walking down a hill cart road in early November, the man, the woman and even the small children carrying bundles of bedding, brass pots and baskets on their heads, medium shot, determined",
+  "refs": []
+ },
+ {
+  "n": 89,
+  "type": "scene",
+  "name": "q99",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a small infant wrapped in wool tied safely among bundles on the back of a baggage pony walking down a mountain path, a mother's hand on the load, close to medium shot, tender",
+  "refs": []
+ },
+ {
+  "n": 90,
+  "type": "scene",
+  "name": "q100",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a sturdy young Kumaoni hill man carrying his frail old father, bare-headed and clean-shaven, wrapped in a brown blanket, on his back down a steep mountain path, seen from the side, other travellers behind, medium shot, devotion",
+  "refs": []
+ },
+ {
+  "n": 91,
+  "type": "scene",
+  "name": "q101",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a drove of laden Bhotia sheep and goats coming down a forest road in a cloud of dust, small bells on the animals' necks, drovers in long woollen coats whistling, sunlight through pine trees, wide shot",
+  "refs": []
+ },
+ {
+  "n": 92,
+  "type": "scene",
+  "name": "q102",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a long mountain road seen from above in early November, groups of families with loads and cattle spread along it going down toward the plains, wide shot, morning haze",
+  "refs": []
+ },
+ {
+  "n": 93,
+  "type": "scene",
+  "name": "q103",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: Bhotia women of the Kumaon Himalaya in long dark woollen robes, silver ornaments and head cloths weaving on simple looms and spinning wool outside tents at a winter camp by a river, children beside them, flocks resting, afternoon light, medium shot",
+  "refs": []
+ },
+ {
+  "n": 94,
+  "type": "scene",
+  "name": "q104",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a small separate stone cowshed with a slate roof built beside a two-storey Garhwal stone house around 1910, cattle inside the shed, the house's ground floor used for storage, medium wide shot",
+  "refs": []
+ },
+ {
+  "n": 95,
+  "type": "scene",
+  "name": "q105",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a lone Kumaon stone house at first light after a deep winter night, frost on the slate roof and the terraces around, thin smoke rising from the roof, pale cold dawn sky, wide shot, the night survived",
+  "refs": []
+ },
+ {
+  "n": 96,
+  "type": "scene",
+  "name": "q106",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a Kumaoni householder handing a folded cotton quilt and a woollen blanket to a clean-shaven, bare-headed elderly family priest in a white dhoti and an off-white shawl in a stone courtyard on a winter morning around 1905, medium shot, respectful",
+  "refs": []
+ },
+ {
+  "n": 97,
+  "type": "scene",
+  "name": "q107",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: close view of a thick cotton-filled quilt with simple running stitches, folded on an old carved wooden chest in a dim stone room, warm side light, close shot",
+  "refs": []
+ },
+ {
+  "n": 98,
+  "type": "scene",
+  "name": "q110",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: close view of a line of laden pack sheep and goats with small twin saddle bags coming down a stony high path at the start of winter, first snow on the slopes behind, medium close shot, steady",
+  "refs": []
+ },
+ {
+  "n": 99,
+  "type": "scene",
+  "name": "q111",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a Bhotia trader of the Kumaon Himalaya with a weathered face and a short dark moustache, in a long coarse grey-brown woollen coat, woollen trousers and a round woollen cap, bargaining beside bales of wool and sacks of salt at a summer trading camp of tents on a bare high plateau, yaks resting far behind, medium shot, busy",
+  "refs": [
+   3
+  ]
+ },
+ {
+  "n": 100,
+  "type": "scene",
+  "name": "q112",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: close view of an Englishman's hand writing with a pen in a leather field notebook on a camp table, a blurred winter camp of tents and smoke behind, the page unreadable, close shot",
+  "refs": []
+ },
+ {
+  "n": 101,
+  "type": "scene",
+  "name": "q113",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: two young Bhotia women in dark woollen robes and silver ornaments laughing together by a camp fire at night, warm firelight on their faces, close shot, joyful and respectful",
+  "refs": []
+ },
+ {
+  "n": 102,
+  "type": "scene",
+  "name": "q114",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: close view of two hands gripping the corner of a long white sheet snapping in the mountain wind, the blue valley far below, close shot",
+  "refs": []
+ },
+ {
+  "n": 103,
+  "type": "scene",
+  "name": "q115",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a loaded wooden cart arriving at a bustling foothill market town around 1905, men unloading sacks, traders' stalls, dust in the sunlight, medium wide shot",
+  "refs": []
+ },
+ {
+  "n": 104,
+  "type": "scene",
+  "name": "q118",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: seen over the shoulder of a rider on a hill pony, a stream of Kumaoni villagers with loads, children and cattle coming down the bridle path toward him in early November, medium wide shot",
+  "refs": []
+ },
+ {
+  "n": 105,
+  "type": "scene",
+  "name": "q119",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: close view of small brass bells hanging on the neck of a laden pack goat walking down a forest road, dust glowing in the sunlight, close shot",
+  "refs": []
+ },
+ {
+  "n": 106,
+  "type": "scene",
+  "name": "q120",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: two Kumaoni men tying a roof of leaves and thatch onto a frame of branches for a winter shelter in the Bhabar forest, medium shot",
+  "refs": []
+ },
+ {
+  "n": 107,
+  "type": "scene",
+  "name": "q121",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: present day, the dim ground floor of an old Garhwal stone house in winter, two cows inside on straw, a woman tending a small cooking fire in a corner, smoke rising to the wooden ceiling, medium shot, real and quiet",
+  "refs": []
+ },
+ {
+  "n": 108,
+  "type": "scene",
+  "name": "q122",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: an English doctor of 1850 in a dark frock coat and a wide hat, seen from behind, arriving at a small Garhwal village of low stone houses in 1850, villagers watching from low doorways, wide shot",
+  "refs": []
+ },
+ {
+  "n": 109,
+  "type": "scene",
+  "name": "q123",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a stack of finished thick grey-brown woollen blankets beside a simple loom at a Bhotia camp, a ball of wool and a spindle on top, medium close shot",
+  "refs": []
+ },
+ {
+  "n": 110,
+  "type": "scene",
+  "name": "q124",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: close view of an elderly priest's hands receiving a folded cotton quilt from a householder's hands, a stone courtyard behind, winter light, close shot",
+  "refs": []
+ },
+ {
+  "n": 111,
+  "type": "scene",
+  "name": "q126",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a nearly empty woven grain basket in a dim stone storeroom in the autumn of 1907, a few grains at the bottom, an empty brass measure beside it, close to medium shot, worry",
+  "refs": []
+ },
+ {
+  "n": 112,
+  "type": "scene",
+  "name": "q127",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: close view of raindrops and wet snowflakes falling on dark terrace soil, a few drops caught on a stone wall, close shot, relief",
+  "refs": []
+ },
+ {
+  "n": 113,
+  "type": "scene",
+  "name": "q128",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a long queue of tired Kumaoni hill men holding folded grain orders outside a tin-roofed grain shed at the foot of the hills in the heat of 1908, medium wide shot, weary",
+  "refs": []
+ },
+ {
+  "n": 114,
+  "type": "scene",
+  "name": "q129",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: close view of a few silver rupee coins in an open palm held over an empty brass plate, dim light, close shot, helpless",
+  "refs": []
+ },
+ {
+  "n": 115,
+  "type": "scene",
+  "name": "q130",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: close to medium view of two plough bullocks walking in front down a stony mountain road in early November, a family behind them with bundles on their heads, morning light, medium shot",
+  "refs": []
+ },
+ {
+  "n": 116,
+  "type": "scene",
+  "name": "q131",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: close view of coarse grey salt being poured from a small woollen saddle bag into a villager's brass bowl, a pack sheep's flank beside it, close shot",
+  "refs": []
+ },
+ {
+  "n": 117,
+  "type": "scene",
+  "name": "q132",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: close view of two plough bullocks' legs and hooves on a dusty hill cart road, small light bundles tied on their backs, close shot",
+  "refs": []
+ },
+ {
+  "n": 118,
+  "type": "scene",
+  "name": "q133",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a small Kumaoni girl of about seven steadying a bundle of bedding on her head with both hands as she walks down a hill road behind her family, medium close shot, determined",
+  "refs": []
+ },
+ {
+  "n": 119,
+  "type": "scene",
+  "name": "q134",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: two Kumaoni hill men ploughing a field with bullocks at the edge of the sal forest in the Bhabar in winter sun, green crops in the next field, wide shot",
+  "refs": []
+ },
+ {
+  "n": 120,
+  "type": "scene",
+  "name": "q135",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: close view of a sack of salt and a bolt of cotton cloth being tied onto a hill pony at a foothill market, hands pulling the rope tight, medium close shot",
+  "refs": []
+ },
+ {
+  "n": 121,
+  "type": "scene",
+  "name": "q136",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: the open doorway of a small separate stone cowshed with cattle inside on straw, a two-storey Garhwal stone house beyond it across a paved courtyard, around 1910, medium shot",
+  "refs": []
+ },
+ {
+  "n": 122,
+  "type": "scene",
+  "name": "q137",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: present day, the slate rooftops of an old Garhwal hill village in winter seen from above, thin smoke rising from a few houses, snow on the ridge behind, wide shot",
+  "refs": []
+ },
+ {
+  "n": 123,
+  "type": "scene",
+  "name": "q139",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a Bhotia trader of the Kumaon Himalaya with a weathered face and a short dark moustache, in a long coarse grey-brown woollen coat, woollen trousers and a round woollen cap, standing on a high meadow with his flock of sheep around him, spinning wool on a hand spindle, snow peaks behind, wide shot",
+  "refs": [
+   3
+  ]
+ },
+ {
+  "n": 124,
+  "type": "scene",
+  "name": "q140",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: close view of a weathered hand passing a wooden shuttle through coarse grey-brown wool on a simple loom, close shot",
+  "refs": []
+ },
+ {
+  "n": 125,
+  "type": "scene",
+  "name": "q141",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: close view of a small brass pot of thick dark gahat dal simmering on a clay hearth with glowing embers, close shot, warm",
+  "refs": []
+ },
+ {
+  "n": 126,
+  "type": "scene",
+  "name": "q142",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: close view of a plain bowl of dark finger-millet porridge on a wooden plank floor beside a clay hearth, dim light, close shot",
+  "refs": []
+ },
+ {
+  "n": 127,
+  "type": "scene",
+  "name": "q143",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a Kumaon hill terrace of ripe golden wheat in April, a sickle resting on the stone wall at the edge, clear light, wide shot",
+  "refs": []
+ },
+ {
+  "n": 128,
+  "type": "scene",
+  "name": "q144",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: heavy grey clouds over a dry Kumaon ridge and bare brown terraces, no rain falling, a single bare tree, wide shot, waiting",
+  "refs": []
+ },
+ {
+  "n": 129,
+  "type": "scene",
+  "name": "q145",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: present day, an old Kumaoni grandmother in a shawl telling stories to two grandchildren by a hearth in a hill house on a winter evening, warm firelight, medium shot",
+  "refs": []
+ },
+ {
+  "n": 130,
+  "type": "scene",
+  "name": "q146",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a shut two-storey Kumaon stone house at night in deep winter, warm firelight showing under the wooden door and through the cracks of a small shutter, frost on the steps, medium shot, quiet",
+  "refs": []
+ },
+ {
+  "n": 131,
+  "type": "scene",
+  "name": "q147",
+  "prompt": "16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a frail old Kumaoni man in his seventies with a thin white beard, a white cloth cap and a coarse grey woollen blanket around his shoulders, standing at the gate of his stone house in Riuni in early November 1901, seen from behind, watching a Kumaoni hill family: a Kumaoni man in his thirties in a white cap and a brown woollen coat, his wife in a long dark skirt, blouse and head scarf, a boy and a girl, and a grandmother in a grey shawl, walk away down the mountain path with loaded baskets and their cattle, medium wide shot, quiet farewell",
+  "refs": [
+   1,
+   2
+  ]
+ }
+]

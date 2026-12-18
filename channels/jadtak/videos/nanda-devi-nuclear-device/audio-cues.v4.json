@@ -1,0 +1,568 @@
+{
+ "_about": "Audio plan for script v4 (LOCKED, owner-approved 17 Dec 2026). Read by remotion/make_music.py. Anchors are script.json lines (number + the start of the spoken Devanagari). 11 cues from the plan's emotion map; Ishikari Lore stands in for the Indian motif until the YouTube Audio Library is reachable through neo. Waiting for the owner's listen.",
+ "mix": {
+  "voice_lufs": -14.5,
+  "voice_true_peak": -2.5,
+  "track_lufs": -18,
+  "gap_db": -3,
+  "speech_db": -10,
+  "presence_dip_db": -5,
+  "music_ceiling": -14,
+  "duck_attack": 0.12,
+  "duck_release": 0.7,
+  "leveller_above_db": 3,
+  "leveller_ratio": 3,
+  "xfade_in": 1.5,
+  "xfade_out": 2.0,
+  "in_lead": 0.3,
+  "out_overrun": 0.2,
+  "open_fade": 2.5,
+  "end_fade": 6.0,
+  "tail": 6.0
+ },
+ "chapters": [
+  {
+   "track": "Dark Fog",
+   "offset": 0,
+   "trim_db": 0.0,
+   "role": "dread: the storm, the radio, the order"
+  },
+  {
+   "track": "Ishikari Lore",
+   "offset": 0,
+   "trim_db": 0.0,
+   "role": "the motif (Eastern flute, stand-in until the bansuri track): sixty years, the promises, the title",
+   "from": {
+    "line": 13,
+    "text": "साठ साल बाद भी",
+    "at": "start"
+   }
+  },
+  {
+   "track": "Covert Affair",
+   "offset": 0,
+   "trim_db": 0.0,
+   "role": "Cold War intrigue: China's bomb, the party, the plan, Kohli's 'bakwaas'",
+   "from": {
+    "line": 19,
+    "text": "अक्टूबर 1964 में",
+    "at": "start"
+   }
+  },
+  {
+   "track": "Dhaka",
+   "offset": 0,
+   "trim_db": 0.0,
+   "role": "awe, then tenderness: the ridge and the warm capsules",
+   "from": {
+    "line": 37,
+    "text": "सितंबर 1965 में",
+    "at": "start"
+   }
+  },
+  {
+   "track": "Danger Storm",
+   "offset": 0,
+   "trim_db": 0.0,
+   "role": "danger rising: Bishop's notes to 16 October, Wangyal",
+   "from": {
+    "line": 45,
+    "text": "ऊपर मौसम रोज़ बिगड़ रहा ",
+    "at": "start"
+   }
+  },
+  {
+   "track": "Dark Times",
+   "offset": 0,
+   "trim_db": 0.0,
+   "role": "anger and a heavy choice: the order, McCarthy, the boxes tied down",
+   "from": {
+    "line": 57,
+    "text": "नीचे एडवांस बेस पर",
+    "at": "start"
+   }
+  },
+  {
+   "track": "Gathering Darkness",
+   "offset": 0,
+   "trim_db": 0.0,
+   "role": "suspense, then shock: May 1966, the missing ledge, the failed searches",
+   "from": {
+    "line": 71,
+    "text": "मई 1966 में",
+    "at": "start"
+   }
+  },
+  {
+   "track": "Darkest Child",
+   "offset": 0,
+   "trim_db": 0.0,
+   "role": "eerie wonder: the Nanda Kot cave",
+   "from": {
+    "line": 81,
+    "text": "फिर एक इशारा मिला",
+    "at": "start"
+   }
+  },
+  {
+   "track": "Spy Glass",
+   "offset": 0,
+   "trim_db": 0.0,
+   "role": "political tension, easing at the committee's result: 1978",
+   "from": {
+    "line": 91,
+    "text": "12 अप्रैल 1978 को",
+    "at": "start"
+   }
+  },
+  {
+   "track": "Heartbreaking",
+   "offset": 0,
+   "trim_db": 0.0,
+   "role": "grief, the emotional low: Raini 2021",
+   "from": {
+    "line": 98,
+    "text": "7 फ़रवरी 2021",
+    "at": "start"
+   }
+  },
+  {
+   "track": "Ishikari Lore",
+   "offset": 0,
+   "trim_db": 0.0,
+   "role": "the motif returns: McCarthy, Kohli's 'sad chapter', the answer, the callback, the closing",
+   "from": {
+    "line": 110,
+    "text": "जिम मैकार्थी को 1971 में",
+    "at": "start"
+   }
+  }
+ ],
+ "holds": [
+  {
+   "line": 12,
+   "text": "उसके बाद उसे किसी ने नही",
+   "where": "after",
+   "min_gap": 1.0,
+   "why": "nobody saw it again"
+  },
+  {
+   "line": 17,
+   "text": "ये कहानी है",
+   "where": "after",
+   "min_gap": 3.0,
+   "why": "music moment: the title"
+  },
+  {
+   "line": 36,
+   "text": "कुछ ही महीनों बाद",
+   "where": "after",
+   "min_gap": 3.0,
+   "why": "music moment: end of Ch 1"
+  },
+  {
+   "line": 68,
+   "text": "और सब",
+   "where": "after",
+   "min_gap": 3.0,
+   "why": "music moment: the climbers come down, the machine stays"
+  },
+  {
+   "line": 70,
+   "text": "बस सात महीने का इंतज़ार ",
+   "where": "after",
+   "min_gap": 2.5,
+   "why": "music moment: end of Ch 2, seven months"
+  },
+  {
+   "line": 73,
+   "text": "कैंप फ़ोर पर जनरेटर नहीं",
+   "where": "after",
+   "min_gap": 1.0,
+   "why": "silence before the ledge"
+  },
+  {
+   "line": 74,
+   "text": "जनरेटर तो छोड़िए",
+   "where": "after",
+   "min_gap": 2.5,
+   "why": "the ledge is gone"
+  },
+  {
+   "line": 80,
+   "text": "कुछ नहीं मिला",
+   "where": "after",
+   "min_gap": 1.0,
+   "why": "nothing found"
+  },
+  {
+   "line": 89,
+   "text": "मैकार्थी मानते हैं कि नं",
+   "where": "after",
+   "min_gap": 3.0,
+   "why": "music moment: it buried itself"
+  },
+  {
+   "line": 104,
+   "text": "दो सौ से ज़्यादा लोग मार",
+   "where": "after",
+   "min_gap": 2.0,
+   "why": "more than 200 dead"
+  },
+  {
+   "line": 112,
+   "text": "जाने से पहले उन्होंने कह",
+   "where": "after",
+   "min_gap": 4.0,
+   "why": "music moment: the sad chapter"
+  },
+  {
+   "line": 114,
+   "text": "सच ये है",
+   "where": "after",
+   "min_gap": 1.0,
+   "why": "nobody knows"
+  },
+  {
+   "line": 123,
+   "text": "छूने में",
+   "where": "after",
+   "min_gap": 4.0,
+   "why": "music moment: still warm"
+  }
+ ],
+ "reduce": [
+  {
+   "id": "R1",
+   "what": "the real fear: the motif darkens",
+   "from": {
+    "line": 118,
+    "text": "असली डर कहीं और है",
+    "at": "start"
+   },
+   "to": {
+    "line": 120,
+    "text": "और हिमालय के ग्लेशियर अब",
+    "at": "end"
+   },
+   "db": -4,
+   "fade_in": 1.5,
+   "fade_out": 2.0,
+   "lowpass": 900
+  }
+ ],
+ "silences": [
+  {
+   "id": "S1",
+   "what": "a breath of silence, then the empty ledge",
+   "out": {
+    "line": 73,
+    "text": "कैंप फ़ोर पर जनरेटर नहीं",
+    "at": "end"
+   },
+   "out_fade": 0.6,
+   "back": {
+    "line": 74,
+    "text": "जनरेटर तो छोड़िए",
+    "at": "end"
+   },
+   "back_fade": 1.5
+  }
+ ],
+ "sfx": [
+  {
+   "id": "hits",
+   "files": [
+    "hit-low.wav"
+   ],
+   "hits": [
+    {
+     "line": 6,
+     "text": "एक ऐसी मशीन",
+     "at": "start"
+    },
+    {
+     "line": 12,
+     "text": "उसके बाद उसे किसी ने नही",
+     "at": "start"
+    },
+    {
+     "line": 74,
+     "text": "जनरेटर तो छोड़िए",
+     "at": "start"
+    },
+    {
+     "line": 80,
+     "text": "कुछ नहीं मिला",
+     "at": "start"
+    },
+    {
+     "line": 104,
+     "text": "दो सौ से ज़्यादा लोग मार",
+     "at": "start"
+    },
+    {
+     "line": 114,
+     "text": "सच ये है",
+     "at": "start"
+    }
+   ],
+   "level_db": -14,
+   "under_speech_db": -4
+  },
+  {
+   "id": "risers",
+   "files": [
+    "riser-3s.wav"
+   ],
+   "hits": [
+    {
+     "line": 9,
+     "text": "तब कोहली वो हुक्म देते ह",
+     "at": "start",
+     "offset": -3.0
+    },
+    {
+     "line": 57,
+     "text": "नीचे एडवांस बेस पर",
+     "at": "start",
+     "offset": -3.0
+    },
+    {
+     "line": 72,
+     "text": "वहाँ जो मिला",
+     "at": "start",
+     "offset": -3.0
+    },
+    {
+     "line": 81,
+     "text": "फिर एक इशारा मिला",
+     "at": "start",
+     "offset": -3.0
+    },
+    {
+     "line": 118,
+     "text": "असली डर कहीं और है",
+     "at": "start",
+     "offset": -3.0
+    }
+   ],
+   "level_db": -20,
+   "under_speech_db": -4
+  },
+  {
+   "id": "swells",
+   "files": [
+    "swell-soft.wav"
+   ],
+   "hits": [
+    {
+     "line": 3,
+     "text": "ये हैं नेवी के कैप्टन एम",
+     "at": "start"
+    },
+    {
+     "line": 19,
+     "text": "अक्टूबर 1964 में",
+     "at": "start"
+    },
+    {
+     "line": 37,
+     "text": "सितंबर 1965 में",
+     "at": "start"
+    },
+    {
+     "line": 51,
+     "text": "फिर आया 16 अक्टूबर",
+     "at": "start"
+    },
+    {
+     "line": 71,
+     "text": "मई 1966 में",
+     "at": "start"
+    },
+    {
+     "line": 86,
+     "text": "कुछ फ़ीट नीचे एक गोल गुफ",
+     "at": "start"
+    },
+    {
+     "line": 91,
+     "text": "12 अप्रैल 1978 को",
+     "at": "start"
+    },
+    {
+     "line": 98,
+     "text": "7 फ़रवरी 2021",
+     "at": "start"
+    }
+   ],
+   "level_db": -22,
+   "under_speech_db": -3
+  }
+ ],
+ "ambience": [
+  {
+   "id": "blizzard-open",
+   "file": "amb-blizzard.wav",
+   "from": {
+    "line": 1,
+    "text": "बर्फ़ के तूफ़ान के बीच",
+    "at": "start"
+   },
+   "to": {
+    "line": 12,
+    "text": "उसके बाद उसे किसी ने नही",
+    "at": "end"
+   },
+   "level_db": -25,
+   "under_speech_db": -6,
+   "fade_in": 2.0,
+   "fade_out": 3.0
+  },
+  {
+   "id": "radio-1",
+   "file": "amb-radio-static.wav",
+   "from": {
+    "line": 2,
+    "text": "कैंप फ़ोर",
+    "at": "start"
+   },
+   "to": {
+    "line": 2,
+    "text": "कैंप फ़ोर",
+    "at": "end"
+   },
+   "level_db": -27,
+   "under_speech_db": -3,
+   "fade_in": 2.0,
+   "fade_out": 3.0
+  },
+  {
+   "id": "radio-2",
+   "file": "amb-radio-static.wav",
+   "from": {
+    "line": 8,
+    "text": "फिर रेडियो में रुक-रुककर",
+    "at": "start"
+   },
+   "to": {
+    "line": 10,
+    "text": "जल्दी वापस आओ",
+    "at": "end"
+   },
+   "level_db": -27,
+   "under_speech_db": -3,
+   "fade_in": 2.0,
+   "fade_out": 3.0
+  },
+  {
+   "id": "wind-ridge",
+   "file": "amb-mountain-wind.wav",
+   "from": {
+    "line": 37,
+    "text": "सितंबर 1965 में",
+    "at": "start"
+   },
+   "to": {
+    "line": 40,
+    "text": "वजह थी",
+    "at": "end"
+   },
+   "level_db": -28,
+   "under_speech_db": -6,
+   "fade_in": 2.0,
+   "fade_out": 3.0
+  },
+  {
+   "id": "fire-tent",
+   "file": "amb-fire.wav",
+   "from": {
+    "line": 41,
+    "text": "रात को शेरपा उन्हें अपने",
+    "at": "start"
+   },
+   "to": {
+    "line": 43,
+    "text": "पर शेरपाओं को कभी बताया ",
+    "at": "end"
+   },
+   "level_db": -29,
+   "under_speech_db": -6,
+   "fade_in": 2.0,
+   "fade_out": 3.0
+  },
+  {
+   "id": "blizzard-16oct",
+   "file": "amb-blizzard.wav",
+   "from": {
+    "line": 45,
+    "text": "ऊपर मौसम रोज़ बिगड़ रहा ",
+    "at": "start"
+   },
+   "to": {
+    "line": 68,
+    "text": "और सब",
+    "at": "end"
+   },
+   "level_db": -27,
+   "under_speech_db": -6,
+   "fade_in": 2.0,
+   "fade_out": 3.0
+  },
+  {
+   "id": "wind-may",
+   "file": "amb-mountain-wind.wav",
+   "from": {
+    "line": 71,
+    "text": "मई 1966 में",
+    "at": "start"
+   },
+   "to": {
+    "line": 80,
+    "text": "कुछ नहीं मिला",
+    "at": "end"
+   },
+   "level_db": -29,
+   "under_speech_db": -6,
+   "fade_in": 2.0,
+   "fade_out": 3.0
+  },
+  {
+   "id": "wind-nandakot",
+   "file": "amb-mountain-wind.wav",
+   "from": {
+    "line": 84,
+    "text": "1968 में उसके सिग्नल बंद",
+    "at": "start"
+   },
+   "to": {
+    "line": 88,
+    "text": "यानी नंदा कोट वाली मशीन ",
+    "at": "end"
+   },
+   "level_db": -30,
+   "under_speech_db": -6,
+   "fade_in": 2.0,
+   "fade_out": 3.0
+  },
+  {
+   "id": "wind-callback",
+   "file": "amb-mountain-wind.wav",
+   "from": {
+    "line": 120,
+    "text": "और हिमालय के ग्लेशियर अब",
+    "at": "start"
+   },
+   "to": {
+    "line": 123,
+    "text": "छूने में",
+    "at": "end"
+   },
+   "level_db": -28,
+   "under_speech_db": -6,
+   "fade_in": 2.0,
+   "fade_out": 3.0
+  }
+ ]
+}

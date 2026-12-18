@@ -1,0 +1,49 @@
+{
+ "_note": "Jad Tak's narrator, chosen by the owner on 2026-11-19: the same finalised Sarvam voice as Decoding Vyapaar (bulbul:v3, aditya, pace 0.92, temperature 0.7, locked 2026-11-10). Other candidates sampled that day: varun, kabir, amit (videos/neem-karoli-baba-hanuman-ansh/voice/samples/).",
+ "voice": {
+  "model": "bulbul:v3",
+  "speaker": "aditya",
+  "pace": 0.92,
+  "temperature": 0.7
+ },
+ "candidates": [
+  "aditya",
+  "varun",
+  "kabir",
+  "amit"
+ ],
+ "pauses": {
+  "_note": "Seconds of silence after each line, by its beat (added 2026-11-19 after the owner heard sentences run together and pauses land in the wrong place). Tension runs on; questions, reveals and payoffs get room to land. 'inner' is between sentences of one script line; 'overrides' set one line's pause by number.",
+  "default": 0.4,
+  "beat": {
+   "setup": 0.4,
+   "escalation": 0.3,
+   "rehook": 0.55,
+   "question": 0.8,
+   "reveal": 0.85,
+   "payoff": 1.0,
+   "maxim": 1.0,
+   "stamp": 0.6,
+   "name": 0.6,
+   "hook": 0.6,
+   "promise": 0.45,
+   "handoff": 1.15,
+   "method": 0.55,
+   "cta": 0.5
+  },
+  "inner": 0.38,
+  "inner_escalation": 0.32,
+  "inner_question": 0.75,
+  "comma": 0.22,
+  "question_min": 0.8,
+  "before_chapter": 1.0,
+  "pace": {
+   "reveal": 0.88,
+   "payoff": 0.88,
+   "maxim": 0.88,
+   "escalation": 0.95
+  },
+  "overrides": []
+ },
+ "_note_pace": "18 Dec 2026, from the channel's retention data (pahad lost 31% by 0:17 and half by 0:50 at about 126 words a minute): pauses about 20% shorter, and the finished narration sped up 8% (pitch kept) by speed_up.py. Sarvam's pace stays 0.92 so paid takes stay reusable from the cache; Sarvam had no credits that day."
+}

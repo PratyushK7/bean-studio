@@ -1,0 +1,410 @@
+{
+ "_about": "Audio plan v7 for script v7 (owner-approved 20 Nov 2026). Read by remotion/make_music.py. Anchors are script.json lines (number + a fragment of the spoken Devanagari text); 'at': start, end, part:K / partend:K (comma parts from 0), optional offset in seconds. A 'before' hold must anchor on a line start or the words right after a comma. v5 plan kept in audio-cues.v5.json.",
+ "mix": {
+  "voice_lufs": -14.5,
+  "voice_true_peak": -2.5,
+  "track_lufs": -18,
+  "gap_db": -5,
+  "speech_db": -12,
+  "presence_dip_db": -5,
+  "music_ceiling": -14,
+  "duck_attack": 0.12,
+  "duck_release": 0.7,
+  "leveller_above_db": 3,
+  "leveller_ratio": 3,
+  "xfade_in": 1.5,
+  "xfade_out": 2.0,
+  "in_lead": 0.3,
+  "out_overrun": 0.2,
+  "open_fade": 2.5,
+  "end_fade": 6.0,
+  "tail": 6.0
+ },
+ "chapters": [
+  {
+   "track": "Long Note Two",
+   "offset": 0,
+   "trim_db": -1.0,
+   "role": "mystery: the question and the Hanuman devotee"
+  },
+  {
+   "track": "Unanswered Questions",
+   "offset": 0,
+   "trim_db": 0,
+   "role": "investigation: Ram Dass, a name and a belief"
+  },
+  {
+   "track": "At Rest",
+   "offset": 0.4,
+   "trim_db": -1.5,
+   "role": "stillness: Larry and Girija"
+  },
+  {
+   "track": "Dark Fog",
+   "offset": 1.0,
+   "trim_db": -1.0,
+   "role": "awe and dread: Dada's vision"
+  },
+  {
+   "track": "Healing",
+   "offset": 4.0,
+   "trim_db": -1.5,
+   "role": "devotion: Baba's own words, the diary, the answer"
+  }
+ ],
+ "holds": [
+  {
+   "line": 3,
+   "text": "उल्टा, जब अजनबी",
+   "where": "after",
+   "min_gap": 1.0,
+   "why": "his own words land"
+  },
+  {
+   "line": 6,
+   "text": "तो जो आदमी ख़ुद को बाबा",
+   "where": "before",
+   "min_gap": 0.9,
+   "why": "the question"
+  },
+  {
+   "line": 30,
+   "text": "अल्पर्ट ने बाद में लिखा",
+   "where": "after",
+   "min_gap": 1.1,
+   "why": "the machine stops"
+  },
+  {
+   "line": 38,
+   "text": "यहाँ बाबा और हनुमान",
+   "where": "after",
+   "min_gap": 1.0,
+   "why": "two separate names"
+  },
+  {
+   "line": 41,
+   "text": "और 1987 में",
+   "where": "before",
+   "min_gap": 1.0,
+   "why": "his own belief, 20 years on"
+  },
+  {
+   "line": 53,
+   "text": "बाबा ने पूछा, कल लेक पर",
+   "where": "after",
+   "min_gap": 1.3,
+   "why": "did you ask for something?"
+  },
+  {
+   "line": 59,
+   "text": "हनुमान जी का राम के लिए",
+   "where": "after",
+   "min_gap": 1.3,
+   "why": "Hanuman in disguise"
+  },
+  {
+   "line": 68,
+   "text": "फिर उन्होंने लिखा",
+   "where": "after",
+   "min_gap": 1.4,
+   "why": "the vision"
+  },
+  {
+   "line": 74,
+   "text": "बाबा ने बस इतना कहा",
+   "where": "after",
+   "min_gap": 1.3,
+   "why": "Accha, thik hai"
+  },
+  {
+   "line": 81,
+   "text": "मुझे आपके चमत्कारों में",
+   "where": "after",
+   "min_gap": 1.3,
+   "why": "that is all I need"
+  },
+  {
+   "line": 104,
+   "text": "राम, राम, राम, राम",
+   "where": "before",
+   "min_gap": 1.2,
+   "why": "the diary page"
+  },
+  {
+   "line": 104,
+   "text": "राम, राम, राम, राम",
+   "where": "after",
+   "min_gap": 1.2,
+   "why": "the diary page"
+  },
+  {
+   "line": 107,
+   "text": "राम दास को बाद में समझ आया",
+   "where": "after",
+   "min_gap": 1.3,
+   "why": "the fingers were a mala"
+  },
+  {
+   "line": 110,
+   "text": "लेकिन जिस हनुमान को",
+   "where": "after",
+   "min_gap": 2.0,
+   "why": "the final image"
+  }
+ ],
+ "silences": [
+  {
+   "id": "S1",
+   "what": "Larry: 'were you at the lake?'",
+   "out": {
+    "line": 53,
+    "text": "बाबा ने पूछा, कल लेक पर",
+    "at": "start"
+   },
+   "out_fade": 2.5,
+   "back": {
+    "line": 54,
+    "text": "लैरी वहीं बच्चे की तरह",
+    "at": "start"
+   },
+   "back_fade": 2.5
+  },
+  {
+   "id": "S2",
+   "what": "Dada's vision, no music",
+   "out": {
+    "line": 68,
+    "text": "फिर उन्होंने लिखा",
+    "at": "start"
+   },
+   "out_fade": 2.5,
+   "back": {
+    "line": 71,
+    "text": "रात दस बजे",
+    "at": "start"
+   },
+   "back_fade": 3.0
+  },
+  {
+   "id": "S3",
+   "what": "the diary page: only the ticks",
+   "out": {
+    "line": 103,
+    "text": "बाबा के जाने के बाद भक्तों को",
+    "at": "end"
+   },
+   "out_fade": 2.0,
+   "back": {
+    "line": 105,
+    "text": "दो पूरे पन्ने",
+    "at": "start"
+   },
+   "back_fade": 3.0
+  },
+  {
+   "id": "S4",
+   "what": "the final image, then the one call to action",
+   "out": {
+    "line": 110,
+    "text": "लेकिन जिस हनुमान को",
+    "at": "end"
+   },
+   "out_fade": 4.0,
+   "back": {
+    "line": 111,
+    "text": "ऐसी ही और सच्ची कहानियों",
+    "at": "start"
+   },
+   "back_fade": 2.0
+  }
+ ],
+ "reduce": [
+  {
+   "id": "R1",
+   "what": "the time of death",
+   "from": {
+    "line": 99,
+    "text": "11 सितंबर 1973 को",
+    "at": "start"
+   },
+   "to": {
+    "line": 99,
+    "text": "11 सितंबर 1973 को",
+    "at": "end"
+   },
+   "db": -5,
+   "fade_in": 2.0,
+   "fade_out": 2.5
+  },
+  {
+   "id": "R2",
+   "what": "the fingers revealed",
+   "from": {
+    "line": 106,
+    "text": "और वो उँगलियाँ",
+    "at": "start"
+   },
+   "to": {
+    "line": 107,
+    "text": "राम दास को बाद में समझ आया",
+    "at": "end"
+   },
+   "db": -4,
+   "fade_in": 2.0,
+   "fade_out": 0.5
+  }
+ ],
+ "sfx": [
+  {
+   "id": "X1",
+   "what": "motif planted: Alpert notices the fingers",
+   "kind": "motif",
+   "files": [
+    "bead-tick-1.wav",
+    "bead-tick-4.wav",
+    "bead-tick-2.wav",
+    "bead-tick-6.wav",
+    "bead-tick-3.wav",
+    "bead-tick-5.wav"
+   ],
+   "level_db": -22,
+   "under_speech_db": -2,
+   "fade_last": 3,
+   "pan": -0.15,
+   "every": {
+    "from": {
+     "line": 33,
+     "text": "उनकी उँगलियाँ हर वक़्त",
+     "at": "start",
+     "offset": 0.9
+    },
+    "to": {
+     "line": 33,
+     "text": "उनकी उँगलियाँ हर वक़्त",
+     "at": "end"
+    },
+    "interval": 0.85,
+    "jitter": 0.06
+   }
+  },
+  {
+   "id": "X2",
+   "what": "one tick on each Ram in the diary",
+   "kind": "motif",
+   "files": [
+    "bead-tick-2.wav",
+    "bead-tick-5.wav",
+    "bead-tick-3.wav",
+    "bead-tick-1.wav"
+   ],
+   "level_db": -20,
+   "pan": -0.15,
+   "hits": [
+    {
+     "line": 104,
+     "text": "राम, राम, राम, राम",
+     "at": "part:0"
+    },
+    {
+     "line": 104,
+     "text": "राम, राम, राम, राम",
+     "at": "part:1"
+    },
+    {
+     "line": 104,
+     "text": "राम, राम, राम, राम",
+     "at": "part:2"
+    },
+    {
+     "line": 104,
+     "text": "राम, राम, राम, राम",
+     "at": "part:3"
+    }
+   ]
+  },
+  {
+   "id": "X3",
+   "what": "motif echoes the plant: 'those fingers...'",
+   "kind": "motif",
+   "files": [
+    "bead-tick-1.wav",
+    "bead-tick-4.wav",
+    "bead-tick-2.wav",
+    "bead-tick-6.wav",
+    "bead-tick-3.wav",
+    "bead-tick-5.wav"
+   ],
+   "level_db": -22,
+   "under_speech_db": -2,
+   "fade_last": 2,
+   "pan": -0.15,
+   "every": {
+    "from": {
+     "line": 106,
+     "text": "जो हर वक़्त अँगूठे पर",
+     "at": "part:1"
+    },
+    "to": {
+     "line": 106,
+     "text": "जो हर वक़्त अँगूठे पर",
+     "at": "partend:1"
+    },
+    "interval": 0.85,
+    "jitter": 0.06
+   }
+  },
+  {
+   "id": "X4",
+   "what": "'the hand was the mala'",
+   "kind": "motif",
+   "files": [
+    "bead-tick-4.wav"
+   ],
+   "level_db": -21,
+   "pan": -0.15,
+   "hits": [
+    {
+     "line": 107,
+     "text": "अपने हाथ को ही माला",
+     "at": "partend:0",
+     "offset": 0.25
+    }
+   ]
+  },
+  {
+   "id": "X5",
+   "what": "one tick on 'Ram'",
+   "kind": "motif",
+   "files": [
+    "bead-tick-3.wav"
+   ],
+   "level_db": -20,
+   "pan": -0.15,
+   "hits": [
+    {
+     "line": 107,
+     "text": "अपने हाथ को ही माला",
+     "at": "part:2"
+    }
+   ]
+  },
+  {
+   "id": "X6",
+   "what": "the last bead after the final image",
+   "kind": "motif",
+   "files": [
+    "bead-tick-final.wav"
+   ],
+   "level_db": -19,
+   "pan": -0.15,
+   "hits": [
+    {
+     "line": 110,
+     "text": "लेकिन जिस हनुमान को",
+     "at": "end",
+     "offset": 0.4
+    }
+   ]
+  }
+ ]
+}

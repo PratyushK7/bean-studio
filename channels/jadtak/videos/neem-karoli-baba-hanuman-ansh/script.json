@@ -1,0 +1,1655 @@
+{
+ "title": "Kya Neem Karoli Baba sach mein Hanuman ji the?",
+ "alt_titles": [
+  "नीम करोली बाबा: हनुमान जी का अंश?",
+  "जिसने ख़ुद को कभी हनुमान नहीं कहा"
+ ],
+ "channel": "jadtak",
+ "language": "hi-Latn (Hinglish on screen, Devanagari to the voice)",
+ "band": "standard",
+ "target_minutes": 20,
+ "question": "Kya Neem Karoli Baba sach mein Hanuman ji the?",
+ "answer": "जितना लिखा मिलता है, उसमें बाबा ने ख़ुद को कभी हनुमान नहीं कहा; वे लोगों को हनुमान जी की तरफ़ भेजते रहे, और उनकी अपनी डायरी में हर दिन बस राम का नाम था। यह मान्यता भक्तों के अनुभवों से बनी; किसी के दिव्य होने का फ़ैसला इतिहास नहीं, आस्था करती है।",
+ "gain": "बाबा ने ख़ुद को कभी हनुमान नहीं कहा; उन्होंने वही किया जो हनुमान करते हैं, लोगों को राम और हनुमान की तरफ़ भेजा, और यही बात उन्हें इतने लोगों के लिए हनुमान बना गई।",
+ "ledger": "neem-karoli-baba-hanuman-ansh-ledger.md",
+ "references": [
+  "RZ",
+  "SM",
+  "AG"
+ ],
+ "status": "v7 approved by the owner on 20 Nov 2026 (script-base rewrite; v5 kept in _script-v5-built.json)",
+ "sources": [
+  "Langmuur, Becoming the Breath of Ram, PhD thesis, University of Kent, 2010",
+  "Ram Dass, Be Here Now, 1971 (via the thesis)",
+  "Ram Dass comp., Miracle of Love, 1979/1995 (via the thesis and Patrika)",
+  "Ram Dass, Paths to God, 2004 (via the thesis)",
+  "Ram Dass, Being Free Together (Breitenbush retreat tape), 1994 (via the thesis); Bhagavan Das, It's Here Now (Are You?), 1997 (via the thesis)",
+  "Dada Mukerjee, By His Grace, 1990 (via maharajji.love); The Near and the Dear, 1996 (via the thesis)",
+  "R. P. Pande, The Divine Reality, 2005 (via the thesis)",
+  "Jaya Prasada, Sri Siddhi Ma, Penguin 2022 (excerpt)",
+  "The Brilliants, interview 2005 (via the thesis)",
+  "Daniel Kottke, interview, Boing Boing, 2012",
+  "NPR / Business Insider / Reuters, Facebook town hall, 27 Sep 2015",
+  "ThePrint, 7 Oct 2026",
+  "Reference documentaries: RAAAZ, Shyam Meera Singh, Anant Gatha"
+ ],
+ "lines": [
+  {
+   "text": "Lakhon log maante hain ki Neem Karoli Baba, Hanuman ji ka roop the.",
+   "kind": "still",
+   "chapter": "Ek sawal",
+   "frame": "test-frames/01-baba-portrait",
+   "visual": "Portrait of Neem Karoli Baba in his blanket",
+   "facts": [
+    "F9",
+    "F8"
+   ],
+   "beat": "hook",
+   "opens": [
+    "L0"
+   ],
+   "say": "लाखों लोग मानते हैं कि नीम करोली बाबा, हनुमान जी का रूप थे।",
+   "cont": true
+  },
+  {
+   "text": "Lekin unke baare mein likhi kitabon mein hamein ek bhi jagah aisi nahi mili, jahan Baba ne khud ko Hanuman kaha ho.",
+   "kind": "still",
+   "frame": "test-frames/01-baba-portrait",
+   "visual": "Portrait of Neem Karoli Baba in his blanket",
+   "facts": [
+    "F9",
+    "F8"
+   ],
+   "beat": "hook",
+   "say": "लेकिन उनके बारे में लिखी किताबों में हमें एक भी जगह ऐसी नहीं मिली, जहाँ बाबा ने ख़ुद को हनुमान कहा हो।"
+  },
+  {
+   "text": "Ulta, jab ajnabi unhi ke ashram mein aakar puchhte ki Baba kahan hain, toh woh khud jawab dete, \"Yahan koi Baba nahi hai. Jao, Hanuman ji ki murti ke darshan karo.\"",
+   "kind": "card",
+   "card": {
+    "type": "quote",
+    "props": {
+     "text": "Yahan koi Baba nahi hai. Jao, Hanuman ji ki murti ke darshan karo.",
+     "source": "Neem Karoli Baba"
+    }
+   },
+   "visual": "quote card: Yahan koi Baba nahi hai. Jao, Hanuman ji ki murti ke darshan karo.",
+   "facts": [
+    "F83"
+   ],
+   "beat": "reveal",
+   "say": "उल्टा, जब अजनबी उन्हीं के आश्रम में आकर पूछते कि बाबा कहाँ हैं, तो वो ख़ुद जवाब देते, \"यहाँ कोई बाबा नहीं है। जाओ, हनुमान जी की मूर्ति के दर्शन करो।\""
+  },
+  {
+   "text": "Phir bhi, 2026 ke pehle chhe mahine mein hi, unke Kainchi Dham mein chaubis lakh se zyada log pahunche.",
+   "kind": "card",
+   "card": {
+    "type": "figure",
+    "props": {
+     "num": 24.34,
+     "unit": "lakh",
+     "sub": "Kainchi Dham, January se June 2026"
+    }
+   },
+   "visual": "figure card: map",
+   "facts": [
+    "F85",
+    "F26"
+   ],
+   "beat": "stamp",
+   "say": "फिर भी, 2026 के पहले छह महीनों में ही, उनके कैंची धाम में चौबीस लाख से ज़्यादा लोग पहुँचे।"
+  },
+  {
+   "text": "Usi saal August mein unpar ek film aayi, aur uska naam bhi yahi tha, Hanuman Ansh.",
+   "kind": "card",
+   "card": {
+    "type": "words",
+    "props": {
+     "items": [
+      "Hanuman Ansh"
+     ]
+    }
+   },
+   "visual": "words card: Hanuman Ansh",
+   "facts": [
+    "F85",
+    "F20"
+   ],
+   "beat": "stamp",
+   "say": "उसी साल अगस्त में उन पर एक फ़िल्म आई, और उसका नाम भी यही था, हनुमान अंश।"
+  },
+  {
+   "text": "Toh jo aadmi khud ko Baba tak nahi kehta tha, use log Hanuman kyon kehne lage?",
+   "kind": "card",
+   "card": {
+    "type": "question",
+    "props": {
+     "text": "Log unhe Hanuman kyon kehne lage?"
+    }
+   },
+   "visual": "question card: Log unhe Hanuman kyon kehne lage?",
+   "facts": [
+    "F9"
+   ],
+   "beat": "question",
+   "say": "तो जो आदमी ख़ुद को बाबा तक नहीं कहता था, उसे लोग हनुमान क्यों कहने लगे?"
+  },
+  {
+   "text": "Is sawal ka jawab hum unhi logon se puchhenge, jo Baba ke sabse kareeb the.",
+   "kind": "still",
+   "frame": "frames/L102-terrace-readers",
+   "visual": "A few people seated on a terrace around a reader",
+   "facts": [
+    "F9"
+   ],
+   "beat": "promise",
+   "say": "इस सवाल का जवाब हम उन्हीं लोगों से पूछेंगे, जो बाबा के सबसे क़रीब थे।"
+  },
+  {
+   "text": "Ek Harvard professor, jise Baba ne ek naya naam diya, aur jo barson baad apne guru mein Hanuman dekhne laga.",
+   "kind": "still",
+   "frame": "frames-v2/n07",
+   "visual": "Close on a shaken American man's face, eyes wet",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: close-up of an American man in his thirties with short dark hair, eyes wide and wet, face caught between shock and tears, soft side light on a temple veranda, very shallow depth of field, intimate",
+   "facts": [
+    "F33",
+    "F23"
+   ],
+   "beat": "promise",
+   "say": "एक हार्वर्ड प्रोफ़ेसर, जिसे बाबा ने एक नया नाम दिया, और जो बरसों बाद अपने गुरु में हनुमान देखने लगा।"
+  },
+  {
+   "text": "Ek American doctor aur uski patni, jo kehti thin ki Baba bhes badle hue Hanuman hain.",
+   "kind": "still",
+   "frame": "frames-v3/m11",
+   "visual": "A young bearded American sitting alone at the edge of Nainital lake, head bowed",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a young American man with long hair and a beard sitting alone on the stone edge of Nainital lake in the early 1970s, head bowed and hands clasped, still water and wooded hills behind, overcast light, wide shot, lonely",
+   "facts": [
+    "F77"
+   ],
+   "beat": "promise",
+   "say": "एक अमेरिकी डॉक्टर और उसकी पत्नी, जो कहती थीं कि बाबा भेस बदले हुए हनुमान हैं।"
+  },
+  {
+   "text": "Aur ek professor, jo yeh baat maanta hi nahi tha, jab tak usne khud kuch dekh nahi liya.",
+   "kind": "still",
+   "frame": "frames-v5/m33",
+   "visual": "Dada, a professor in glasses, unconvinced, a book on his knee",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: an Indian professor in his fifties wearing glasses and a white kurta, sitting on an ashram veranda in the 1960s with an open book on his knee, looking up with a doubtful, questioning expression, afternoon light, medium close shot, thoughtful and unconvinced",
+   "facts": [
+    "F82"
+   ],
+   "beat": "promise",
+   "say": "और एक प्रोफ़ेसर, जो ये बात मानता ही नहीं था, जब तक उसने ख़ुद कुछ देख नहीं लिया।"
+  },
+  {
+   "text": "Aakhir mein hum woh diary bhi dekhenge, jo Baba ne khud likhi thi, aur jo unke jaane ke baad hi khuli.",
+   "kind": "still",
+   "frame": "frames/L054-pen-on-diary",
+   "visual": "A pen resting on an open diary",
+   "facts": [
+    "F73"
+   ],
+   "beat": "promise",
+   "opens": [
+    "L3"
+   ],
+   "say": "आख़िर में हम वो डायरी भी देखेंगे, जो बाबा ने ख़ुद लिखी थी, और जो उनके जाने के बाद ही खुली।"
+  },
+  {
+   "text": "Chaliye, is sawal ko jad tak chalte hain.",
+   "kind": "card",
+   "card": {
+    "type": "title",
+    "props": {
+     "kicker": "Jad tak",
+     "title": "Neem Karoli Baba"
+    }
+   },
+   "visual": "title card: Neem Karoli Baba",
+   "beat": "handoff",
+   "say": "चलिए, इस सवाल को जड़ तक चलते हैं।"
+  },
+  {
+   "text": "Unka janm karib 1900 mein, Agra ke paas Akbarpur gaon mein hua, aur naam rakha gaya Lakshmi Narayan Sharma.",
+   "kind": "card",
+   "card": {
+    "type": "date",
+    "props": {
+     "pre": "Karib",
+     "big": "1900",
+     "sub": "Akbarpur, Agra ke paas"
+    }
+   },
+   "visual": "date card: 1900",
+   "facts": [
+    "F2",
+    "F3"
+   ],
+   "beat": "setup",
+   "say": "उनका जन्म क़रीब 1900 में, आगरा के पास अकबरपुर गाँव में हुआ, और नाम रखा गया लक्ष्मी नारायण शर्मा।"
+  },
+  {
+   "text": "Bahut kam umar mein woh ghar chhodkar nikal gaye, aur saalon tak alag-alag jagah tap karte rahe.",
+   "kind": "still",
+   "frame": "frames-v3/m01",
+   "visual": "A small boy slipping down from a village rooftop at night, a loosened rope left behind",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a small Indian boy of about ten climbing down a wooden ladder from the flat mud roof of a village house at night, a loosened rope left coiled on the roof edge, moonlight over a sleeping north Indian village around 1910, seen from a distance, wide shot, tense and quiet",
+   "facts": [
+    "F35",
+    "F59",
+    "F58"
+   ],
+   "beat": "setup",
+   "say": "बहुत कम उम्र में वो घर छोड़कर निकल गए, और सालों तक अलग-अलग जगह तप करते रहे।"
+  },
+  {
+   "text": "Gujarat mein woh ek talab ke paani mein ghanton baithkar tap karte, isliye log unhe Talaiya Baba kehne lage.",
+   "kind": "still",
+   "frame": "frames-v5/m34",
+   "visual": "A misty village pond at dawn beside a small Hanuman shrine (a crop of n15 without the young man)",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a misty village pond at dawn in Gujarat around 1920, a small white Hanuman shrine with a painted image and a lamp on stone steps at the water's edge, an old tree, no people, wide shot, still",
+   "facts": [
+    "F36",
+    "F60",
+    "SM17"
+   ],
+   "beat": "name",
+   "say": "गुजरात में वो एक तालाब के पानी में घंटों बैठकर तप करते, इसलिए लोग उन्हें तलैया बाबा कहने लगे।"
+  },
+  {
+   "text": "Usi talab ke kinare unhone Hanuman ji ki ek murti rakhi, aur baad mein wahan ek mandir bana.",
+   "kind": "still",
+   "frame": "frames/L037-hanuman-image-shrine",
+   "visual": "A stone Hanuman image in a hillside shrine, slow push",
+   "facts": [
+    "F61",
+    "F84"
+   ],
+   "beat": "reveal",
+   "say": "उसी तालाब के किनारे उन्होंने हनुमान जी की एक मूर्ति रखी, और बाद में वहाँ एक मंदिर बना।"
+  },
+  {
+   "text": "Unke bhakton ki kitabon mein, unke banaye kisi bhi mandir ka yeh sabse pehla zikr hai.",
+   "kind": "still",
+   "frame": "frames/L037-hanuman-image-shrine",
+   "visual": "A stone Hanuman image in a hillside shrine, slow push",
+   "facts": [
+    "F84"
+   ],
+   "beat": "payoff",
+   "say": "उनके भक्तों की किताबों में, उनके बनाए किसी भी मंदिर का ये सबसे पहला ज़िक्र है।"
+  },
+  {
+   "text": "Baad mein Farrukhabad ke paas Neeb Karori gaon se unhe woh naam mila, jo bolte-bolte Neem Karoli ban gaya.",
+   "kind": "card",
+   "card": {
+    "type": "morph",
+    "props": {
+     "from": "Neeb Karori",
+     "to": "Neem Karoli"
+    }
+   },
+   "visual": "morph card: map",
+   "facts": [
+    "F39",
+    "F40",
+    "SM23"
+   ],
+   "beat": "name",
+   "say": "बाद में फ़र्रुख़ाबाद के पास नीब करौरी गाँव से उन्हें वो नाम मिला, जो बोलते-बोलते नीम करोली बन गया।"
+  },
+  {
+   "text": "1960s mein unhone Nainital ke paas, pahadon ke beech ek sunsaan jagah chuni, jiska naam hai Kainchi.",
+   "kind": "still",
+   "frame": "frames-v2/n34",
+   "visual": "Aerial view of a mountain road with two hairpin bends like open scissors",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: aerial view of a narrow mountain road in the Kumaon hills making two sharp hairpin bends that together look like an open pair of scissors, pine forest, a small river below, soft morning light",
+   "facts": [
+    "F4",
+    "F63",
+    "SM29"
+   ],
+   "beat": "setup",
+   "say": "1960 के दशक में उन्होंने नैनीताल के पास, पहाड़ों के बीच एक सुनसान जगह चुनी, जिसका नाम है कैंची।"
+  },
+  {
+   "text": "June 1964 mein wahan pehla mandir khula, aur us mandir ki bhi sabse pehli murti, Hanuman ji ki thi.",
+   "kind": "still",
+   "frame": "frames/L037-hanuman-image-shrine",
+   "visual": "A stone Hanuman image in a hillside shrine, slow push",
+   "facts": [
+    "F4",
+    "F63"
+   ],
+   "beat": "reveal",
+   "say": "जून 1964 में वहाँ पहला मंदिर खुला, और उस मंदिर की भी सबसे पहली मूर्ति, हनुमान जी की थी।"
+  },
+  {
+   "text": "Yaani is kahani ki shuruaat mein, Hanuman woh bhagwan hain, jinki Baba pooja karte hain.",
+   "kind": "still",
+   "frame": "frames/L037-hanuman-image-shrine",
+   "visual": "A stone Hanuman image in a hillside shrine, slow push",
+   "facts": [
+    "F61",
+    "F63"
+   ],
+   "beat": "payoff",
+   "opens": [
+    "L2"
+   ],
+   "say": "यानी इस कहानी की शुरुआत में, हनुमान वो भगवान हैं, जिनकी बाबा पूजा करते हैं।"
+  },
+  {
+   "text": "Toh phir log unhe hi Hanuman kab aur kyon kehne lage?",
+   "kind": "still",
+   "frame": "frames-v2/n01",
+   "visual": "A lone Western traveller on a Himalayan mountain road at dawn",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a lone American man in his mid thirties with a canvas shoulder bag walking up a winding Himalayan mountain road at dawn in 1967, seen from behind and slightly to the side, pine trees and layered blue ridges, wide shot, quiet searching mood",
+   "facts": [
+    "F5"
+   ],
+   "beat": "handoff",
+   "say": "तो फिर लोग उन्हें ही हनुमान कब और क्यों कहने लगे?",
+   "cont": true
+  },
+  {
+   "text": "Is sawal ka pehla sira, ek American professor ki kahani mein milta hai.",
+   "kind": "still",
+   "frame": "frames-v2/n01",
+   "visual": "A lone Western traveller on a Himalayan mountain road at dawn",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a lone American man in his mid thirties with a canvas shoulder bag walking up a winding Himalayan mountain road at dawn in 1967, seen from behind and slightly to the side, pine trees and layered blue ridges, wide shot, quiet searching mood",
+   "facts": [
+    "F5"
+   ],
+   "beat": "handoff",
+   "say": "इस सवाल का पहला सिरा, एक अमेरिकी प्रोफ़ेसर की कहानी में मिलता है।"
+  },
+  {
+   "text": "1967 mein, America ki Harvard University ke ek professor, Richard Alpert, Nepal aur Bharat ghoom rahe the.",
+   "kind": "card",
+   "chapter": "Ram Dass: ek naam, aur ek vishwas",
+   "card": {
+    "type": "label",
+    "props": {
+     "kicker": "Harvard ke professor",
+     "text": "Richard Alpert"
+    }
+   },
+   "visual": "label card: Richard Alpert",
+   "facts": [
+    "F5",
+    "F30"
+   ],
+   "beat": "setup",
+   "say": "1967 में, अमेरिका की हार्वर्ड यूनिवर्सिटी के एक प्रोफ़ेसर, रिचर्ड अल्पर्ट, नेपाल और भारत घूम रहे थे।"
+  },
+  {
+   "text": "Nashili dawaon par prayog ki wajah se, unki Harvard ki naukri ja chuki thi.",
+   "kind": "still",
+   "frame": "frames-v5/m26",
+   "visual": "An emptied 1960s professor's office, a packed cardboard box on the desk",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: an empty 1960s university professor's office in late autumn, a cardboard box packed with papers and books on the wooden desk, a tweed jacket left over the chair, bare bookshelves, pale window light, nobody in the room, medium wide shot, quiet sense of an ending",
+   "facts": [
+    "F30"
+   ],
+   "beat": "setup",
+   "say": "नशीली दवाओं पर प्रयोग की वजह से, उनकी हार्वर्ड की नौकरी जा चुकी थी।"
+  },
+  {
+   "text": "Kathmandu mein unhe Bhagwan Das mile, ek American jo saadhu bankar reh rahe the, aur woh Alpert ko apne guru ke paas pahadon mein le gaye.",
+   "kind": "still",
+   "frame": "frames-v2/n04",
+   "visual": "A young American sadhu with long hair and beads in a Kathmandu street",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a tall young American man with long wild hair and a beard, wearing simple white Indian clothes and rudraksha beads, standing in a narrow old Kathmandu street with carved wooden windows in 1967, medium shot, warm morning light",
+   "facts": [
+    "F31"
+   ],
+   "beat": "setup",
+   "say": "काठमांडू में उन्हें भगवान दास मिले, एक अमेरिकी जो साधु बनकर रह रहे थे, और वो अल्पर्ट को अपने गुरु के पास पहाड़ों में ले गए।"
+  },
+  {
+   "text": "Baba ko dekhte hi Bhagwan Das ro pade aur unke pairon mein let gaye, jabki Alpert door khade dekhte rahe.",
+   "kind": "still",
+   "frame": "frames-v2/n05",
+   "visual": "A young Western man bowing at the feet of the saint on a cot",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a young Western man with long hair kneeling and bowing his head at the feet of Neem Karoli Baba (Maharaj-ji), the Indian saint of Kainchi Dham, wrapped in his plain checked woollen blanket, who sits on a low wooden cot on a hill temple veranda, a second Western man standing back watching, warm afternoon light, medium wide shot",
+   "facts": [
+    "SM04"
+   ],
+   "beat": "setup",
+   "say": "बाबा को देखते ही भगवान दास रो पड़े और उनके पैरों में लेट गए, जबकि अल्पर्ट दूर खड़े देखते रहे।"
+  },
+  {
+   "text": "Tabhi Baba ne unse kaha ki kal raat tum bahar taaron ke neeche baithe the, aur apni maa ke baare mein soch rahe the.",
+   "kind": "still",
+   "frame": "frames-v2/n06",
+   "visual": "A man sitting alone under a sky full of stars in the hills",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a man sitting alone on a stone wall at night in the Himalayan foothills, seen from behind, looking up at a sky dense with stars and the Milky Way, dark pine silhouettes, cold blue night, wide shot, lonely and reflective",
+   "facts": [
+    "F29"
+   ],
+   "beat": "reveal",
+   "say": "तभी बाबा ने उनसे कहा कि कल रात तुम बाहर तारों के नीचे बैठे थे, और अपनी माँ के बारे में सोच रहे थे।"
+  },
+  {
+   "text": "Phir Baba ne yeh bhi bata diya ki unki maa ki maut kis beemari se hui thi, aur woh beemari thi, tilli ki.",
+   "kind": "still",
+   "frame": "test-frames/03-baba-with-professor",
+   "visual": "Neem Karoli Baba speaking with a visitor",
+   "facts": [
+    "F29"
+   ],
+   "beat": "reveal",
+   "say": "फिर बाबा ने ये भी बता दिया कि उनकी माँ की मौत किस बीमारी से हुई थी, और वो बीमारी थी, तिल्ली की।"
+  },
+  {
+   "text": "Alpert ne baad mein likha ki unka dimaag ek aise computer ki tarah ho gaya, jise aisa sawal mil gaya ho jiska koi hal nahi, aur woh ruk gaya.",
+   "kind": "still",
+   "frame": "frames-v5/m28",
+   "visual": "A 1960s computer console in the dark, one red lamp lit, the reels stopped",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a 1960s room-sized computer console in a dark room, rows of small indicator lamps all dark except one single red lamp lit, magnetic tape reels standing still, medium close shot, eerie stillness",
+   "facts": [
+    "F29"
+   ],
+   "beat": "escalation",
+   "say": "अल्पर्ट ने बाद में लिखा कि उनका दिमाग़ एक ऐसे कंप्यूटर की तरह हो गया, जिसे ऐसा सवाल मिल गया हो जिसका कोई हल नहीं, और वो रुक गया।"
+  },
+  {
+   "text": "Unki aankhon se aansu behne lage, aur unhone likha, \"Aisa laga, jaise main ghar laut aaya hoon.\"",
+   "kind": "card",
+   "card": {
+    "type": "quote",
+    "props": {
+     "text": "Aisa laga, jaise main ghar laut aaya hoon.",
+     "source": "Richard Alpert, Be Here Now"
+    }
+   },
+   "visual": "quote card: Aisa laga, jaise main ghar laut aaya hoon.",
+   "facts": [
+    "F29"
+   ],
+   "beat": "payoff",
+   "say": "उनकी आँखों से आँसू बहने लगे, और उन्होंने लिखा, \"ऐसा लगा, जैसे मैं घर लौट आया हूँ।\""
+  },
+  {
+   "text": "Alpert ne Baba ki ek aadat bhi dekhi.",
+   "kind": "still",
+   "frame": "frames-v4/m24",
+   "visual": "Close on the saint's hand resting on his blanket, fingertips moving against the thumb",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: Neem Karoli Baba (Maharaj-ji), the Indian saint of Kainchi Dham, wrapped in his plain checked woollen blanket, seated on a wooden cot, extreme close-up of his right hand resting on the checked woollen blanket over his knee, the fingertips pressed one after another against the thumb as if counting, slight motion blur on the fingers, warm side light, shallow depth of field, intimate and still",
+   "facts": [
+    "F74"
+   ],
+   "beat": "setup",
+   "opens": [
+    "L1"
+   ],
+   "say": "अल्पर्ट ने बाबा की एक आदत भी देखी।",
+   "cont": true
+  },
+  {
+   "text": "Unki ungliyan har waqt angoothe par chalti rehti thin, aur Alpert ko laga, yeh koi ghabrahat hai.",
+   "kind": "still",
+   "frame": "frames-v4/m24",
+   "visual": "Close on the saint's hand resting on his blanket, fingertips moving against the thumb",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: Neem Karoli Baba (Maharaj-ji), the Indian saint of Kainchi Dham, wrapped in his plain checked woollen blanket, seated on a wooden cot, extreme close-up of his right hand resting on the checked woollen blanket over his knee, the fingertips pressed one after another against the thumb as if counting, slight motion blur on the fingers, warm side light, shallow depth of field, intimate and still",
+   "facts": [
+    "F74"
+   ],
+   "beat": "setup",
+   "say": "उनकी उँगलियाँ हर वक़्त अँगूठे पर चलती रहती थीं, और अल्पर्ट को लगा, ये कोई घबराहट है।"
+  },
+  {
+   "text": "Kuch samay baad Baba ne Alpert ko ek naya naam diya, Ram Dass, jiska matlab hai Ram ka daas.",
+   "kind": "card",
+   "card": {
+    "type": "title",
+    "props": {
+     "title": "Ram Dass",
+     "sub": "Ram ka daas"
+    }
+   },
+   "visual": "title card: Ram Dass",
+   "facts": [
+    "F33"
+   ],
+   "beat": "name",
+   "say": "कुछ समय बाद बाबा ने अल्पर्ट को एक नया नाम दिया, राम दास, जिसका मतलब है राम का दास।"
+  },
+  {
+   "text": "Lekin dhyan dijiye, yahan Baba ne bas ek naam diya tha, aur kuch nahi.",
+   "kind": "still",
+   "frame": "test-frames/02-baba-kainchi-cot",
+   "visual": "Neem Karoli Baba on a wooden cot at Kainchi",
+   "facts": [
+    "F33",
+    "F8"
+   ],
+   "beat": "payoff",
+   "say": "लेकिन ध्यान दीजिए, यहाँ बाबा ने बस एक नाम दिया था, और कुछ नहीं।"
+  },
+  {
+   "text": "Hanuman ka zikr Ram Dass ki apni kalam se aata hai, aur woh bhi dheere-dheere.",
+   "kind": "still",
+   "frame": "frames/L054-pen-on-diary",
+   "visual": "A pen resting on an open diary",
+   "facts": [
+    "F78",
+    "F79",
+    "F23"
+   ],
+   "beat": "rehook",
+   "say": "हनुमान का ज़िक्र राम दास की अपनी क़लम से आता है, और वो भी धीरे-धीरे।"
+  },
+  {
+   "text": "1968 mein America se apne ek dost ko chitthi mein woh likhte hain ki main apna dil aur dhyaan, Ram, Hanuman aur Maharaj ji par lagaaye rakhta hoon.",
+   "kind": "still",
+   "frame": "frames/L054-pen-on-diary",
+   "visual": "A pen resting on an open diary",
+   "facts": [
+    "F78"
+   ],
+   "beat": "setup",
+   "say": "1968 में अमेरिका से अपने एक दोस्त को चिट्ठी में वो लिखते हैं कि मैं अपना दिल और ध्यान, राम, हनुमान और महाराज जी पर लगाए रखता हूँ।"
+  },
+  {
+   "text": "Yahan Baba aur Hanuman, do alag naam hain.",
+   "kind": "still",
+   "frame": "test-frames/02-baba-kainchi-cot",
+   "visual": "Neem Karoli Baba on a wooden cot at Kainchi",
+   "facts": [
+    "F78"
+   ],
+   "beat": "reveal",
+   "say": "यहाँ बाबा और हनुमान, दो अलग नाम हैं।"
+  },
+  {
+   "text": "1976 tak aate-aate, Ram Dass bata rahe the ki Bharat mein bahut se bhakt Maharaj ji ko Hanuman ka avatar maante hain. Kuch ne toh unhe ek vishal bandar mein badalte bhi dekha hai.",
+   "kind": "card",
+   "card": {
+    "type": "quote",
+    "props": {
+     "text": "Bharat mein bahut se bhakt Maharaj ji ko Hanuman ka avatar maante hain.",
+     "source": "Ram Dass, 1976"
+    }
+   },
+   "visual": "quote card: Bharat mein bahut se bhakt Maharaj ji ko Hanuman ka avatar maante hain.",
+   "facts": [
+    "F79"
+   ],
+   "beat": "escalation",
+   "say": "1976 तक आते-आते, राम दास बता रहे थे कि भारत में बहुत से भक्त महाराज जी को हनुमान का अवतार मानते हैं। कुछ ने तो उन्हें एक विशाल बंदर में बदलते भी देखा है।"
+  },
+  {
+   "text": "Yahan woh doosre bhakton ka vishwas bata rahe hain.",
+   "kind": "still",
+   "frame": "frames/L102-terrace-readers",
+   "visual": "A few people seated on a terrace around a reader",
+   "facts": [
+    "F79"
+   ],
+   "beat": "reveal",
+   "say": "यहाँ वो दूसरे भक्तों का विश्वास बता रहे हैं।"
+  },
+  {
+   "text": "Aur 1987 mein, apni baat kehte hue, woh likhte hain, \"Mere liye, mere guru Neem Karoli Baba, Hanuman hain, aur Ram hain.\"",
+   "kind": "card",
+   "card": {
+    "type": "quote",
+    "props": {
+     "text": "Mere liye, mere guru Neem Karoli Baba, Hanuman hain, aur Ram hain.",
+     "source": "Ram Dass, 1987"
+    }
+   },
+   "visual": "quote card: Mere liye, mere guru Neem Karoli Baba, Hanuman hain, aur Ram hain.",
+   "facts": [
+    "F23"
+   ],
+   "beat": "reveal",
+   "say": "और 1987 में, अपनी बात कहते हुए, वो लिखते हैं, \"मेरे लिए, मेरे गुरु नीम करोली बाबा, हनुमान हैं, और राम हैं।\""
+  },
+  {
+   "text": "Yaani Ram Dass ke liye yeh vishwas ek din mein nahi, bees saal mein bana.",
+   "kind": "still",
+   "frame": "test-frames/01-baba-portrait",
+   "visual": "Portrait of Neem Karoli Baba in his blanket",
+   "facts": [
+    "F78",
+    "F79",
+    "F23",
+    "F8"
+   ],
+   "beat": "payoff",
+   "say": "यानी राम दास के लिए ये विश्वास एक दिन में नहीं, बीस साल में बना।",
+   "cont": true
+  },
+  {
+   "text": "Aur yeh unka apna anubhav tha, Baba ka diya hua koi bayan nahi.",
+   "kind": "still",
+   "frame": "test-frames/01-baba-portrait",
+   "visual": "Portrait of Neem Karoli Baba in his blanket",
+   "facts": [
+    "F78",
+    "F79",
+    "F23",
+    "F8"
+   ],
+   "beat": "payoff",
+   "say": "और ये उनका अपना अनुभव था, बाबा का दिया हुआ कोई बयान नहीं।"
+  },
+  {
+   "text": "Ram Dass ki kitab padhkar videsh se aur log bhi Baba ke paas pahunchne lage.",
+   "kind": "still",
+   "frame": "frames-v2/n10",
+   "visual": "Young Western travellers with backpacks walking up a hill road to a temple",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a small group of young Western travellers from the early 1970s with backpacks and long hair walking up a hill road toward a small white temple among pines, seen from behind, golden light, wide shot",
+   "facts": [
+    "F34",
+    "SM08",
+    "F65"
+   ],
+   "beat": "handoff",
+   "say": "राम दास की किताब पढ़कर विदेश से और लोग भी बाबा के पास पहुँचने लगे।",
+   "cont": true
+  },
+  {
+   "text": "Unhi mein ek jodi thi, jinke shabdon mein yeh vishwas sabse saaf dikhta hai.",
+   "kind": "still",
+   "frame": "frames-v2/n10",
+   "visual": "Young Western travellers with backpacks walking up a hill road to a temple",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a small group of young Western travellers from the early 1970s with backpacks and long hair walking up a hill road toward a small white temple among pines, seen from behind, golden light, wide shot",
+   "facts": [
+    "F34",
+    "SM08",
+    "F65"
+   ],
+   "beat": "handoff",
+   "say": "उन्हीं में एक जोड़ी थी, जिनके शब्दों में ये विश्वास सबसे साफ़ दिखता है।"
+  },
+  {
+   "text": "Larry Brilliant ek American doctor the, aur apni patni Girija ke peechhe-peechhe India aaye the, unke guru se milne.",
+   "kind": "card",
+   "chapter": "Larry aur Girija",
+   "card": {
+    "type": "label",
+    "props": {
+     "kicker": "American doctor",
+     "text": "Larry Brilliant"
+    }
+   },
+   "visual": "label card: Larry Brilliant",
+   "facts": [
+    "F65"
+   ],
+   "beat": "setup",
+   "say": "लैरी ब्रिलियंट एक अमेरिकी डॉक्टर थे, और अपनी पत्नी गिरिजा के पीछे-पीछे भारत आए थे, उनके गुरु से मिलने।"
+  },
+  {
+   "text": "Unhone baad mein kaha ki kambal odhe ek mote aadmi ke pair chhoone ka khayal, unhe bilkul achha nahi lagta tha.",
+   "kind": "still",
+   "frame": "frames-v2/n39",
+   "visual": "The saint laughing on his cot, pointing at a young bearded Western man",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: Neem Karoli Baba (Maharaj-ji), the Indian saint of Kainchi Dham, wrapped in his plain checked woollen blanket, laughing heartily on a wooden cot and pointing at a young bearded Western man sitting before him, temple veranda, warm afternoon light, medium shot, playful",
+   "facts": [
+    "F81"
+   ],
+   "beat": "setup",
+   "say": "उन्होंने बाद में कहा कि कंबल ओढ़े एक मोटे आदमी के पैर छूने का ख़याल, उन्हें बिल्कुल अच्छा नहीं लगता था।"
+  },
+  {
+   "text": "Hafte bhar Baba ne unki taraf dhyan tak nahi diya, aur Larry ko lagne laga ki unki patni kisi paagal panth ke chakkar mein phans gayi hai.",
+   "kind": "still",
+   "frame": "test-frames/02-baba-kainchi-cot",
+   "visual": "Neem Karoli Baba on a wooden cot at Kainchi",
+   "facts": [
+    "F65"
+   ],
+   "beat": "escalation",
+   "say": "हफ़्ते भर बाबा ने उनकी तरफ़ ध्यान तक नहीं दिया, और लैरी को लगने लगा कि उनकी पत्नी किसी पागल पंथ के चक्कर में फँस गई है।"
+  },
+  {
+   "text": "Ek din woh Nainital ki jheel ke kinare baithe, aur bade hone ke baad pehli baar unhone prarthana ki.",
+   "kind": "still",
+   "frame": "frames-v3/m11",
+   "visual": "A young bearded American sitting alone at the edge of Nainital lake, head bowed",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a young American man with long hair and a beard sitting alone on the stone edge of Nainital lake in the early 1970s, head bowed and hands clasped, still water and wooded hills behind, overcast light, wide shot, lonely",
+   "facts": [
+    "F65"
+   ],
+   "beat": "setup",
+   "say": "एक दिन वो नैनीताल की झील के किनारे बैठे, और बड़े होने के बाद पहली बार उन्होंने प्रार्थना की।"
+  },
+  {
+   "text": "Unhone kaha, \"Theek hai Bhagwan, mujhe yakeen nahi hai. Mujhe ek chamatkar bhejo.\"",
+   "kind": "card",
+   "card": {
+    "type": "quote",
+    "props": {
+     "text": "Theek hai Bhagwan, mujhe yakeen nahi hai. Mujhe ek chamatkar bhejo.",
+     "source": "Larry Brilliant"
+    }
+   },
+   "visual": "quote card: Theek hai Bhagwan, mujhe yakeen nahi hai. Mujhe ek chamatkar bhejo.",
+   "facts": [
+    "F65"
+   ],
+   "beat": "escalation",
+   "say": "उन्होंने कहा, \"ठीक है भगवान, मुझे यक़ीन नहीं है। मुझे एक चमत्कार भेजो।\""
+  },
+  {
+   "text": "Agli subah woh Baba ko alvida kehne Kainchi pahunche, aur Baba ke khaali takht ke paas gira hua ek seb uthaane ke liye jhuke.",
+   "kind": "still",
+   "frame": "frames-v5/m32",
+   "visual": "An empty wooden takht on a veranda in the morning, an apple on the floor beside it",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: an empty wooden takht covered with a checked woollen blanket on a hill temple veranda in the Kumaon hills in the morning, a single red apple lying on the wooden floor beside it, the long shadow of a young man falling across the floor, soft morning light, medium shot, quiet anticipation",
+   "facts": [
+    "F65"
+   ],
+   "beat": "setup",
+   "say": "अगली सुबह वो बाबा को अलविदा कहने कैंची पहुँचे, और बाबा के ख़ाली तख़्त के पास गिरा हुआ एक सेब उठाने के लिए झुके।"
+  },
+  {
+   "text": "Usi pal Baba bahar aakar takht par baith gaye, aur unka pair Larry ke haath par tik gaya.",
+   "kind": "still",
+   "frame": "frames-v3/m12",
+   "visual": "The saint on his cot leaning down to a young bearded American who is weeping",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: Neem Karoli Baba (Maharaj-ji), the Indian saint of Kainchi Dham, wrapped in his plain checked woollen blanket, seated on a wooden cot on a hill temple veranda in the morning, leaning down close to a young bearded American man who kneels before him weeping openly, an apple on the wooden floor, warm light, medium shot, tender",
+   "facts": [
+    "F65"
+   ],
+   "beat": "escalation",
+   "say": "उसी पल बाबा बाहर आकर तख़्त पर बैठ गए, और उनका पैर लैरी के हाथ पर टिक गया।"
+  },
+  {
+   "text": "Baba ne pucha, kal lake par gaye the, aur phir jhukkar dheere se bole, Bhagwan se baat kar rahe the, kuch maanga tha?",
+   "kind": "still",
+   "frame": "frames-v3/m12",
+   "visual": "The saint on his cot leaning down to a young bearded American who is weeping",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: Neem Karoli Baba (Maharaj-ji), the Indian saint of Kainchi Dham, wrapped in his plain checked woollen blanket, seated on a wooden cot on a hill temple veranda in the morning, leaning down close to a young bearded American man who kneels before him weeping openly, an apple on the wooden floor, warm light, medium shot, tender",
+   "facts": [
+    "F65"
+   ],
+   "beat": "reveal",
+   "say": "बाबा ने पूछा, कल लेक पर गए थे, और फिर झुककर धीरे से बोले, भगवान से बात कर रहे थे, कुछ माँगा था?"
+  },
+  {
+   "text": "Larry wahin bachche ki tarah rone lage, aur baad mein unhone kaha, \"Mujhe saaf samajh aa gaya ki Maharaj ji meri har galatfehmi ke aar-paar dekh rahe the. Woh sab jaante the.\"",
+   "kind": "card",
+   "card": {
+    "type": "quote",
+    "props": {
+     "text": "Woh sab jaante the.",
+     "source": "Larry Brilliant"
+    }
+   },
+   "visual": "quote card: Woh sab jaante the.",
+   "facts": [
+    "F65",
+    "F81"
+   ],
+   "beat": "payoff",
+   "say": "लैरी वहीं बच्चे की तरह रोने लगे, और बाद में उन्होंने कहा, \"मुझे साफ़ समझ आ गया कि महाराज जी मेरी हर ग़लतफ़हमी के आर-पार देख रहे थे। वो सब जानते थे।\""
+  },
+  {
+   "text": "Lekin is jodi mein Hanuman ka naam, Larry nahi, Girija lekar aati hain.",
+   "kind": "still",
+   "frame": "frames/L102-terrace-readers",
+   "visual": "A few people seated on a terrace around a reader",
+   "facts": [
+    "F80"
+   ],
+   "beat": "rehook",
+   "say": "लेकिन इस जोड़ी में हनुमान का नाम, लैरी नहीं, गिरिजा लेकर आती हैं।"
+  },
+  {
+   "text": "Girija ne bataya ki Baba Hanuman ji se bahut prem karte the, aur aas-paas Hanuman ji ki chhoti-chhoti murtiyan aur mandir the.",
+   "kind": "still",
+   "frame": "frames/L102-terrace-readers",
+   "visual": "A few people seated on a terrace around a reader",
+   "facts": [
+    "F80",
+    "F77"
+   ],
+   "beat": "setup",
+   "say": "गिरिजा ने बताया कि बाबा हनुमान जी से बहुत प्रेम करते थे, और आस-पास हनुमान जी की छोटी-छोटी मूर्तियाँ और मंदिर थे।",
+   "cont": true
+  },
+  {
+   "text": "Har Mangalvaar woh Ram Dass se sabko Sunderkand padhwaate the.",
+   "kind": "still",
+   "frame": "frames/L102-terrace-readers",
+   "visual": "A few people seated on a terrace around a reader",
+   "facts": [
+    "F80",
+    "F77"
+   ],
+   "beat": "setup",
+   "say": "हर मंगलवार वो राम दास से सबको सुंदरकांड पढ़वाते थे।"
+  },
+  {
+   "text": "Phir Girija ne woh baat kahi, jo is poore sawal ki jad tak le jaati hai.",
+   "kind": "still",
+   "frame": "test-frames/02-baba-kainchi-cot",
+   "visual": "Neem Karoli Baba on a wooden cot at Kainchi",
+   "facts": [
+    "F77"
+   ],
+   "beat": "rehook",
+   "say": "फिर गिरिजा ने वो बात कही, जो इस पूरे सवाल की जड़ तक ले जाती है।"
+  },
+  {
+   "text": "\"Hanuman ji ka Ram ke liye jo prem tha, wahi prem hum Maharaj ji ke liye mehsoos karte the. Hum kehte the, Maharaj ji bhes badle hue Hanuman hain.\"",
+   "kind": "card",
+   "card": {
+    "type": "quote",
+    "props": {
+     "text": "Hum kehte the, Maharaj ji bhes badle hue Hanuman hain.",
+     "source": "Girija Brilliant"
+    }
+   },
+   "visual": "quote card: Hum kehte the, Maharaj ji bhes badle hue Hanuman hain.",
+   "facts": [
+    "F77",
+    "F24"
+   ],
+   "beat": "reveal",
+   "say": "\"हनुमान जी का राम के लिए जो प्रेम था, वही प्रेम हम महाराज जी के लिए महसूस करते थे। हम कहते थे, महाराज जी भेस बदले हुए हनुमान हैं।\""
+  },
+  {
+   "text": "Usi baat mein woh yeh bhi kehti hain, ki woh asal mein kaun the, iske hamare paas kai jawab the.",
+   "kind": "still",
+   "frame": "test-frames/01-baba-portrait",
+   "visual": "Portrait of Neem Karoli Baba in his blanket",
+   "facts": [
+    "F24",
+    "F77"
+   ],
+   "beat": "payoff",
+   "say": "उसी बात में वो ये भी कहती हैं, कि वो असल में कौन थे, इसके हमारे पास कई जवाब थे।"
+  },
+  {
+   "text": "Girija koi chamatkar nahi gina rahin, woh bata rahi hain ki Baba ke saath unhe kaisa mehsoos hota tha, aur us ehsaas ko unhone Hanuman ka naam diya.",
+   "kind": "still",
+   "frame": "frames/L102-terrace-readers",
+   "visual": "A few people seated on a terrace around a reader",
+   "facts": [
+    "F77"
+   ],
+   "beat": "payoff",
+   "say": "गिरिजा कोई चमत्कार नहीं गिना रहीं, वो बता रही हैं कि बाबा के साथ उन्हें कैसा महसूस होता था, और उस एहसास को उन्होंने हनुमान का नाम दिया।"
+  },
+  {
+   "text": "Lekin ek aadmi aisa bhi tha, jo is tarah ki baaton ko maanta hi nahi tha.",
+   "kind": "still",
+   "frame": "frames-v5/m33",
+   "visual": "Dada, a professor in glasses, unconvinced, a book on his knee",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: an Indian professor in his fifties wearing glasses and a white kurta, sitting on an ashram veranda in the 1960s with an open book on his knee, looking up with a doubtful, questioning expression, afternoon light, medium close shot, thoughtful and unconvinced",
+   "facts": [
+    "F82"
+   ],
+   "beat": "handoff",
+   "say": "लेकिन एक आदमी ऐसा भी था, जो इस तरह की बातों को मानता ही नहीं था।"
+  },
+  {
+   "text": "Us aadmi ki kahani se pehle, bas ek chhoti si baat.",
+   "kind": "still",
+   "frame": "frames-v5/m33",
+   "visual": "Dada, a professor in glasses, unconvinced, a book on his knee",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: an Indian professor in his fifties wearing glasses and a white kurta, sitting on an ashram veranda in the 1960s with an open book on his knee, looking up with a doubtful, questioning expression, afternoon light, medium close shot, thoughtful and unconvinced",
+   "beat": "setup",
+   "say": "उस आदमी की कहानी से पहले, बस एक छोटी सी बात।"
+  },
+  {
+   "text": "Jad Tak par hum har kahani ko uski jad tak le jaate hain, aur agar yeh safar aapko achha lag raha hai, toh channel ko subscribe kar lijiye.",
+   "kind": "card",
+   "card": {
+    "type": "title",
+    "props": {
+     "kicker": "Jad Tak",
+     "title": "Subscribe kijiye",
+     "sub": "Har kahani, uski jad tak"
+    }
+   },
+   "visual": "title card: Subscribe kijiye",
+   "beat": "midroll",
+   "say": "जड़ तक पर हम हर कहानी को उसकी जड़ तक ले जाते हैं, और अगर ये सफ़र आपको अच्छा लग रहा है, तो चैनल को सब्सक्राइब कर लीजिए।"
+  },
+  {
+   "text": "Kyunki ab jo gawahi aa rahi hai, woh is kahani ki sabse ajeeb gawahi hai.",
+   "kind": "still",
+   "frame": "frames-v5/m33",
+   "visual": "Dada, a professor in glasses, unconvinced, a book on his knee",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: an Indian professor in his fifties wearing glasses and a white kurta, sitting on an ashram veranda in the 1960s with an open book on his knee, looking up with a doubtful, questioning expression, afternoon light, medium close shot, thoughtful and unconvinced",
+   "facts": [
+    "F82"
+   ],
+   "beat": "rehook",
+   "say": "क्योंकि अब जो गवाही आ रही है, वो इस कहानी की सबसे अजीब गवाही है।"
+  },
+  {
+   "text": "Sudhir Mukherjee, Allahabad University mein economics padhaate the, aur Baba ke bhakt unhe Dada kehte the.",
+   "kind": "card",
+   "chapter": "Dada: jo maanta nahi tha",
+   "card": {
+    "type": "label",
+    "props": {
+     "kicker": "Dada",
+     "text": "Sudhir Mukherjee",
+     "sub": "Economics ke professor"
+    }
+   },
+   "visual": "label card: Sudhir Mukherjee",
+   "facts": [
+    "F21"
+   ],
+   "beat": "setup",
+   "say": "सुधीर मुखर्जी, इलाहाबाद यूनिवर्सिटी में इकोनॉमिक्स पढ़ाते थे, और बाबा के भक्त उन्हें दादा कहते थे।"
+  },
+  {
+   "text": "Dada ne apni kitab mein likha ki unhone bahut se bhakton se suna tha ki Baba Hanuman ka avatar hain, lekin unhe is par shak tha.",
+   "kind": "still",
+   "frame": "frames-v5/m33",
+   "visual": "Dada, a professor in glasses, unconvinced, a book on his knee",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: an Indian professor in his fifties wearing glasses and a white kurta, sitting on an ashram veranda in the 1960s with an open book on his knee, looking up with a doubtful, questioning expression, afternoon light, medium close shot, thoughtful and unconvinced",
+   "facts": [
+    "F82",
+    "F18"
+   ],
+   "beat": "setup",
+   "say": "दादा ने अपनी किताब में लिखा कि उन्होंने बहुत से भक्तों से सुना था कि बाबा हनुमान का अवतार हैं, लेकिन उन्हें इस पर शक था।"
+  },
+  {
+   "text": "1968 ki garmiyon mein Dada akele Kainchi pahunche.",
+   "kind": "still",
+   "frame": "frames-v5/m33",
+   "visual": "Dada, a professor in glasses, unconvinced, a book on his knee",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: an Indian professor in his fifties wearing glasses and a white kurta, sitting on an ashram veranda in the 1960s with an open book on his knee, looking up with a doubtful, questioning expression, afternoon light, medium close shot, thoughtful and unconvinced",
+   "facts": [
+    "F82"
+   ],
+   "beat": "setup",
+   "say": "1968 की गर्मियों में दादा अकेले कैंची पहुँचे।"
+  },
+  {
+   "text": "15 June ko Kainchi mein bhandara tha, aur dopahar mein Baba ne Dada ka haath pakda, aur Shiv mandir ke saamne baithte hue bole, baitho, baitho.",
+   "kind": "card",
+   "card": {
+    "type": "date",
+    "props": {
+     "big": "15 June 1968",
+     "sub": "Kainchi"
+    }
+   },
+   "visual": "date card: 15 June 1968",
+   "facts": [
+    "F82",
+    "F66"
+   ],
+   "beat": "setup",
+   "say": "15 जून को कैंची में भंडारा था, और दोपहर में बाबा ने दादा का हाथ पकड़ा, और शिव मंदिर के सामने बैठते हुए बोले, बैठो, बैठो।"
+  },
+  {
+   "text": "Haath itni zor se jakda tha ki chhudaane ka sawal hi nahi tha, aur Dada ko lagne laga jaise unki saans ruk rahi ho.",
+   "kind": "still",
+   "frame": "frames-v2/n54",
+   "visual": "The saint holding the hand of a professor in glasses, close on hands",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: close-up of the hand of Neem Karoli Baba (Maharaj-ji), the Indian saint of Kainchi Dham, wrapped in his plain checked woollen blanket firmly holding the hand of an Indian professor in his fifties wearing glasses and a white kurta, the professor's surprised face in soft focus, warm afternoon light",
+   "facts": [
+    "F82"
+   ],
+   "beat": "escalation",
+   "say": "हाथ इतनी ज़ोर से जकड़ा था कि छुड़ाने का सवाल ही नहीं था, और दादा को लगने लगा जैसे उनकी साँस रुक रही हो।"
+  },
+  {
+   "text": "Phir unhone likha, \"Maine dekha, wahan Babaji nahi, ek vishal bandar baitha tha.\"",
+   "kind": "card",
+   "card": {
+    "type": "quote",
+    "props": {
+     "text": "Maine dekha, wahan Babaji nahi, ek vishal bandar baitha tha.",
+     "source": "Dada Mukherjee, By His Grace"
+    }
+   },
+   "visual": "quote card: Maine dekha, wahan Babaji nahi, ek vishal bandar baitha tha.",
+   "facts": [
+    "F82",
+    "F18"
+   ],
+   "beat": "reveal",
+   "say": "फिर उन्होंने लिखा, \"मैंने देखा, वहाँ बाबाजी नहीं, एक विशाल बंदर बैठा था।\""
+  },
+  {
+   "text": "Poore sharir par lambe sunehre baal the, chehra kaala tha, aur poonch pairon ke neeche dabi hui thi.",
+   "kind": "still",
+   "frame": "frames-v2/n55",
+   "visual": "Golden light flooding a simple room, dust in the air",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: golden afternoon light flooding a simple ashram room through a doorway, glowing dust in the air, an empty wooden cot in the light, dreamlike, wide shot",
+   "facts": [
+    "F82"
+   ],
+   "beat": "escalation",
+   "say": "पूरे शरीर पर लंबे सुनहरे बाल थे, चेहरा काला था, और पूँछ पैरों के नीचे दबी हुई थी।"
+  },
+  {
+   "text": "Dada ne aankhen band keen, phir bhi woh roop saamne bana raha, aur uske baad kya hua, yeh unhe yaad nahi.",
+   "kind": "still",
+   "frame": "frames-v2/n55",
+   "visual": "Golden light flooding a simple room, dust in the air",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: golden afternoon light flooding a simple ashram room through a doorway, glowing dust in the air, an empty wooden cot in the light, dreamlike, wide shot",
+   "facts": [
+    "F82"
+   ],
+   "beat": "escalation",
+   "say": "दादा ने आँखें बंद कीं, फिर भी वो रूप सामने बना रहा, और उसके बाद क्या हुआ, ये उन्हें याद नहीं।"
+  },
+  {
+   "text": "Raat das baje unhone khud ko neeche khet ke paas akele baitha paaya.",
+   "kind": "still",
+   "frame": "frames-v3/m14",
+   "visual": "A professor in glasses standing alone at night at the edge of fields below a hill ashram",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: an Indian professor in his fifties with glasses and a white kurta standing alone at night at the edge of terraced fields below a hill ashram, a single lantern glowing at a small tea stall far behind him, dark blue night, wide shot, dazed and still",
+   "facts": [
+    "F82"
+   ],
+   "beat": "setup",
+   "say": "रात दस बजे उन्होंने ख़ुद को नीचे खेत के पास अकेले बैठा पाया।"
+  },
+  {
+   "text": "Chai ki dukaan wale Purnanand unhe dhoondhte hue aaye, aur bole, Dada, hum shaam se aapko dhoondh rahe hain.",
+   "kind": "still",
+   "frame": "frames-v3/m14",
+   "visual": "A professor in glasses standing alone at night at the edge of fields below a hill ashram",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: an Indian professor in his fifties with glasses and a white kurta standing alone at night at the edge of terraced fields below a hill ashram, a single lantern glowing at a small tea stall far behind him, dark blue night, wide shot, dazed and still",
+   "facts": [
+    "F82"
+   ],
+   "beat": "setup",
+   "say": "चाय की दुकान वाले पूर्णानंद उन्हें ढूँढते हुए आए, और बोले, दादा, हम शाम से आपको ढूँढ रहे हैं।"
+  },
+  {
+   "text": "Jab woh ashram pahunche, Baba ek charpai par bhakton ke beech baithe the, aur kisi ne bataya ki Dada aa gaye.",
+   "kind": "still",
+   "frame": "frames-v5/m35",
+   "visual": "Devotees sitting in rows for a meal at a hill ashram at dusk (a crop of L070 without the front faces)",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: devotees sitting in long rows on a stone terrace eating from leaf plates beside a small stone hill temple in the Kumaon hills at dusk, the hills beyond, medium wide shot, warm",
+   "facts": [
+    "F82"
+   ],
+   "beat": "setup",
+   "say": "जब वो आश्रम पहुँचे, बाबा एक चारपाई पर भक्तों के बीच बैठे थे, और किसी ने बताया कि दादा आ गए।"
+  },
+  {
+   "text": "Baba ne bas itna kaha, \"Achha, theek hai.\"",
+   "kind": "still",
+   "frame": "test-frames/03-baba-with-professor",
+   "visual": "Neem Karoli Baba speaking with a visitor",
+   "facts": [
+    "F82",
+    "F66"
+   ],
+   "beat": "reveal",
+   "say": "बाबा ने बस इतना कहा, \"अच्छा, ठीक है।\""
+  },
+  {
+   "text": "Dada likhte hain ki is jawab mein kuch bhi aisa nahi tha, jis par koi chaunke.",
+   "kind": "still",
+   "frame": "test-frames/03-baba-with-professor",
+   "visual": "Neem Karoli Baba speaking with a visitor",
+   "facts": [
+    "F82"
+   ],
+   "beat": "payoff",
+   "say": "दादा लिखते हैं कि इस जवाब में कुछ भी ऐसा नहीं था, जिस पर कोई चौंके।"
+  },
+  {
+   "text": "Woh khud bahut udaas the, kisi se baat nahi karna chahte the, bas akele rehna chahte the.",
+   "kind": "still",
+   "frame": "frames-v5/m33",
+   "visual": "Dada, a professor in glasses, unconvinced, a book on his knee",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: an Indian professor in his fifties wearing glasses and a white kurta, sitting on an ashram veranda in the 1960s with an open book on his knee, looking up with a doubtful, questioning expression, afternoon light, medium close shot, thoughtful and unconvinced",
+   "facts": [
+    "F82"
+   ],
+   "beat": "setup",
+   "say": "वो ख़ुद बहुत उदास थे, किसी से बात नहीं करना चाहते थे, बस अकेले रहना चाहते थे।"
+  },
+  {
+   "text": "Agle din doosre bhakton ne bataya ki Shiv mandir ke saamne, sabke beech se, Baba aur Dada achanak gaayab ho gaye the.",
+   "kind": "still",
+   "frame": "frames-v3/m15",
+   "visual": "Two small figures walking along a misty ridge top above an ashram at dusk",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: two small distant figures walking together along a misty forested ridge top above a hill ashram in the Kumaon hills at dusk, one wrapped in a woollen blanket, seen from far below, wide shot, mysterious",
+   "facts": [
+    "F82"
+   ],
+   "beat": "escalation",
+   "say": "अगले दिन दूसरे भक्तों ने बताया कि शिव मंदिर के सामने, सबके बीच से, बाबा और दादा अचानक ग़ायब हो गए थे।"
+  },
+  {
+   "text": "Phir dono ko pahadi ki choti par chalte dekha gaya, aur ek-do ghante baad Baba akele laute.",
+   "kind": "still",
+   "frame": "frames-v3/m15",
+   "visual": "Two small figures walking along a misty ridge top above an ashram at dusk",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: two small distant figures walking together along a misty forested ridge top above a hill ashram in the Kumaon hills at dusk, one wrapped in a woollen blanket, seen from far below, wide shot, mysterious",
+   "facts": [
+    "F82"
+   ],
+   "beat": "escalation",
+   "say": "फिर दोनों को पहाड़ी की चोटी पर चलते देखा गया, और एक-दो घंटे बाद बाबा अकेले लौटे।"
+  },
+  {
+   "text": "Dada ne likha, \"Maine jo dekha, woh sach mein Hanuman the. Na woh sapna tha, na koi galti.\"",
+   "kind": "card",
+   "card": {
+    "type": "quote",
+    "props": {
+     "text": "Maine jo dekha, woh sach mein Hanuman the. Na woh sapna tha, na koi galti.",
+     "source": "Dada Mukherjee"
+    }
+   },
+   "visual": "quote card: Maine jo dekha, woh sach mein Hanuman the. Na woh sapna tha, na koi galti.",
+   "facts": [
+    "F82"
+   ],
+   "beat": "reveal",
+   "say": "दादा ने लिखा, \"मैंने जो देखा, वो सच में हनुमान थे। न वो सपना था, न कोई ग़लती।\""
+  },
+  {
+   "text": "Lekin teesre din, jab woh Baba ke kamre mein akele the, Dada ne kuch aur hi kaha.",
+   "kind": "still",
+   "frame": "test-frames/01-baba-portrait",
+   "visual": "Portrait of Neem Karoli Baba in his blanket",
+   "facts": [
+    "F82"
+   ],
+   "beat": "rehook",
+   "say": "लेकिन तीसरे दिन, जब वो बाबा के कमरे में अकेले थे, दादा ने कुछ और ही कहा।"
+  },
+  {
+   "text": "\"Mujhe aapke chamatkaron mein koi dilchaspi nahi hai. Bahut ho gaya. Main jaanta hoon ki aap Baba hain, aur mere liye itna hi kaafi hai.\"",
+   "kind": "card",
+   "card": {
+    "type": "quote",
+    "props": {
+     "text": "Main jaanta hoon ki aap Baba hain, aur mere liye itna hi kaafi hai.",
+     "source": "Dada Mukherjee"
+    }
+   },
+   "visual": "quote card: Main jaanta hoon ki aap Baba hain, aur mere liye itna hi kaafi hai.",
+   "facts": [
+    "F82"
+   ],
+   "beat": "reveal",
+   "say": "\"मुझे आपके चमत्कारों में कोई दिलचस्पी नहीं है। बहुत हो गया। मैं जानता हूँ कि आप बाबा हैं, और मेरे लिए इतना ही काफ़ी है।\""
+  },
+  {
+   "text": "Jis aadmi ne apni aankhon se Hanuman ko dekha, use Baba mein Hanuman nahi chahiye the, sirf Baba chahiye the.",
+   "kind": "still",
+   "frame": "frames-v5/m33",
+   "visual": "Dada, a professor in glasses, unconvinced, a book on his knee",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: an Indian professor in his fifties wearing glasses and a white kurta, sitting on an ashram veranda in the 1960s with an open book on his knee, looking up with a doubtful, questioning expression, afternoon light, medium close shot, thoughtful and unconvinced",
+   "facts": [
+    "F82"
+   ],
+   "beat": "maxim",
+   "say": "जिस आदमी ने अपनी आँखों से हनुमान को देखा, उसे बाबा में हनुमान नहीं चाहिए थे, सिर्फ़ बाबा चाहिए थे।"
+  },
+  {
+   "text": "Dada ki yeh kitab 1990 mein chhapi, us din ke kareeb baais saal baad.",
+   "kind": "still",
+   "frame": "frames/L041-three-books",
+   "visual": "A stack of old books on a wooden table",
+   "facts": [
+    "F21",
+    "F82",
+    "F79"
+   ],
+   "beat": "payoff",
+   "say": "दादा की ये किताब 1990 में छपी, उस दिन के क़रीब बाईस साल बाद।",
+   "cont": true
+  },
+  {
+   "text": "Aur yaad rakhiye, us din se pehle hi bahut se bhakt Baba ko Hanuman keh chuke the.",
+   "kind": "still",
+   "frame": "frames/L041-three-books",
+   "visual": "A stack of old books on a wooden table",
+   "facts": [
+    "F21",
+    "F82",
+    "F79"
+   ],
+   "beat": "payoff",
+   "say": "और याद रखिए, उस दिन से पहले ही बहुत से भक्त बाबा को हनुमान कह चुके थे।"
+  },
+  {
+   "text": "Bhakt Baba ko Hanuman maan rahe the, aur Ram Dass, Girija aur Dada apne anubhav likh rahe the.",
+   "kind": "still",
+   "frame": "test-frames/01-baba-portrait",
+   "visual": "Portrait of Neem Karoli Baba in his blanket",
+   "facts": [
+    "F8"
+   ],
+   "beat": "handoff",
+   "say": "भक्त बाबा को हनुमान मान रहे थे, और राम दास, गिरिजा और दादा अपने अनुभव लिख रहे थे।",
+   "cont": true
+  },
+  {
+   "text": "Lekin is sab ke beech, Baba khud kya keh rahe the?",
+   "kind": "still",
+   "frame": "test-frames/01-baba-portrait",
+   "visual": "Portrait of Neem Karoli Baba in his blanket",
+   "facts": [
+    "F8"
+   ],
+   "beat": "handoff",
+   "say": "लेकिन इस सब के बीच, बाबा ख़ुद क्या कह रहे थे?"
+  },
+  {
+   "text": "Baba ne apne baare mein koi kitab nahi likhi, isliye unki kahi baatein bhi hum tak unke bhakton ki kitabon se hi pahunchi hain.",
+   "kind": "still",
+   "chapter": "Baba ke apne shabd",
+   "frame": "frames/L041-three-books",
+   "visual": "A stack of old books on a wooden table",
+   "facts": [
+    "F8",
+    "F73",
+    "SM47"
+   ],
+   "beat": "method",
+   "say": "बाबा ने अपने बारे में कोई किताब नहीं लिखी, इसलिए उनकी कही बातें भी हम तक उनके भक्तों की किताबों से ही पहुँची हैं।"
+  },
+  {
+   "text": "Shuru mein jo baat humne suni thi, woh Pande naam ke ek bhakt ki kitab mein hai. Ashram mein koi ajnabi Baba ko dhoondhta, toh Baba kehte, \"Yahan koi Baba nahi hai.\"",
+   "kind": "card",
+   "card": {
+    "type": "quote",
+    "props": {
+     "text": "Yahan koi Baba nahi hai.",
+     "source": "Neem Karoli Baba, Pande ke mutabik"
+    }
+   },
+   "visual": "quote card: Yahan koi Baba nahi hai.",
+   "facts": [
+    "F83"
+   ],
+   "beat": "reveal",
+   "say": "शुरू में जो बात हमने सुनी थी, वो पांडे नाम के एक भक्त की किताब में है। आश्रम में कोई अजनबी बाबा को ढूँढता, तो बाबा कहते, \"यहाँ कोई बाबा नहीं है।\""
+  },
+  {
+   "text": "Ek aur kitab mein unki baat hai, \"Bhagwan se puchho, ya Hanuman se. Main to ek saadharan aadmi hoon.\"",
+   "kind": "card",
+   "card": {
+    "type": "quote",
+    "props": {
+     "text": "Bhagwan se puchho, ya Hanuman se. Main to ek saadharan aadmi hoon.",
+     "source": "Neem Karoli Baba, Miracle of Love mein"
+    }
+   },
+   "visual": "quote card: Bhagwan se puchho, ya Hanuman se. Main to ek saadharan aadmi hoon.",
+   "facts": [
+    "F57"
+   ],
+   "beat": "reveal",
+   "say": "एक और किताब में उनकी बात है, \"भगवान से पूछो, या हनुमान से। मैं तो एक साधारण आदमी हूँ।\""
+  },
+  {
+   "text": "Aur ek jagah woh kehte hain, \"Main na saadhu hoon, na jaanta hoon ki sant kya hota hai. Par ismein galat kya hai?\"",
+   "kind": "card",
+   "card": {
+    "type": "quote",
+    "props": {
+     "text": "Main na saadhu hoon, na jaanta hoon ki sant kya hota hai.",
+     "source": "Neem Karoli Baba"
+    }
+   },
+   "visual": "quote card: Main na saadhu hoon, na jaanta hoon ki sant kya hota hai.",
+   "facts": [
+    "F28"
+   ],
+   "beat": "reveal",
+   "say": "और एक जगह वो कहते हैं, \"मैं न साधु हूँ, न जानता हूँ कि संत क्या होता है। पर इसमें ग़लत क्या है?\""
+  },
+  {
+   "text": "9 November 1971 ko Girija ne apni diary mein likha ki Baba ne pucha, Hanuman kaun hain, aur phir khud hi jawab diya, woh Ram ki saans hain.",
+   "kind": "card",
+   "card": {
+    "type": "words",
+    "props": {
+     "items": [
+      "Ram ki saans"
+     ]
+    }
+   },
+   "visual": "words card: Ram ki saans",
+   "facts": [
+    "F6"
+   ],
+   "beat": "reveal",
+   "say": "9 नवंबर 1971 को गिरिजा ने अपनी डायरी में लिखा कि बाबा ने पूछा, हनुमान कौन हैं, और फिर ख़ुद ही जवाब दिया, वो राम की साँस हैं।"
+  },
+  {
+   "text": "In sab baaton mein Hanuman hamesha koi aur hain, jinke darshan karne Baba bhejte hain, aur jinke baare mein woh baat karte hain.",
+   "kind": "still",
+   "frame": "frames/L037-hanuman-image-shrine",
+   "visual": "A stone Hanuman image in a hillside shrine, slow push",
+   "facts": [
+    "F83",
+    "F57",
+    "F6"
+   ],
+   "beat": "payoff",
+   "say": "इन सब बातों में हनुमान हमेशा कोई और हैं, जिनके दर्शन करने बाबा भेजते हैं, और जिनके बारे में वो बात करते हैं।"
+  },
+  {
+   "text": "Haan, Miracle of Love jaisi kitabon mein kuch bhakt yeh bhi likhte hain ki Baba kabhi-kabhi Hanuman ji ke prasang aise sunaate, jaise khud wahan maujood rahe hon.",
+   "kind": "still",
+   "frame": "frames/L041-three-books",
+   "visual": "A stack of old books on a wooden table",
+   "facts": [
+    "F86"
+   ],
+   "beat": "setup",
+   "say": "हाँ, मिरेकल ऑफ़ लव जैसी किताबों में कुछ भक्त ये भी लिखते हैं कि बाबा कभी-कभी हनुमान जी के प्रसंग ऐसे सुनाते, जैसे ख़ुद वहाँ मौजूद रहे हों।"
+  },
+  {
+   "text": "Lekin seedhe shabdon mein, main Hanuman hoon, aisa kehte hue woh kisi bhi kitab mein nahi milte.",
+   "kind": "still",
+   "frame": "test-frames/01-baba-portrait",
+   "visual": "Portrait of Neem Karoli Baba in his blanket",
+   "facts": [
+    "F8",
+    "F86"
+   ],
+   "beat": "reveal",
+   "say": "लेकिन सीधे शब्दों में, मैं हनुमान हूँ, ऐसा कहते हुए वो किसी भी किताब में नहीं मिलते।"
+  },
+  {
+   "text": "Baba ko hi Hanuman maanna, yeh unke bhakton ka apna nateeja tha, jo unhone apne anubhavon se nikaala.",
+   "kind": "still",
+   "frame": "frames/L102-terrace-readers",
+   "visual": "A few people seated on a terrace around a reader",
+   "facts": [
+    "F9",
+    "F79",
+    "F77",
+    "F82"
+   ],
+   "beat": "payoff",
+   "say": "बाबा को ही हनुमान मानना, ये उनके भक्तों का अपना नतीजा था, जो उन्होंने अपने अनुभवों से निकाला।"
+  },
+  {
+   "text": "Toh phir Baba khud din-raat kis cheez mein doobe rehte the?",
+   "kind": "still",
+   "frame": "test-frames/05-oil-lamp-hall",
+   "visual": "An oil lamp flickering in a dark hall",
+   "facts": [
+    "F73"
+   ],
+   "beat": "handoff",
+   "say": "तो फिर बाबा ख़ुद दिन-रात किस चीज़ में डूबे रहते थे?",
+   "cont": true
+  },
+  {
+   "text": "Iska sabse saaf jawab unke jaane ke baad mila.",
+   "kind": "still",
+   "frame": "test-frames/05-oil-lamp-hall",
+   "visual": "An oil lamp flickering in a dark hall",
+   "facts": [
+    "F73"
+   ],
+   "beat": "handoff",
+   "say": "इसका सबसे साफ़ जवाब उनके जाने के बाद मिला।"
+  },
+  {
+   "text": "September 1973 mein Baba ne Kainchi chhodi, aur kehte hain jaate hue unhone kaha, \"Aaj main Central Jail se hamesha ke liye chhoot gaya hoon.\"",
+   "kind": "card",
+   "card": {
+    "type": "quote",
+    "props": {
+     "text": "Aaj main Central Jail se hamesha ke liye chhoot gaya hoon.",
+     "source": "Neem Karoli Baba"
+    }
+   },
+   "visual": "quote card: Aaj main Central Jail se hamesha ke liye chhoot gaya hoon.",
+   "facts": [
+    "F68"
+   ],
+   "beat": "setup",
+   "say": "सितंबर 1973 में बाबा ने कैंची छोड़ी, और कहते हैं जाते हुए उन्होंने कहा, \"आज मैं सेंट्रल जेल से हमेशा के लिए छूट गया हूँ।\""
+  },
+  {
+   "text": "11 September 1973 ko, raat sava ek baje ke kareeb, Vrindavan ke ek hospital mein unhone sharir chhod diya, aur wahan unhe kisi ne pehchaana tak nahi.",
+   "kind": "card",
+   "card": {
+    "type": "date",
+    "props": {
+     "big": "11 September 1973",
+     "sub": "Vrindavan"
+    }
+   },
+   "visual": "date card: 11 September 1973",
+   "facts": [
+    "F1",
+    "F68"
+   ],
+   "beat": "reveal",
+   "say": "11 सितंबर 1973 को, रात सवा एक बजे के क़रीब, वृंदावन के एक अस्पताल में उन्होंने शरीर छोड़ दिया, और वहाँ उन्हें किसी ने पहचाना तक नहीं।"
+  },
+  {
+   "text": "Unke jaane ke baad Ram Dass ne ek baat likhi, jo Baba ke apne haath ki sabse badi gawahi hai.",
+   "kind": "still",
+   "frame": "frames/L054-pen-on-diary",
+   "visual": "A pen resting on an open diary",
+   "facts": [
+    "F73"
+   ],
+   "beat": "rehook",
+   "say": "उनके जाने के बाद राम दास ने एक बात लिखी, जो बाबा के अपने हाथ की सबसे बड़ी गवाही है।"
+  },
+  {
+   "text": "Apne aakhri saalon mein Baba roz apne kamre ka darwaza band karke, apni diary mein do panne likhte the.",
+   "kind": "still",
+   "frame": "frames-v4/m25",
+   "visual": "A closed wooden door of a small ashram room at dusk, lamp light under the door",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a closed old wooden door of a small whitewashed room in a hill ashram in the Kumaon hills at dusk, a thin line of warm lamp light showing under the door, a pair of worn rubber sandals left outside on the stone step, quiet veranda, medium shot, private and still",
+   "facts": [
+    "F73"
+   ],
+   "beat": "setup",
+   "say": "अपने आख़िरी सालों में बाबा रोज़ अपने कमरे का दरवाज़ा बंद करके, अपनी डायरी में दो पन्ने लिखते थे।"
+  },
+  {
+   "text": "Ram Dass puchhte hain, ek guru ki diary mein kya hoga, aaj kitne log aaye, kise kya diya?",
+   "kind": "still",
+   "frame": "frames-v4/m25",
+   "visual": "A closed wooden door of a small ashram room at dusk, lamp light under the door",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a closed old wooden door of a small whitewashed room in a hill ashram in the Kumaon hills at dusk, a thin line of warm lamp light showing under the door, a pair of worn rubber sandals left outside on the stone step, quiet veranda, medium shot, private and still",
+   "facts": [
+    "F73"
+   ],
+   "beat": "question",
+   "say": "राम दास पूछते हैं, एक गुरु की डायरी में क्या होगा, आज कितने लोग आए, किसे क्या दिया?"
+  },
+  {
+   "text": "Baba ke jaane ke baad bhakton ko woh diaries dikhayi gayin, aur har din ki tareekh aur jagah ke baad, us din ki sabse badi baatein likhi thin.",
+   "kind": "still",
+   "frame": "frames-v3/m23",
+   "visual": "An old diary open on a table, both pages filled with one handwritten word repeated",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: close-up of an old diary open on a plain wooden table, both pages filled edge to edge with lines of the same short handwritten word repeated over and over in blue ballpoint ink, the handwriting soft and unreadable, warm window light, shallow depth of field",
+   "facts": [
+    "F73"
+   ],
+   "beat": "escalation",
+   "say": "बाबा के जाने के बाद भक्तों को वो डायरियाँ दिखाई गईं, और हर दिन की तारीख़ और जगह के बाद, उस दिन की सबसे बड़ी बातें लिखी थीं।"
+  },
+  {
+   "text": "Ram, Ram, Ram, Ram.",
+   "kind": "card",
+   "card": {
+    "type": "words",
+    "props": {
+     "items": [
+      "Ram Ram Ram Ram"
+     ]
+    }
+   },
+   "visual": "words card: Ram Ram Ram Ram",
+   "facts": [
+    "F73"
+   ],
+   "beat": "reveal",
+   "closes": [
+    "L3"
+   ],
+   "say": "राम, राम, राम, राम।"
+  },
+  {
+   "text": "Do poore panne, sirf yahi naam, aur agle din bhi yahi, aur uske agle din bhi.",
+   "kind": "still",
+   "frame": "frames-v3/m23",
+   "visual": "An old diary open on a table, both pages filled with one handwritten word repeated",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: close-up of an old diary open on a plain wooden table, both pages filled edge to edge with lines of the same short handwritten word repeated over and over in blue ballpoint ink, the handwriting soft and unreadable, warm window light, shallow depth of field",
+   "facts": [
+    "F73"
+   ],
+   "beat": "escalation",
+   "say": "दो पूरे पन्ने, सिर्फ़ यही नाम, और अगले दिन भी यही, और उसके अगले दिन भी।"
+  },
+  {
+   "text": "Aur woh ungliyan, jo har waqt angoothe par chalti rehti thin, woh ghabrahat nahi thi.",
+   "kind": "still",
+   "frame": "frames-v4/m24",
+   "visual": "Close on the saint's hand resting on his blanket, fingertips moving against the thumb",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: Neem Karoli Baba (Maharaj-ji), the Indian saint of Kainchi Dham, wrapped in his plain checked woollen blanket, seated on a wooden cot, extreme close-up of his right hand resting on the checked woollen blanket over his knee, the fingertips pressed one after another against the thumb as if counting, slight motion blur on the fingers, warm side light, shallow depth of field, intimate and still",
+   "facts": [
+    "F74"
+   ],
+   "beat": "reveal",
+   "say": "और वो उँगलियाँ, जो हर वक़्त अँगूठे पर चलती रहती थीं, वो घबराहट नहीं थी।"
+  },
+  {
+   "text": "Ram Dass ko baad mein samajh aaya ki Baba apne haath ko hi mala bana lete the, aur har thapki par ek hi naam lete the, Ram.",
+   "kind": "still",
+   "frame": "frames-v4/m24",
+   "visual": "Close on the saint's hand resting on his blanket, fingertips moving against the thumb",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: Neem Karoli Baba (Maharaj-ji), the Indian saint of Kainchi Dham, wrapped in his plain checked woollen blanket, seated on a wooden cot, extreme close-up of his right hand resting on the checked woollen blanket over his knee, the fingertips pressed one after another against the thumb as if counting, slight motion blur on the fingers, warm side light, shallow depth of field, intimate and still",
+   "facts": [
+    "F74"
+   ],
+   "beat": "payoff",
+   "closes": [
+    "L1"
+   ],
+   "say": "राम दास को बाद में समझ आया कि बाबा अपने हाथ को ही माला बना लेते थे, और हर थपकी पर एक ही नाम लेते थे, राम।"
+  },
+  {
+   "text": "Toh kya Neem Karoli Baba sach mein Hanuman ji the?",
+   "kind": "card",
+   "card": {
+    "type": "question",
+    "props": {
+     "text": "Kya Neem Karoli Baba sach mein Hanuman ji the?"
+    }
+   },
+   "visual": "question card: Kya Neem Karoli Baba sach mein Hanuman ji the?",
+   "facts": [
+    "F9"
+   ],
+   "beat": "question",
+   "say": "तो क्या नीम करोली बाबा सच में हनुमान जी थे?"
+  },
+  {
+   "text": "Itihas itna bata sakta hai ki yeh naam Baba ne khud ko nahi diya, unke bhakton ne unhe apne prem aur apne anubhavon se diya. Woh sach mein Hanuman the ya nahi, yeh har bhakt ki apni aastha ka sawal hai.",
+   "kind": "card",
+   "card": {
+    "type": "split",
+    "props": {
+     "left": [
+      "Itihas",
+      "Yeh naam bhakton ne diya"
+     ],
+     "right": [
+      "Aastha",
+      "Har bhakt ka apna jawab"
+     ]
+    }
+   },
+   "visual": "split card: map",
+   "facts": [
+    "F8",
+    "F9",
+    "F77",
+    "F79"
+   ],
+   "beat": "payoff",
+   "closes": [
+    "L2"
+   ],
+   "say": "इतिहास इतना बता सकता है कि ये नाम बाबा ने ख़ुद को नहीं दिया, उनके भक्तों ने उन्हें अपने प्रेम और अपने अनुभवों से दिया। वो सच में हनुमान थे या नहीं, ये हर भक्त की अपनी आस्था का सवाल है।"
+  },
+  {
+   "text": "Lekin jis Hanuman ko Ram ki saans kaha jaata hai, uska naam jis aadmi ko mila, uske haath par bhi, aur uski diary mein bhi, bas ek hi naam tha, Ram.",
+   "kind": "still",
+   "frame": "frames/L150-lamp-hills-dawn",
+   "visual": "A lit lamp with hills in soft focus behind",
+   "facts": [
+    "F6",
+    "F73",
+    "F74"
+   ],
+   "beat": "payoff",
+   "closes": [
+    "L0"
+   ],
+   "say": "लेकिन जिस हनुमान को राम की साँस कहा जाता है, उसका नाम जिस आदमी को मिला, उसके हाथ पर भी, और उसकी डायरी में भी, बस एक ही नाम था, राम।"
+  },
+  {
+   "text": "Aapke hisaab se, bhakton ko Baba mein Hanuman kyon dikhe?",
+   "kind": "still",
+   "frame": "test-frames/01-baba-portrait",
+   "visual": "Portrait of Neem Karoli Baba in his blanket",
+   "beat": "cta",
+   "say": "आपके हिसाब से, भक्तों को बाबा में हनुमान क्यों दिखे?",
+   "cont": true
+  },
+  {
+   "text": "Apni baat comment mein zaroor likhiye.",
+   "kind": "still",
+   "frame": "test-frames/01-baba-portrait",
+   "visual": "Portrait of Neem Karoli Baba in his blanket",
+   "beat": "cta",
+   "say": "अपनी बात कमेंट में ज़रूर लिखिए।"
+  },
+  {
+   "text": "Agar yeh kahani aapke dil tak pahunchi, toh video ko like kijiye, aur aisi hi sachchi kahaniyon ke liye Jad Tak ko subscribe kar lijiye.",
+   "kind": "card",
+   "card": {
+    "type": "title",
+    "props": {
+     "kicker": "Jad Tak",
+     "title": "Subscribe kijiye",
+     "sub": "Har kahani, uski jad tak"
+    }
+   },
+   "visual": "title card: Subscribe kijiye",
+   "beat": "cta",
+   "say": "अगर ये कहानी आपके दिल तक पहुँची, तो वीडियो को लाइक कीजिए, और ऐसी ही सच्ची कहानियों के लिए जड़ तक को सब्सक्राइब कर लीजिए।"
+  },
+  {
+   "text": "Agli kahani mein phir milenge, ek naye sawal ke saath. Tab tak ke liye, Ram Ram.",
+   "kind": "card",
+   "card": {
+    "type": "title",
+    "props": {
+     "title": "Jad tak",
+     "sub": "Agli kahani mein phir milenge"
+    }
+   },
+   "visual": "title card: Jad tak",
+   "beat": "signoff",
+   "say": "अगली कहानी में फिर मिलेंगे, एक नए सवाल के साथ। तब तक के लिए, राम राम।"
+  }
+ ],
+ "end_screen": 20
+}

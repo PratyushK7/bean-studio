@@ -1,0 +1,205 @@
+{
+ "_about": "Audio plan for script v9 (owner-approved 9 Dec 2026). Read by remotion/make_music.py. Anchors are script.json lines (number + the start of the spoken Devanagari). Tracks chosen by name and measurement; not yet auditioned.",
+ "mix": {
+  "voice_lufs": -14.5,
+  "voice_true_peak": -2.5,
+  "track_lufs": -18,
+  "gap_db": -5,
+  "speech_db": -12,
+  "presence_dip_db": -5,
+  "music_ceiling": -14,
+  "duck_attack": 0.12,
+  "duck_release": 0.7,
+  "leveller_above_db": 3,
+  "leveller_ratio": 3,
+  "xfade_in": 1.5,
+  "xfade_out": 2.0,
+  "in_lead": 0.3,
+  "out_overrun": 0.2,
+  "open_fade": 2.5,
+  "end_fade": 6.0,
+  "tail": 6.0
+ },
+ "chapters": [
+  {
+   "track": "Long Note Two",
+   "offset": 0,
+   "trim_db": -1.0,
+   "role": "mystery: the empty village and the count"
+  },
+  {
+   "track": "Eternal Hope",
+   "offset": 0,
+   "trim_db": -1.0,
+   "role": "the road down, the Bhabar, the winter night"
+  },
+  {
+   "track": "Lightless Dawn",
+   "offset": 0,
+   "trim_db": -1.0,
+   "role": "the failed rain, then the spring return"
+  }
+ ],
+ "holds": [
+  {
+   "line": 3,
+   "text": "बस बाक़ी लोग नहीं हैं।",
+   "where": "after",
+   "min_gap": 1.0,
+   "why": "the empty village lands"
+  },
+  {
+   "line": 6,
+   "text": "तो बाक़ी पूरा गाँव गया कहाँ?",
+   "where": "after",
+   "min_gap": 1.0,
+   "why": "the question"
+  },
+  {
+   "line": 23,
+   "text": "1 मार्च को वहाँ बचे थे",
+   "where": "after",
+   "min_gap": 1.1,
+   "why": "68"
+  },
+  {
+   "line": 32,
+   "text": "बर्फ़ ने उनके गाँव",
+   "where": "after",
+   "min_gap": 1.2,
+   "why": "the song survives"
+  },
+  {
+   "line": 49,
+   "text": "गाँव में पीछे रह जाते हैं",
+   "where": "after",
+   "min_gap": 1.2,
+   "why": "the old men left behind"
+  },
+  {
+   "line": 56,
+   "text": "और कभी कोई जवान अपने बूढ़े बाप",
+   "where": "after",
+   "min_gap": 1.3,
+   "why": "the son carries his father"
+  },
+  {
+   "line": 64,
+   "text": "इस सब के बाद भी",
+   "where": "after",
+   "min_gap": 1.1,
+   "why": "most people stayed"
+  },
+  {
+   "line": 77,
+   "text": "अब, जब आपका परिवार भाबर",
+   "where": "before",
+   "min_gap": 1.0,
+   "why": "into the winter night"
+  },
+  {
+   "line": 90,
+   "text": "ऐसे, बिना किसी हीटर",
+   "where": "after",
+   "min_gap": 1.0,
+   "why": "the night survived"
+  },
+  {
+   "line": 99,
+   "text": "1907 में तो वो बारिश",
+   "where": "after",
+   "min_gap": 1.0,
+   "why": "the rain fails"
+  },
+  {
+   "line": 105,
+   "text": "सरकारी किताब के शब्दों में",
+   "where": "after",
+   "min_gap": 1.0,
+   "why": "hope returns"
+  },
+  {
+   "line": 106,
+   "text": "लेकिन फ़रवरी और मार्च",
+   "where": "after",
+   "min_gap": 1.1,
+   "why": "and dies"
+  },
+  {
+   "line": 110,
+   "text": "यानी उधार का अनाज",
+   "where": "after",
+   "min_gap": 1.1,
+   "why": "prove your hunger"
+  },
+  {
+   "line": 114,
+   "text": "फ़र्क़ पैसे का नहीं",
+   "where": "after",
+   "min_gap": 1.1,
+   "why": "the Bhabar field"
+  },
+  {
+   "line": 125,
+   "text": "और गाँव के दरवाज़े पर",
+   "where": "after",
+   "min_gap": 2.0,
+   "why": "the old man's wait ends: the climax"
+  }
+ ],
+ "silences": [
+  {
+   "id": "S1",
+   "what": "the reunion, then the closing: comment question, like and subscribe, sign-off",
+   "out": {
+    "line": 125,
+    "text": "और गाँव के दरवाज़े पर",
+    "at": "end"
+   },
+   "out_fade": 4.0,
+   "back": {
+    "line": 126,
+    "text": "क्या आपके गाँव में भी",
+    "at": "start"
+   },
+   "back_fade": 2.0
+  }
+ ],
+ "reduce": [
+  {
+   "id": "R1",
+   "what": "the son carrying his father",
+   "from": {
+    "line": 56,
+    "text": "और कभी कोई जवान अपने बूढ़े बाप",
+    "at": "start"
+   },
+   "to": {
+    "line": 56,
+    "text": "और कभी कोई जवान अपने बूढ़े बाप",
+    "at": "end"
+   },
+   "db": -4,
+   "fade_in": 1.5,
+   "fade_out": 2.0
+  },
+  {
+   "id": "R2",
+   "what": "February and March dry",
+   "from": {
+    "line": 106,
+    "text": "लेकिन फ़रवरी और मार्च",
+    "at": "start"
+   },
+   "to": {
+    "line": 106,
+    "text": "लेकिन फ़रवरी और मार्च",
+    "at": "end"
+   },
+   "db": -4,
+   "fade_in": 1.5,
+   "fade_out": 2.0
+  }
+ ],
+ "sfx": []
+}

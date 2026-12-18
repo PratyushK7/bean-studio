@@ -1,0 +1,50 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- Jad Tak thumbnails for the Neem Karoli Baba video. Three layouts, each copied from a proven competitor:
+     ?v=1 "Hanuman Ansh" (Rajmuzik 3.3M, Hidden Ops 2.3M, Divya Katha 3.0M): face right, glowing Hanuman behind, gold text left
+     ?v=2 "X ya Y?" (Vivek Bindra 2.9M "tantrik ya Hanuman ke avatar", Prabhat Singh 291x "Saint or Fraud?"): face left, dark, question right
+     ?v=3 "his own words" (Gyanwood 4.0M face + text layout, Ghughuti "वो इंसान जो..."): the quote that opens our video -->
+<style>
+@font-face { font-family: Khand; src: url(fonts/Khand-Bold.ttf); }
+@font-face { font-family: Rozha; src: url(fonts/RozhaOne-Regular.ttf); }
+html, body { margin: 0; width: 1280px; height: 720px; overflow: hidden; background: #000; }
+.f { position: absolute; inset: 0; }
+.bg { position: absolute; inset: 0; background-size: cover; background-position: center; }
+.baba { position: absolute; bottom: 0; height: 735px; }
+.t { position: absolute; font-family: Khand; line-height: .92; paint-order: stroke fill; }
+.gold { background: linear-gradient(#fff3b0, #ffc928 45%, #ff8a00); -webkit-background-clip: text; background-clip: text; color: transparent;
+        padding-top: .3em; margin-top: -.3em; filter: drop-shadow(0 0 2px #2a0d00) drop-shadow(5px 6px 0 #2a0d00) drop-shadow(0 0 18px rgba(0,0,0,.6)); }
+.white { color: #fff; filter: drop-shadow(4px 5px 0 #1a0800) drop-shadow(0 0 14px rgba(0,0,0,.7)); }
+.badge { position: absolute; font-family: Khand; color: #fff; background: #c4120c; padding: 6px 22px 2px; font-size: 54px;
+         border-radius: 8px; box-shadow: 4px 5px 0 #3a0400; }
+</style></head><body>
+<div id="v1" class="f" hidden>
+  <div class="bg" style="background-image:url(../art/frames/L015-kumaon-hills-dawn.png); filter: saturate(1.3) brightness(.7)"></div>
+  <div class="bg" style="background: radial-gradient(ellipse 420px 420px at 840px 260px, rgba(255,170,40,.75), transparent 72%)"></div>
+  <div class="bg" style="background-image:url(../art/frames/L038-hanuman-niche-lamps.png); background-size: 1500px auto; background-position: 520px -40px;
+       background-repeat: no-repeat; filter: brightness(1.45) saturate(1.25);
+       -webkit-mask-image: radial-gradient(ellipse 260px 380px at 845px 330px, #000 55%, transparent 100%)"></div>
+  <div class="bg" style="background: linear-gradient(90deg, rgba(20,6,0,.9) 0%, rgba(20,6,0,.6) 38%, transparent 55%)"></div>
+  <img class="baba" src="baba-portrait-cut.png" style="right:-20px; transform: scaleX(-1); height: 600px">
+  <div class="badge" style="left:58px; top:60px">नीम करौली बाबा</div>
+  <div class="t gold" style="left:52px; top:150px; font-size:210px">हनुमान</div>
+  <div class="t white" style="left:62px; top:355px; font-size:150px">के अवतार?</div>
+</div>
+<div id="v2" class="f" hidden>
+  <div class="bg" style="background-image:url(../art/frames-v3/m23.png); filter: brightness(.38) saturate(.7) blur(2px)"></div>
+  <div class="bg" style="background: linear-gradient(90deg, transparent 30%, rgba(5,5,10,.85) 62%)"></div>
+  <img class="baba" src="baba-portrait-cut.png" style="left:-60px; height: 780px">
+  <div class="t white" style="right:70px; top:70px; font-size:205px; text-align:right">संत</div>
+  <div class="t white" style="right:76px; top:265px; font-size:100px; text-align:right; opacity:.9">या</div>
+  <div class="t gold" style="right:60px; top:360px; font-size:220px; text-align:right">हनुमान?</div>
+</div>
+<div id="v3" class="f" hidden>
+  <div class="bg" style="background-image:url(../art/test-frames/01-baba-portrait.png); background-size: 1400px; background-position: -40px 0;
+       filter: saturate(1.15) contrast(1.08)"></div>
+  <div class="bg" style="background: linear-gradient(90deg, transparent 38%, rgba(8,4,0,.82) 60%)"></div>
+  <div class="t white" style="right:60px; top:95px; font-size:150px; text-align:right">“यहाँ कोई</div>
+  <div class="t gold" style="right:52px; top:250px; font-size:200px; text-align:right">बाबा नहीं”</div>
+  <div class="badge" style="right:64px; top:500px; font-size:46px">— नीम करौली बाबा</div>
+</div>
+<script>document.getElementById('v' + (new URLSearchParams(location.search).get('v') || 1)).hidden = false;</script>
+</body></html>

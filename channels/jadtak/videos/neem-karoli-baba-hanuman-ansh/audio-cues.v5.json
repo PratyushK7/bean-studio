@@ -1,0 +1,663 @@
+{
+ "_about": "Audio plan v2 for script v4. Read by remotion/make_music.py. Every anchor is a script line (number + a fragment of its text, checked) and 'at': start, end, part:K (start of the K-th comma part, from 0) or partend:K, plus an optional offset in seconds. Times come from the narration's waveform, so the plan fits any take. Human-readable version: neem-karoli-baba-hanuman-ansh-audio-plan.md.",
+ "mix": {
+  "voice_lufs": -14.5,
+  "voice_true_peak": -2.5,
+  "track_lufs": -18,
+  "gap_db": -5,
+  "speech_db": -12,
+  "presence_dip_db": -5,
+  "music_ceiling": -14,
+  "duck_attack": 0.12,
+  "duck_release": 0.7,
+  "leveller_above_db": 3,
+  "leveller_ratio": 3,
+  "xfade_in": 1.5,
+  "xfade_out": 2.0,
+  "in_lead": 0.3,
+  "out_overrun": 0.2,
+  "open_fade": 2.5,
+  "end_fade": 6.0,
+  "tail": 6.0
+ },
+ "chapters": [
+  {
+   "track": "Long Note Two",
+   "offset": 0,
+   "trim_db": -1.0,
+   "role": "mystery",
+   "alt": {
+    "track": "Lightless Dawn",
+    "offset": 150,
+    "trim_db": -3.0,
+    "why": "if Long Note Two (a horror-soundscape cue with the strongest pulse and widest swells) fights the cold open; a section chapter 9 does not use"
+   }
+  },
+  {
+   "track": "Dreamy Flashback",
+   "offset": 0,
+   "trim_db": 0,
+   "role": "discovery: childhood"
+  },
+  {
+   "track": "Investigations",
+   "offset": 0,
+   "trim_db": -1.0,
+   "role": "discovery: cave and train"
+  },
+  {
+   "track": "Unanswered Questions",
+   "offset": 0,
+   "trim_db": 0,
+   "role": "tension: two places at once"
+  },
+  {
+   "track": "At Rest",
+   "offset": 0.4,
+   "trim_db": -1.5,
+   "role": "stillness: Kainchi, Larry"
+  },
+  {
+   "track": "Comfortable Mystery 4",
+   "offset": 1.5,
+   "trim_db": -3.5,
+   "role": "hope: the prophecy",
+   "alt": {
+    "track": "Healing",
+    "offset": 300,
+    "trim_db": -1.5,
+    "why": "if Comfortable Mystery 4 (a noir cue, most speech-band energy, needs a loop) reads wrong for the prophecy; a section chapter 8 does not use"
+   }
+  },
+  {
+   "track": "Dark Fog",
+   "offset": 1.0,
+   "trim_db": -1.0,
+   "role": "dread: the blanket night"
+  },
+  {
+   "track": "Healing",
+   "offset": 4.0,
+   "trim_db": -1.5,
+   "role": "devotion: what Baba said, Dada"
+  },
+  {
+   "track": "Lightless Dawn",
+   "offset": 2.0,
+   "trim_db": 0,
+   "role": "grief: Vrindavan"
+  },
+  {
+   "track": "Eternal Hope",
+   "offset": 0,
+   "trim_db": -1.0,
+   "role": "resolution"
+  }
+ ],
+ "holds": [
+  {
+   "line": 7,
+   "text": "मैं कौन हूँ",
+   "where": "before",
+   "min_gap": 0.9,
+   "why": "S1 identity question"
+  },
+  {
+   "line": 17,
+   "text": "तिल्ली की बीमारी",
+   "where": "before",
+   "min_gap": 0.9,
+   "why": "script hold"
+  },
+  {
+   "line": 22,
+   "text": "और मशीन रुक गई",
+   "where": "before",
+   "min_gap": 0.9,
+   "why": "script hold; S2"
+  },
+  {
+   "line": 22,
+   "text": "और मशीन रुक गई",
+   "where": "after",
+   "min_gap": 1.2,
+   "why": "S2 the machine stops"
+  },
+  {
+   "line": 28,
+   "text": "कुछ नहीं हुआ",
+   "where": "before",
+   "min_gap": 0.9,
+   "why": "script hold"
+  },
+  {
+   "line": 30,
+   "text": "उनकी उँगलियाँ",
+   "where": "after",
+   "min_gap": 1.0,
+   "why": "X1 the bead ticks heard alone once"
+  },
+  {
+   "line": 64,
+   "text": "और कभी वह खाना उसी तालाब से",
+   "where": "before",
+   "min_gap": 0.9,
+   "why": "script hold"
+  },
+  {
+   "line": 77,
+   "text": "और उनके शरीर पर बड़े-बड़े साँप",
+   "where": "before",
+   "min_gap": 0.9,
+   "why": "script hold"
+  },
+  {
+   "line": 94,
+   "text": "तब बाबा ने फ़र्स्ट क्लास",
+   "where": "before",
+   "min_gap": 0.9,
+   "why": "script hold"
+  },
+  {
+   "line": 117,
+   "text": "उस आदमी के चेहरे पर साबुन",
+   "where": "before",
+   "min_gap": 0.9,
+   "why": "script hold"
+  },
+  {
+   "line": 149,
+   "text": "और कड़ाही में वह पानी",
+   "where": "before",
+   "min_gap": 0.9,
+   "why": "script hold"
+  },
+  {
+   "line": 162,
+   "text": "कल लेक पर गए थे",
+   "where": "before",
+   "min_gap": 0.9,
+   "why": "script hold; S3"
+  },
+  {
+   "line": 163,
+   "text": "भगवान से बात कर रहे थे",
+   "where": "before",
+   "min_gap": 0.9,
+   "why": "script hold"
+  },
+  {
+   "line": 179,
+   "text": "वे यह घोषणा सुनने",
+   "where": "before",
+   "min_gap": 0.9,
+   "why": "script hold"
+  },
+  {
+   "line": 210,
+   "text": "वही रात, जब बाबा",
+   "where": "before",
+   "min_gap": 0.9,
+   "why": "script hold"
+  },
+  {
+   "line": 231,
+   "text": "दादा ने लिखा",
+   "where": "before",
+   "min_gap": 0.9,
+   "why": "script hold"
+  },
+  {
+   "line": 236,
+   "text": "वे खेतों के पास",
+   "where": "before",
+   "min_gap": 0.9,
+   "why": "script hold (was anchored on 'रात के करीब दस बजे', which starts mid-clause; the pause has always opened at this comma)"
+  },
+  {
+   "line": 252,
+   "text": "सेंट्रल जेल",
+   "where": "after",
+   "min_gap": 1.3,
+   "why": "S4 the central-jail statement"
+  },
+  {
+   "line": 263,
+   "text": "उस अस्पताल में उसे किसी ने पहचाना",
+   "where": "before",
+   "min_gap": 0.9,
+   "why": "script hold"
+  },
+  {
+   "line": 274,
+   "text": "ताकि दूर से आने वाला",
+   "where": "before",
+   "min_gap": 0.9,
+   "why": "script hold"
+  },
+  {
+   "line": 281,
+   "text": "उस लड़के का नाम था",
+   "where": "before",
+   "min_gap": 0.9,
+   "why": "script hold"
+  },
+  {
+   "line": 284,
+   "text": "वह भी यही था",
+   "where": "before",
+   "min_gap": 0.9,
+   "why": "script hold"
+  },
+  {
+   "line": 297,
+   "text": "बाबा ने ख़ुद लिखी",
+   "where": "before",
+   "min_gap": 1.0,
+   "why": "script hold; S5 the diary"
+  },
+  {
+   "line": 297,
+   "text": "बाबा ने ख़ुद लिखी",
+   "where": "after",
+   "min_gap": 0.8,
+   "why": "S5"
+  },
+  {
+   "line": 307,
+   "text": "राम, राम, राम, राम",
+   "where": "before",
+   "min_gap": 0.9,
+   "why": "script hold"
+  },
+  {
+   "line": 307,
+   "text": "राम, राम, राम, राम",
+   "where": "after",
+   "min_gap": 1.0,
+   "why": "X2 the fourth tick rings out"
+  },
+  {
+   "line": 312,
+   "text": "वह कोई घबराहट नहीं थी",
+   "where": "before",
+   "min_gap": 0.9,
+   "why": "script hold"
+  },
+  {
+   "line": 316,
+   "text": "जिसे दुनिया हनुमान कहती रही",
+   "where": "before",
+   "min_gap": 0.9,
+   "why": "script hold"
+  },
+  {
+   "line": 316,
+   "text": "बस राम था",
+   "where": "after",
+   "min_gap": 1.8,
+   "why": "S6 the final payoff, then the question"
+  }
+ ],
+ "silences": [
+  {
+   "id": "S1",
+   "what": "identity question",
+   "out": {
+    "line": 7,
+    "text": "मैं कौन हूँ",
+    "at": "start"
+   },
+   "out_fade": 1.2,
+   "back": {
+    "line": 8,
+    "text": "काठमांडू",
+    "at": "start"
+   },
+   "back_fade": 1.5
+  },
+  {
+   "id": "S2",
+   "what": "the machine stops (hard cut)",
+   "out": {
+    "line": 22,
+    "text": "और मशीन रुक गई",
+    "at": "part:2"
+   },
+   "out_fade": 0.05,
+   "back": {
+    "line": 23,
+    "text": "सीने में",
+    "at": "start"
+   },
+   "back_fade": 2.0
+  },
+  {
+   "id": "S3",
+   "what": "Larry: 'did you go to the lake?'",
+   "out": {
+    "line": 162,
+    "text": "कल लेक पर गए थे",
+    "at": "part:1"
+   },
+   "out_fade": 3.0,
+   "back": {
+    "line": 165,
+    "text": "बच्चे की तरह रोने लगा",
+    "at": "start"
+   },
+   "back_fade": 2.5
+  },
+  {
+   "id": "S4",
+   "what": "central jail",
+   "out": {
+    "line": 252,
+    "text": "सेंट्रल जेल",
+    "at": "end"
+   },
+   "out_fade": 2.5,
+   "back": {
+    "line": 253,
+    "text": "आगरा में",
+    "at": "start"
+   },
+   "back_fade": 2.0
+  },
+  {
+   "id": "S5",
+   "what": "the diary: 'Baba wrote it himself'",
+   "out": {
+    "line": 297,
+    "text": "बाबा ने ख़ुद लिखी",
+    "at": "start"
+   },
+   "out_fade": 2.5,
+   "back": {
+    "line": 298,
+    "text": "डायरी के दो पन्ने",
+    "at": "start"
+   },
+   "back_fade": 3.0
+  },
+  {
+   "id": "S6",
+   "what": "final payoff and the question to viewers (no music under the question)",
+   "out": {
+    "line": 316,
+    "text": "बस राम था",
+    "at": "end"
+   },
+   "out_fade": 4.0,
+   "back": {
+    "line": 317,
+    "text": "क्या आप कभी कैंची धाम गए हैं",
+    "at": "end"
+   },
+   "back_fade": 2.5
+  }
+ ],
+ "reduce": [
+  {
+   "id": "R1",
+   "what": "the night of groaning: bed lower and darker",
+   "from": {
+    "line": 191,
+    "text": "कराहने लगे",
+    "at": "start"
+   },
+   "to": {
+    "line": 195,
+    "text": "डरा हुआ, चुप",
+    "at": "end"
+   },
+   "db": -3,
+   "lowpass": 900,
+   "fade_in": 1.5,
+   "fade_out": 2.0
+  },
+  {
+   "id": "R2",
+   "what": "the last words and the time of death",
+   "from": {
+    "line": 259,
+    "text": "जय जगदीश हरे",
+    "at": "start"
+   },
+   "to": {
+    "line": 262,
+    "text": "सवा एक बजे",
+    "at": "end"
+   },
+   "db": -5,
+   "fade_in": 2.0,
+   "fade_out": 2.5
+  },
+  {
+   "id": "R3",
+   "what": "the diary: room for the ticks",
+   "from": {
+    "line": 298,
+    "text": "डायरी के दो पन्ने",
+    "at": "start"
+   },
+   "to": {
+    "line": 316,
+    "text": "बस राम था",
+    "at": "end"
+   },
+   "db": -4,
+   "fade_in": 1.0,
+   "fade_out": 0.5
+  },
+  {
+   "id": "R4",
+   "what": "the fingers revealed",
+   "from": {
+    "line": 311,
+    "text": "और बाबा की वे उँगलियाँ",
+    "at": "start"
+   },
+   "to": {
+    "line": 316,
+    "text": "बस राम था",
+    "at": "end"
+   },
+   "db": -4,
+   "fade_in": 2.0,
+   "fade_out": 0.5
+  }
+ ],
+ "sfx": [
+  {
+   "id": "X1",
+   "what": "motif planted: Alpert notices the fingers",
+   "kind": "motif",
+   "every": {
+    "from": {
+     "line": 30,
+     "text": "उनकी उँगलियाँ",
+     "at": "start",
+     "offset": 0.9
+    },
+    "to": {
+     "line": 31,
+     "text": "घबराहट की आदत",
+     "at": "end"
+    },
+    "interval": 0.85,
+    "jitter": 0.06
+   },
+   "files": [
+    "bead-tick-1.wav",
+    "bead-tick-4.wav",
+    "bead-tick-2.wav",
+    "bead-tick-6.wav",
+    "bead-tick-3.wav",
+    "bead-tick-5.wav"
+   ],
+   "level_db": -22,
+   "under_speech_db": -2,
+   "fade_last": 3,
+   "pan": -0.15
+  },
+  {
+   "id": "X2",
+   "what": "motif returns: one tick on each Ram in the diary",
+   "kind": "motif",
+   "hits": [
+    {
+     "line": 307,
+     "text": "राम, राम",
+     "at": "part:0"
+    },
+    {
+     "line": 307,
+     "text": "राम, राम",
+     "at": "part:1"
+    },
+    {
+     "line": 307,
+     "text": "राम, राम",
+     "at": "part:2"
+    },
+    {
+     "line": 307,
+     "text": "राम, राम",
+     "at": "part:3"
+    }
+   ],
+   "files": [
+    "bead-tick-2.wav",
+    "bead-tick-5.wav",
+    "bead-tick-3.wav",
+    "bead-tick-1.wav"
+   ],
+   "level_db": -20,
+   "pan": -0.15
+  },
+  {
+   "id": "X3",
+   "what": "motif echoes the plant: 'those fingers...?'",
+   "kind": "motif",
+   "every": {
+    "from": {
+     "line": 311,
+     "text": "जो हर वक़्त अँगूठे पर",
+     "at": "part:1"
+    },
+    "to": {
+     "line": 311,
+     "text": "चलती रहती थीं",
+     "at": "end"
+    },
+    "interval": 0.85,
+    "jitter": 0.06
+   },
+   "files": [
+    "bead-tick-1.wav",
+    "bead-tick-4.wav",
+    "bead-tick-2.wav",
+    "bead-tick-6.wav",
+    "bead-tick-3.wav",
+    "bead-tick-5.wav"
+   ],
+   "level_db": -22,
+   "under_speech_db": -2,
+   "fade_last": 2,
+   "pan": -0.15
+  },
+  {
+   "id": "X4",
+   "what": "motif: 'those fingers were beads'",
+   "kind": "motif",
+   "hits": [
+    {
+     "line": 313,
+     "text": "माला के मनके",
+     "at": "end",
+     "offset": 0.25
+    }
+   ],
+   "files": [
+    "bead-tick-4.wav"
+   ],
+   "level_db": -21,
+   "pan": -0.15
+  },
+  {
+   "id": "X5",
+   "what": "motif counts: one tick on 'Ram' in 'every tap, once, Ram'",
+   "kind": "motif",
+   "hits": [
+    {
+     "line": 314,
+     "text": "राम",
+     "at": "part:2"
+    }
+   ],
+   "files": [
+    "bead-tick-3.wav"
+   ],
+   "level_db": -20,
+   "pan": -0.15
+  },
+  {
+   "id": "X6",
+   "what": "motif resolved: the last bead after the last line",
+   "kind": "motif",
+   "hits": [
+    {
+     "line": 316,
+     "text": "बस राम था",
+     "at": "end",
+     "offset": 0.4
+    }
+   ],
+   "files": [
+    "bead-tick-final.wav"
+   ],
+   "level_db": -19,
+   "pan": -0.15
+  },
+  {
+   "id": "X7",
+   "what": "razor: the barber at work (setup, never the miracle)",
+   "kind": "one-time",
+   "status": "audition",
+   "hits": [
+    {
+     "line": 101,
+     "text": "बाबा दाढ़ी बनवा रहे थे",
+     "at": "start",
+     "offset": 0.25
+    }
+   ],
+   "files": [
+    "razor-strokes.wav"
+   ],
+   "level_db": -27,
+   "pan": 0.15
+  },
+  {
+   "id": "X8",
+   "what": "train whistle, far: the journey begins (setup, never the miracle)",
+   "kind": "one-time",
+   "status": "audition",
+   "hits": [
+    {
+     "line": 82,
+     "text": "ट्रेन से फ़र्रुख़ाबाद",
+     "at": "start",
+     "offset": -0.8
+    }
+   ],
+   "files": [
+    "train-whistle-far.wav"
+   ],
+   "level_db": -28,
+   "pan": 0.35,
+   "fade_out": 1.0
+  }
+ ]
+}

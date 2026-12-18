@@ -1,0 +1,69 @@
+<!doctype html><meta charset="utf-8"><title>Jad Tak brand</title>
+<style>
+@font-face{font-family:Eczar;src:url(fonts/Eczar.ttf);font-weight:400 800}
+@font-face{font-family:Mukta;src:url(fonts/Mukta-Medium.ttf);font-weight:500}
+:root{--green:#1F4D3A;--soil:#5A3E2B;--parch:#F3EBDD;--ink:#1A1A17;--under:#2A2018}
+html,body{margin:0;overflow:hidden}
+body{width:var(--w);height:var(--h);position:relative}
+svg{position:absolute;inset:0}
+.wm{position:absolute;font:700 1em/1 Eczar;color:var(--parch);white-space:nowrap}
+.tag{position:absolute;font:500 1em/1 Mukta;color:var(--parch);white-space:nowrap}
+</style>
+<body><svg id="s"></svg><div class="wm" id="wm">जड़ तक</div><div class="tag" id="tg"></div>
+<script>
+const q = new URLSearchParams(location.search), V = q.get('v') || 'banner';
+const W = V === 'banner' ? 2560 : V === 'logo' ? 2000 : 1000, H = V === 'banner' ? 1440 : V === 'logo' ? 1000 : 1000;
+document.body.style.cssText = `--w:${W}px;--h:${H}px`;
+const s = document.getElementById('s'); s.setAttribute('viewBox', `0 0 ${W} ${H}`); s.setAttribute('width', W); s.setAttribute('height', H);
+let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+const NS = 'http://www.w3.org/2000/svg';
+const add = (tag, a, parent = s) => { const e = document.createElementNS(NS, tag); for (const k in a) e.setAttribute(k, a[k]); parent.appendChild(e); return e; };
+// a root: a tapering path that wanders downward and sometimes branches
+function root(x, y, ang, len, w, col, op, depth = 0) {
+  const pts = [[x, y]]; let a = ang; const n = Math.max(6, Math.round(len / 28));
+  for (let i = 0; i < n; i++) { a += (rnd() - .5) * .55; x += Math.sin(a) * len / n; y += Math.cos(a) * len / n; pts.push([x, y]); }
+  const L = [], R = [];
+  pts.forEach((p, i) => { const t = i / (pts.length - 1), hw = w * (1 - t) * .5 + .4, nx = Math.cos(a), ny = -Math.sin(a); L.push([p[0] - nx * hw, p[1] - ny * hw]); R.push([p[0] + nx * hw, p[1] + ny * hw]); });
+  const d = 'M' + L.map(p => p.join(',')).join(' L') + ' L' + R.reverse().map(p => p.join(',')).join(' L') + 'Z';
+  add('path', {d, fill: col, opacity: op});
+  if (depth < 3 && len > 60) for (let i = 2; i < pts.length - 2; i += 2) if (rnd() < .55) { const p = pts[i], side = rnd() < .5 ? -1 : 1; root(p[0], p[1], a + side * (.6 + rnd() * .5), len * (.3 + rnd() * .25), w * .45, col, op, depth + 1); }
+}
+const wm = document.getElementById('wm'), tg = document.getElementById('tg');
+function place(el, size, left, top) { el.style.fontSize = size + 'px'; el.style.left = left + 'px'; el.style.top = top + 'px'; }
+document.fonts.ready.then(() => {
+  if (V === 'banner') {
+    const gy = 636, size = 330;                       // ground line y; the wordmark's own bar sits on it
+    add('rect', {width: W, height: H, fill: '#1F4D3A'});
+    const g = add('defs', {}); const lg = add('linearGradient', {id: 'g', x1: 0, y1: 0, x2: 0, y2: 1}, g);
+    add('stop', {offset: 0, 'stop-color': '#2c6a50'}, lg); add('stop', {offset: 1, 'stop-color': '#1F4D3A'}, lg);
+    add('rect', {width: W, height: gy, fill: 'url(#g)'});
+    add('rect', {y: gy, width: W, height: H - gy, fill: '#2A2018'});
+    // faint skyline above the ground: hill, fort wall with towers, shikhara, banyan
+    const sky = add('g', {fill: '#F3EBDD', opacity: .13});
+    add('path', {d: `M0 ${gy} L0 ${gy-70} Q300 ${gy-190} 620 ${gy-80} T1000 ${gy} Z`}, sky);
+    add('path', {d: `M120 ${gy} V${gy-120} h40 v-34 h26 v34 h40 v-34 h26 v34 h40 v-34 h26 v34 h40 V${gy} Z`}, sky);
+    add('path', {d: `M1960 ${gy} v-70 h60 l10 -28 h30 l10 28 h60 v70 Z M2090 ${gy-98} l36 -100 l36 100 Z M2110 ${gy-198} l16 -50 l16 50 Z`}, sky);
+    add('path', {d: `M2330 ${gy} v-150 q-20 -10 -70 -30 q-30 -30 0 -60 q20 -50 80 -30 q40 -50 100 -10 q60 -10 60 50 q40 40 -10 70 q-40 30 -80 30 v130 Z`}, sky);
+    add('path', {d: `M1180 ${gy} q60 -170 150 -170 q80 0 130 170 Z`}, sky);
+    const m = Math.max(...[0].map(() => 0)); place(wm, size, 0, 0);
+    const r = wm.getBoundingClientRect(); const left = (W - r.width) / 2; place(wm, size, left, gy - size * .09);
+    // roots: the letters hang below the line like roots; real roots grow from their feet and spread through the soil
+    const wr = wm.getBoundingClientRect(), x0 = wr.left, wd = wr.width;
+    [[.20, .72, 330, .06], [.385, .99, 300, -.05], [.64, .72, 340, .05], [.865, .72, 320, -.06]].forEach(([f, dy, l, a]) => root(x0 + wd * f, gy + size * (dy - .05), a, l, 40, '#F3EBDD', 1));
+    for (let i = 0; i < 26; i++) root(rnd() * W, gy + 2, (rnd() - .5) * .9, 140 + rnd() * 380, 8 + rnd() * 10, '#5A3E2B', .5);
+    // the bar: one unbroken shirorekha across the whole banner, in parchment
+    add('rect', {x: 0, y: gy + size * .009, width: x0, height: size * .115, fill: '#F3EBDD', opacity: .45}); add('rect', {x: x0 + wd, y: gy + size * .009, width: W - x0 - wd, height: size * .115, fill: '#F3EBDD', opacity: .45});
+    place(tg, 56, 0, 0); tg.textContent = 'हर कहानी, जड़ तक'; const tr = tg.getBoundingClientRect(); place(tg, 56, x0 + wd - tr.width, gy - 96);
+    tg.style.opacity = .92;
+  } else {
+    add('rect', {width: W, height: H, fill: V === 'avatar' ? '#1F4D3A' : '#1F4D3A'});
+    const size = V === 'avatar' ? 440 : 520; wm.textContent = V === 'avatar' ? 'जड़' : 'जड़ तक'; place(wm, size, 0, 0);
+    const r = wm.getBoundingClientRect(); const left = (W - r.width) / 2, top = V === 'avatar' ? H * .26 : H * .22;
+    place(wm, size, left, top);
+    place(wm, size, left, top - size * .09 + size * .09); const gy = top + size * .09, x0 = left, wd = r.width, bh = size * .115;
+    const m = V === 'avatar' ? 70 : 90; add('rect', {x: m, y: gy + size * .009, width: x0 - m, height: bh, fill: '#F3EBDD'}); add('rect', {x: x0 + wd, y: gy + size * .009, width: W - m - x0 - wd, height: bh, fill: '#F3EBDD'});
+    (V === 'avatar' ? [[.42, .70, 190, .05], [.79, .93, 150, -.06]] : [[.20, .72, 230, .06], [.385, .99, 200, -.05], [.64, .72, 230, .05], [.865, .72, 220, -.06]]).forEach(([f, dy, l, a]) => root(x0 + wd * f, gy + size * (dy - .05), a, l, V === 'avatar' ? 48 : 40, '#F3EBDD', 1));
+  }
+  document.title = 'ready';
+});
+</script>

@@ -1,0 +1,821 @@
+[
+ {
+  "i": 1,
+  "start": 0.0,
+  "end": 4.866,
+  "pause": 0.45,
+  "chapter": "Ek sawal"
+ },
+ {
+  "i": 2,
+  "start": 5.316,
+  "end": 12.311,
+  "pause": 0.85,
+  "chapter": ""
+ },
+ {
+  "i": 3,
+  "start": 13.161,
+  "end": 25.737,
+  "pause": 1.0,
+  "chapter": ""
+ },
+ {
+  "i": 4,
+  "start": 26.737,
+  "end": 34.934,
+  "pause": 0.8,
+  "chapter": ""
+ },
+ {
+  "i": 5,
+  "start": 35.734,
+  "end": 42.528,
+  "pause": 0.8,
+  "chapter": ""
+ },
+ {
+  "i": 6,
+  "start": 43.328,
+  "end": 48.957,
+  "pause": 0.9,
+  "chapter": ""
+ },
+ {
+  "i": 7,
+  "start": 49.857,
+  "end": 55.758,
+  "pause": 0.6,
+  "chapter": ""
+ },
+ {
+  "i": 8,
+  "start": 56.358,
+  "end": 65.723,
+  "pause": 0.6,
+  "chapter": ""
+ },
+ {
+  "i": 9,
+  "start": 66.323,
+  "end": 72.891,
+  "pause": 0.6,
+  "chapter": ""
+ },
+ {
+  "i": 10,
+  "start": 73.491,
+  "end": 80.124,
+  "pause": 0.6,
+  "chapter": ""
+ },
+ {
+  "i": 11,
+  "start": 80.724,
+  "end": 87.712,
+  "pause": 0.6,
+  "chapter": ""
+ },
+ {
+  "i": 12,
+  "start": 88.312,
+  "end": 91.096,
+  "pause": 1.4,
+  "chapter": ""
+ },
+ {
+  "i": 13,
+  "start": 92.496,
+  "end": 102.312,
+  "pause": 0.5,
+  "chapter": ""
+ },
+ {
+  "i": 14,
+  "start": 102.812,
+  "end": 109.228,
+  "pause": 0.5,
+  "chapter": ""
+ },
+ {
+  "i": 15,
+  "start": 109.728,
+  "end": 117.799,
+  "pause": 0.75,
+  "chapter": ""
+ },
+ {
+  "i": 16,
+  "start": 118.549,
+  "end": 126.067,
+  "pause": 1.0,
+  "chapter": ""
+ },
+ {
+  "i": 17,
+  "start": 127.067,
+  "end": 134.465,
+  "pause": 1.15,
+  "chapter": ""
+ },
+ {
+  "i": 18,
+  "start": 135.615,
+  "end": 143.792,
+  "pause": 0.75,
+  "chapter": ""
+ },
+ {
+  "i": 19,
+  "start": 144.542,
+  "end": 153.47,
+  "pause": 0.5,
+  "chapter": ""
+ },
+ {
+  "i": 20,
+  "start": 153.97,
+  "end": 163.261,
+  "pause": 1.0,
+  "chapter": ""
+ },
+ {
+  "i": 21,
+  "start": 164.261,
+  "end": 171.133,
+  "pause": 1.15,
+  "chapter": ""
+ },
+ {
+  "i": 22,
+  "start": 172.283,
+  "end": 175.566,
+  "pause": 0.75,
+  "chapter": ""
+ },
+ {
+  "i": 23,
+  "start": 176.316,
+  "end": 181.61,
+  "pause": 2.4,
+  "chapter": ""
+ },
+ {
+  "i": 24,
+  "start": 184.01,
+  "end": 193.038,
+  "pause": 0.5,
+  "chapter": "Ram Dass: ek naam, aur ek vishwas"
+ },
+ {
+  "i": 25,
+  "start": 193.538,
+  "end": 199.131,
+  "pause": 0.5,
+  "chapter": ""
+ },
+ {
+  "i": 26,
+  "start": 199.631,
+  "end": 209.443,
+  "pause": 0.5,
+  "chapter": ""
+ },
+ {
+  "i": 27,
+  "start": 209.943,
+  "end": 219.008,
+  "pause": 0.5,
+  "chapter": ""
+ },
+ {
+  "i": 28,
+  "start": 219.508,
+  "end": 227.391,
+  "pause": 1.0,
+  "chapter": ""
+ },
+ {
+  "i": 29,
+  "start": 228.391,
+  "end": 236.32,
+  "pause": 1.0,
+  "chapter": ""
+ },
+ {
+  "i": 30,
+  "start": 237.32,
+  "end": 248.811,
+  "pause": 0.4,
+  "chapter": ""
+ },
+ {
+  "i": 31,
+  "start": 249.211,
+  "end": 256.319,
+  "pause": 1.15,
+  "chapter": ""
+ },
+ {
+  "i": 32,
+  "start": 257.469,
+  "end": 260.337,
+  "pause": 0.45,
+  "chapter": ""
+ },
+ {
+  "i": 33,
+  "start": 260.787,
+  "end": 267.902,
+  "pause": 0.5,
+  "chapter": ""
+ },
+ {
+  "i": 34,
+  "start": 268.402,
+  "end": 277.568,
+  "pause": 0.75,
+  "chapter": ""
+ },
+ {
+  "i": 35,
+  "start": 278.318,
+  "end": 283.64,
+  "pause": 1.15,
+  "chapter": ""
+ },
+ {
+  "i": 36,
+  "start": 284.79,
+  "end": 290.927,
+  "pause": 0.65,
+  "chapter": ""
+ },
+ {
+  "i": 37,
+  "start": 291.577,
+  "end": 303.953,
+  "pause": 0.5,
+  "chapter": ""
+ },
+ {
+  "i": 38,
+  "start": 304.453,
+  "end": 307.842,
+  "pause": 1.0,
+  "chapter": ""
+ },
+ {
+  "i": 39,
+  "start": 308.842,
+  "end": 322.748,
+  "pause": 0.4,
+  "chapter": ""
+ },
+ {
+  "i": 40,
+  "start": 323.148,
+  "end": 326.487,
+  "pause": 1.0,
+  "chapter": ""
+ },
+ {
+  "i": 41,
+  "start": 327.487,
+  "end": 339.458,
+  "pause": 1.0,
+  "chapter": ""
+ },
+ {
+  "i": 42,
+  "start": 340.458,
+  "end": 346.167,
+  "pause": 0.45,
+  "chapter": ""
+ },
+ {
+  "i": 43,
+  "start": 346.617,
+  "end": 350.909,
+  "pause": 1.15,
+  "chapter": ""
+ },
+ {
+  "i": 44,
+  "start": 352.059,
+  "end": 357.115,
+  "pause": 0.45,
+  "chapter": ""
+ },
+ {
+  "i": 45,
+  "start": 357.565,
+  "end": 364.072,
+  "pause": 2.4,
+  "chapter": ""
+ },
+ {
+  "i": 46,
+  "start": 366.472,
+  "end": 374.621,
+  "pause": 0.5,
+  "chapter": "Larry aur Girija"
+ },
+ {
+  "i": 47,
+  "start": 375.121,
+  "end": 383.636,
+  "pause": 0.5,
+  "chapter": ""
+ },
+ {
+  "i": 48,
+  "start": 384.136,
+  "end": 394.364,
+  "pause": 0.4,
+  "chapter": ""
+ },
+ {
+  "i": 49,
+  "start": 394.764,
+  "end": 401.9,
+  "pause": 0.5,
+  "chapter": ""
+ },
+ {
+  "i": 50,
+  "start": 402.4,
+  "end": 407.113,
+  "pause": 0.4,
+  "chapter": ""
+ },
+ {
+  "i": 51,
+  "start": 407.513,
+  "end": 415.878,
+  "pause": 0.5,
+  "chapter": ""
+ },
+ {
+  "i": 52,
+  "start": 416.378,
+  "end": 423.621,
+  "pause": 0.4,
+  "chapter": ""
+ },
+ {
+  "i": 53,
+  "start": 424.021,
+  "end": 432.87,
+  "pause": 1.0,
+  "chapter": ""
+ },
+ {
+  "i": 54,
+  "start": 433.87,
+  "end": 447.773,
+  "pause": 1.15,
+  "chapter": ""
+ },
+ {
+  "i": 55,
+  "start": 448.923,
+  "end": 454.795,
+  "pause": 0.65,
+  "chapter": ""
+ },
+ {
+  "i": 56,
+  "start": 455.445,
+  "end": 465.284,
+  "pause": 0.45,
+  "chapter": ""
+ },
+ {
+  "i": 57,
+  "start": 465.734,
+  "end": 470.06,
+  "pause": 0.5,
+  "chapter": ""
+ },
+ {
+  "i": 58,
+  "start": 470.56,
+  "end": 476.852,
+  "pause": 0.65,
+  "chapter": ""
+ },
+ {
+  "i": 59,
+  "start": 477.502,
+  "end": 489.145,
+  "pause": 1.0,
+  "chapter": ""
+ },
+ {
+  "i": 60,
+  "start": 490.145,
+  "end": 497.191,
+  "pause": 1.15,
+  "chapter": ""
+ },
+ {
+  "i": 61,
+  "start": 498.341,
+  "end": 508.979,
+  "pause": 1.15,
+  "chapter": ""
+ },
+ {
+  "i": 62,
+  "start": 510.129,
+  "end": 516.188,
+  "pause": 1.4,
+  "chapter": ""
+ },
+ {
+  "i": 63,
+  "start": 517.588,
+  "end": 522.144,
+  "pause": 0.5,
+  "chapter": ""
+ },
+ {
+  "i": 64,
+  "start": 522.644,
+  "end": 531.922,
+  "pause": 0.5,
+  "chapter": ""
+ },
+ {
+  "i": 65,
+  "start": 532.422,
+  "end": 538.009,
+  "pause": 1.65,
+  "chapter": ""
+ },
+ {
+  "i": 66,
+  "start": 539.659,
+  "end": 547.867,
+  "pause": 0.5,
+  "chapter": "Dada: jo maanta nahi tha"
+ },
+ {
+  "i": 67,
+  "start": 548.367,
+  "end": 557.697,
+  "pause": 0.5,
+  "chapter": ""
+ },
+ {
+  "i": 68,
+  "start": 558.197,
+  "end": 562.581,
+  "pause": 0.5,
+  "chapter": ""
+ },
+ {
+  "i": 69,
+  "start": 563.081,
+  "end": 573.472,
+  "pause": 0.5,
+  "chapter": ""
+ },
+ {
+  "i": 70,
+  "start": 573.972,
+  "end": 582.176,
+  "pause": 0.4,
+  "chapter": ""
+ },
+ {
+  "i": 71,
+  "start": 582.576,
+  "end": 589.578,
+  "pause": 1.0,
+  "chapter": ""
+ },
+ {
+  "i": 72,
+  "start": 590.578,
+  "end": 598.569,
+  "pause": 0.4,
+  "chapter": ""
+ },
+ {
+  "i": 73,
+  "start": 598.969,
+  "end": 606.39,
+  "pause": 0.4,
+  "chapter": ""
+ },
+ {
+  "i": 74,
+  "start": 606.79,
+  "end": 611.948,
+  "pause": 0.5,
+  "chapter": ""
+ },
+ {
+  "i": 75,
+  "start": 612.448,
+  "end": 620.626,
+  "pause": 0.5,
+  "chapter": ""
+ },
+ {
+  "i": 76,
+  "start": 621.126,
+  "end": 629.433,
+  "pause": 0.5,
+  "chapter": ""
+ },
+ {
+  "i": 77,
+  "start": 629.933,
+  "end": 633.231,
+  "pause": 1.0,
+  "chapter": ""
+ },
+ {
+  "i": 78,
+  "start": 634.231,
+  "end": 640.681,
+  "pause": 1.15,
+  "chapter": ""
+ },
+ {
+  "i": 79,
+  "start": 641.831,
+  "end": 647.696,
+  "pause": 0.5,
+  "chapter": ""
+ },
+ {
+  "i": 80,
+  "start": 648.196,
+  "end": 657.341,
+  "pause": 0.4,
+  "chapter": ""
+ },
+ {
+  "i": 81,
+  "start": 657.741,
+  "end": 664.414,
+  "pause": 0.4,
+  "chapter": ""
+ },
+ {
+  "i": 82,
+  "start": 664.814,
+  "end": 671.982,
+  "pause": 1.0,
+  "chapter": ""
+ },
+ {
+  "i": 83,
+  "start": 672.982,
+  "end": 678.922,
+  "pause": 0.65,
+  "chapter": ""
+ },
+ {
+  "i": 84,
+  "start": 679.572,
+  "end": 689.146,
+  "pause": 1.0,
+  "chapter": ""
+ },
+ {
+  "i": 85,
+  "start": 690.146,
+  "end": 698.105,
+  "pause": 1.15,
+  "chapter": ""
+ },
+ {
+  "i": 86,
+  "start": 699.255,
+  "end": 705.258,
+  "pause": 0.45,
+  "chapter": ""
+ },
+ {
+  "i": 87,
+  "start": 705.708,
+  "end": 711.986,
+  "pause": 1.15,
+  "chapter": ""
+ },
+ {
+  "i": 88,
+  "start": 713.136,
+  "end": 720.489,
+  "pause": 0.45,
+  "chapter": ""
+ },
+ {
+  "i": 89,
+  "start": 720.939,
+  "end": 724.86,
+  "pause": 2.4,
+  "chapter": ""
+ },
+ {
+  "i": 90,
+  "start": 727.26,
+  "end": 736.151,
+  "pause": 0.7,
+  "chapter": "Baba ke apne shabd"
+ },
+ {
+  "i": 91,
+  "start": 736.851,
+  "end": 749.017,
+  "pause": 1.0,
+  "chapter": ""
+ },
+ {
+  "i": 92,
+  "start": 750.017,
+  "end": 759.409,
+  "pause": 1.0,
+  "chapter": ""
+ },
+ {
+  "i": 93,
+  "start": 760.409,
+  "end": 768.425,
+  "pause": 1.0,
+  "chapter": ""
+ },
+ {
+  "i": 94,
+  "start": 769.425,
+  "end": 783.1,
+  "pause": 1.0,
+  "chapter": ""
+ },
+ {
+  "i": 95,
+  "start": 784.1,
+  "end": 793.289,
+  "pause": 1.15,
+  "chapter": ""
+ },
+ {
+  "i": 96,
+  "start": 794.439,
+  "end": 807.972,
+  "pause": 0.5,
+  "chapter": ""
+ },
+ {
+  "i": 97,
+  "start": 808.472,
+  "end": 815.076,
+  "pause": 1.0,
+  "chapter": ""
+ },
+ {
+  "i": 98,
+  "start": 816.076,
+  "end": 824.13,
+  "pause": 1.15,
+  "chapter": ""
+ },
+ {
+  "i": 99,
+  "start": 825.28,
+  "end": 828.812,
+  "pause": 0.75,
+  "chapter": ""
+ },
+ {
+  "i": 100,
+  "start": 829.562,
+  "end": 833.778,
+  "pause": 1.4,
+  "chapter": ""
+ },
+ {
+  "i": 101,
+  "start": 835.178,
+  "end": 847.011,
+  "pause": 0.5,
+  "chapter": ""
+ },
+ {
+  "i": 102,
+  "start": 847.511,
+  "end": 860.132,
+  "pause": 1.0,
+  "chapter": ""
+ },
+ {
+  "i": 103,
+  "start": 861.132,
+  "end": 868.343,
+  "pause": 0.65,
+  "chapter": ""
+ },
+ {
+  "i": 104,
+  "start": 868.993,
+  "end": 877.135,
+  "pause": 0.5,
+  "chapter": ""
+ },
+ {
+  "i": 105,
+  "start": 877.635,
+  "end": 884.973,
+  "pause": 0.9,
+  "chapter": ""
+ },
+ {
+  "i": 106,
+  "start": 885.873,
+  "end": 895.878,
+  "pause": 0.4,
+  "chapter": ""
+ },
+ {
+  "i": 107,
+  "start": 896.278,
+  "end": 898.25,
+  "pause": 1.0,
+  "chapter": ""
+ },
+ {
+  "i": 108,
+  "start": 899.25,
+  "end": 904.834,
+  "pause": 0.4,
+  "chapter": ""
+ },
+ {
+  "i": 109,
+  "start": 905.234,
+  "end": 911.956,
+  "pause": 1.0,
+  "chapter": ""
+ },
+ {
+  "i": 110,
+  "start": 912.956,
+  "end": 923.23,
+  "pause": 1.15,
+  "chapter": ""
+ },
+ {
+  "i": 111,
+  "start": 924.38,
+  "end": 927.353,
+  "pause": 0.9,
+  "chapter": ""
+ },
+ {
+  "i": 112,
+  "start": 928.253,
+  "end": 945.113,
+  "pause": 1.15,
+  "chapter": ""
+ },
+ {
+  "i": 113,
+  "start": 946.263,
+  "end": 959.183,
+  "pause": 1.15,
+  "chapter": ""
+ },
+ {
+  "i": 114,
+  "start": 960.333,
+  "end": 963.833,
+  "pause": 0.75,
+  "chapter": ""
+ },
+ {
+  "i": 115,
+  "start": 964.583,
+  "end": 966.566,
+  "pause": 0.6,
+  "chapter": ""
+ },
+ {
+  "i": 116,
+  "start": 967.166,
+  "end": 975.644,
+  "pause": 0.6,
+  "chapter": ""
+ },
+ {
+  "i": 117,
+  "start": 976.244,
+  "end": 982.215,
+  "pause": 0.6,
+  "chapter": ""
+ }
+]

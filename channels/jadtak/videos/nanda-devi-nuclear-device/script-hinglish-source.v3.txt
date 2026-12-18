@@ -1,0 +1,149 @@
+# Script v3 source (Hinglish, script-base + jadtak-documentary). DRAFT for the owner's approval; nothing is produced from it yet.
+# Story from inside the 1965 climb: cold open in the storm, the warm capsules as the seed, the missing ledge right after the
+# Ch 2 cliffhanger, the Nanda Kot cave as the clue (a second, separate machine), Raini 2021 as the emotional low (no link to
+# the generator is claimed), the warm machine under the ice as the callback.
+# v3 (17 Dec 2026), the owner's retention pass: the midroll moved off the ledge reveal to the 1978 seam; Kohli's regret seeded
+# in the cold open; the promise stack now teases Nanda Kot; Ch 1 and Ch 2 end on handoffs back to the storm and to the
+# seven-month wait; Nanda Kot named as a different machine on a different peak; Raini gives the scientists' cause and "no link
+# confirmed" before Kohli's fear; the visiting-card line cut. v2 in *.v2.txt, v1 in *.v1.txt.
+# TEXT || KIND || ASSET (picture key, or card JSON) || FACTS || BEAT || EXTRA (opens=L1 closes=L1)
+
+@CH|Nanda Devi ka plan
+Barf ke toofan ke beech, ek aadmi walkie-talkie par baar-baar ek hi sawal puchh raha hai. || still || k01 || F27 || hook
+Camp Four, kya aap sun rahe hain? || card || {"type":"quote","props":{"text":"Camp Four, this is Advance Base. Can you hear me?","label":"Captain M.S. Kohli, radio par"}} || F27 || setup
+Yeh hain Navy ke Captain MS Kohli, aur yeh hai 16 October 1965, Nanda Devi. || card || {"type":"date","props":{"big":"16 October 1965","sub":"Nanda Devi, Garhwal Himalaya"}} || F24, F27 || stamp
+Upar, choti safed dhundh mein gaayab ho chuki hai. || still || k02 || F24 || setup
+Wahan, Camp Four par, kuch climber barf mein phanse hain, aur unke paas CIA ki ek machine hai. || still || k03 || F24, F32 || setup
+Ek aisi machine, jiske andar plutonium hai. || still || k04 || F7, F9 || reveal
+Nagasaki par gire atom bomb mein jitna plutonium tha, uska karib ek-tihaai is machine mein hai. || card || {"type":"label","props":{"kicker":"Machine ke andar","text":"Plutonium","sub":"Nagasaki bomb ka karib ek-tihaai"}} || F9 || reveal
+Aakhir radio mein ek dheemi si awaaz aati hai, ki haan, yeh Camp Four hai. || still || k05 || F27 || setup
+Tab Kohli woh hukm dete hain, jiska afsos unhe zindagi bhar raha. || still || k06 || F27, F36, F53 || rehook || opens=L6
+Turant wapas aao, aur saamaan ko upar hi baandh do, neeche mat laao. || card || {"type":"quote","props":{"text":"Secure the equipment. Don't bring it down.","label":"Captain Kohli ka hukm"}} || F27 || reveal
+Climber jaan bachaakar neeche utre, aur woh machine barf mein peeche chhoot gayi. || still || k08 || F32 || setup
+Uske baad use kisi ne nahi dekha. || still || k09 || F35, F37 || reveal
+Saath saal baad bhi, koi nahi jaanta ki woh kahan hai. || card || {"type":"question","props":{"text":"Woh machine kahan gayi?"}} || F55 || question || opens=L0
+Is kahani mein kuch Sherpa hain, jo is machine ke capsule uthaane ke liye aapas mein hod lagaate the. || still || k11 || F22 || promise || opens=L1
+Ek doosri machine hai, ek doosre pahad par, jo batati hai ki yeh wali shayad kahan gayi. || still || k53 || F39, F40 || promise || opens=L4
+Aur ek gaon hai, jahan log aaj bhi us machine ke naam se darte hain. || still || k12 || F50 || promise
+Yeh kahani hai, Nanda Devi par khoye CIA ke nuclear device ki. || card || {"type":"title","props":{"kicker":"Jad Tak","title":"Nanda Devi ka khoya nuclear device","highlight":"khoya"}} || F5 || name
+Par us toofan tak pahunchne ke liye, ek saal peeche chalna hoga. || still || k07 || F1, F24 || handoff
+October 1964 mein, China ne apna pehla atom bomb phoda. || card || {"type":"date","props":{"big":"October 1964","sub":"China ka pehla atom bomb"}} || F1 || stamp
+Bharat do saal pehle hi China se jung haar chuka tha. || still || k13 || F2 || setup
+Ab Bharat aur America, dono China ke andar jhaankna chahte the, par koi raasta nahi tha. || still || k14 || F3, F5 || setup
+Raasta nikla, Washington ki ek cocktail party mein. || still || k10 || F4 || reveal
+Wahan America ki Air Force ke chief, General Curtis LeMay, Everest par chadh chuke photographer Barry Bishop se baat kar rahe the. || still || k15 || F4 || setup
+Bishop ne bataaya ki Everest ki choti se, Tibet ke andar sainkdon kilometre door tak dikhta hai. || still || k17 || F4 || reveal
+CIA ka plan tha, Himalaya ki ek choti par chupke se ek antenna lagana, jo China ke missile test ke signal pakde. || card || {"type":"flow","props":{"items":["Himalaya ki choti","Antenna","China ke missile signal"]}} || F4, F5 || explainer
+Par barf se dhaki choti par, us antenna ko saalon tak bijli kaun deta? || still || k19 || F5 || question || opens=L2
+Jawab tha, ek chhota sa nuclear generator, SNAP-19C. || still || k04 || F7 || reveal || closes=L2
+Iske andar plutonium dheere-dheere garmi chhodta hai, aur woh garmi bijli ban jaati hai. || card || {"type":"define","props":{"word":"SNAP-19C","meaning":"Plutonium ki garmi se bijli banane wali machine"}} || F7, F11 || explainer
+Bharat ki taraf se is mission ki kaman mili, Navy ke Captain Kohli ko. || still || k21 || F12 || setup
+Kuch hi mahine pehle, woh nau Bharatiyon ko Everest ki choti tak le gaye the. || still || k22 || F12 || setup
+Par CIA ka plan sunkar Kohli ne kaha, yeh bakwaas hai. || card || {"type":"quote","props":{"text":"It was nonsense.","label":"Captain M.S. Kohli"}} || F13 || reveal
+CIA ne pahad chuna, Nanda Devi. || still || k25 || F17, F18 || reveal
+Saat hazaar aath sau solah metre oonchi, poori tarah Bharat ke andar, aur China ki seema ke paas. || card || {"type":"figure","props":{"num":7816,"unit":"metre","sub":"Nanda Devi, Chamoli"}} || F17 || explainer
+Kohli ne chetaaya, ki yeh agar namumkin nahi, toh behad mushkil zaroor hai. || card || {"type":"quote","props":{"text":"If not impossible, extremely difficult.","label":"Captain M.S. Kohli"}} || F18 || escalation
+Unki baat nahi suni gayi. || still || k27 || F18 || setup
+Kuch hi mahino baad, Kohli usi pahad par the, haath mein ek walkie-talkie liye. || still || k06 || F27 || handoff
+
+@CH|16 October 1965
+September 1965 mein, helicopter climberon ko Nanda Devi ke paas, saadhe chaar hazaar metre ki oonchai par chhod aaye. || still || k28 || F21 || stamp
+Aage teen hazaar metre ki chadhai thi, ek aise ridge par, jo upar jaakar chaaku ki dhaar jaisa patla ho jaata tha. || still || k30 || F21 || escalation
+Saamaan upar le ja rahe Sherpaon mein ek ajeeb hod lagti thi, ki plutonium ke capsule kaun uthaayega. || still || k32 || F22 || escalation
+Wajah thi, ki woh capsule garam rehte the. || still || k11 || F22, F11 || reveal || closes=L1
+Raat ko Sherpa unhe apne tent mein rakhte, aur unse chipak kar sote. || still || k33 || F22 || setup
+Sherpa us machine ko Guru Rinpoche kehte the, ek Buddh sant ke naam par, kyunki woh itni garam thi. || card || {"type":"label","props":{"kicker":"Sherpaon ka diya naam","text":"Guru Rinpoche"}} || F22 || reveal
+Par Sherpaon ko kabhi bataaya hi nahi gaya, ki yeh garmi aa kahan se rahi hai. || still || k34 || F22 || reveal
+Kohli ne baad mein maana, ki us waqt unhe khud khatre ka koi andaaza nahi tha. || card || {"type":"quote","props":{"text":"At the time, we had no idea about the danger.","label":"Captain M.S. Kohli"}} || F22 || reveal
+Upar mausam roz bigad raha tha, aur Barry Bishop ki files mein mile notes, ek-ek din ka haal dikhate hain. || still || k36 || F23 || setup
+4 October, tez hawa, aur ek tent kho gaya. || card || {"type":"list","props":{"items":["4 Oct: tez hawa, tent kho gaya","5 Oct: khaana kam","11 Oct: din bhar barf","15 Oct: frostbite"],"lit":0}} || F23 || escalation
+5 October, khaana kam pad gaya. || card || {"type":"list","props":{"items":["4 Oct: tez hawa, tent kho gaya","5 Oct: khaana kam","11 Oct: din bhar barf","15 Oct: frostbite"],"lit":1}} || F23 || escalation
+11 October, din bhar barf giri. || card || {"type":"list","props":{"items":["4 Oct: tez hawa, tent kho gaya","5 Oct: khaana kam","11 Oct: din bhar barf","15 Oct: frostbite"],"lit":2}} || F23 || escalation
+15 October, lagaataar barf, aur frostbite. || card || {"type":"list","props":{"items":["4 Oct: tez hawa, tent kho gaya","5 Oct: khaana kam","11 Oct: din bhar barf","15 Oct: frostbite"],"lit":3}} || F23 || escalation
+Ab generator mein capsule bhar diye gaye the, aur ridge par sab choti ke liye taiyaar the. || still || k37 || F24 || setup
+Phir aaya 16 October. || card || {"type":"date","props":{"big":"16 October 1965","sub":"Choti ki taraf aakhri chadhai"}} || F24 || stamp
+Choti ki taraf chadhai shuru hi hui thi, ki barf ka toofan aa gaya. || still || k02 || F24 || reveal
+Choti ke kareeb barf mein dubke the Sonam Wangyal, Intelligence Bureau ke ek bahut taqatwar climber. || still || k38 || F24, F25 || setup
+Unhone baad mein kaha, hum ninyaanve percent mar chuke the. || card || {"type":"quote","props":{"text":"We were 99 percent dead.","label":"Sonam Wangyal"}} || F25 || reveal
+Na khaana tha, na paani, aur barf jaanghon tak thi. || still || k39 || F25 || escalation
+Barf itni tez gir rahi thi, ki bagal wala aadmi bhi nahi dikhta tha, na rassi. || still || k40 || F25 || escalation
+Neeche base camp mein, isi waqt, Kohli ne radio par woh hukm diya tha. || still || k01 || F27, F29 || rehook
+Paas hi khade the American climber Jim McCarthy. || still || k41 || F29 || setup
+McCarthy chillaaye, ki generator ko neeche laana hi padega. || card || {"type":"quote","props":{"text":"You have to bring that generator down!","label":"Jim McCarthy"}} || F29 || escalation
+Dono ek-doosre ko ghoorte rahe. || still || k42 || F29 || setup
+McCarthy ne kaha ki Kohli bahut badi galti kar rahe hain, aur gusse mein chale gaye. || card || {"type":"quote","props":{"text":"You're making a huge mistake!","label":"Jim McCarthy"}} || F29 || reveal
+Unke hisaab se, bag samet machine sirf karib 23 kilo ki thi, jise Sherpa utha sakte the. || still || k43 || F30 || setup
+Par upar phanse Wangyal ki kahani alag hai. || still || k40 || F31 || rehook
+Jo raasta aam taur par teen ghante ka tha, us din usme pandrah ghante lage. || card || {"type":"split","props":{"left":["Aam din","3 ghante"],"right":["16 October","15 ghante"]}} || F31 || reveal
+Wangyal kehte hain, aise mein aap ek extra sui bhi nahi utha sakte. || card || {"type":"quote","props":{"text":"You can't carry an extra needle.","label":"Sonam Wangyal"}} || F31 || reveal
+Toh Camp Four par, saare box barf ki ek chhoti si gufa mein dhakel diye gaye. || still || k44 || F32 || setup
+Unhe lohe ke khoonton aur nylon ki rassi se baandh diya gaya. || still || k45 || F32 || setup
+Aur sab, jitni tezi se ho saka, neeche utar aaye. || still || k08 || F32 || setup
+Kuch din mein season khatam ho gaya, aur plan bana ki sardi ke baad aakar machine utha lenge. || still || k47 || F34 || setup
+Bas saat mahine ka intezaar tha. || still || k46 || F34 || handoff || opens=L3
+
+@CH|Jo kabhi nahi mila
+May 1966 mein, Kohli ki team phir Camp Four ki taraf chadhi. || card || {"type":"date","props":{"big":"May 1966","sub":"Wapas Camp Four"}} || F34 || stamp
+Wahan jo mila, usne CIA ki neend uda di. || still || k48 || F36 || rehook
+Camp Four par generator nahi tha. || still || k09 || F35 || reveal
+Generator toh chhodiye, barf aur chattan ki woh poori ledge hi nahi thi, jahan use baandha gaya tha. || still || k49 || F35 || reveal || closes=L3
+Bache the, bas taaron ke kuch tukde. || still || k50 || F35 || reveal
+Lagta hai, sardi mein ek avalanche us poori ledge ko kaat kar le gaya. || still || k51 || F35 || explainer
+Kohli ko yaad tha ki CIA ke afsar ghabra gaye, aur bole ki yeh plutonium ke capsule hain. || card || {"type":"quote","props":{"text":"These are plutonium capsules!","label":"CIA ke afsar, Kohli ki yaad mein"}} || F36 || reveal
+Kohli ne kaha, ki agar unhe khatre ka andaaza hota, toh woh generator ko kabhi peeche na chhodte. || still || k35 || F36 || setup
+1967 mein khoj hui, aur 1968 mein phir. || card || {"type":"words","props":{"items":["1967","1968"]}} || F37 || stamp
+Kuch nahi mila. || card || {"type":"stamp","props":{"text":"Kuch nahi mila"}} || F37 || reveal
+Phir ek ishaara mila, par Nanda Devi se nahi. || still || k53 || F39 || rehook
+1967 mein paas ki ek doosri choti, Nanda Kot par, ek doosri machine lagaayi gayi, aur woh kuch mahine chali bhi. || still || k54 || F39 || setup
+Yeh khoyi hui machine nahi thi, par bilkul usi tarah ki thi. || card || {"type":"label","props":{"kicker":"Nanda Kot, 1967","text":"Doosri machine","sub":"Nanda Devi wali nahi"}} || F39 || explainer
+1968 mein uske signal band ho gaye, aur Harish Rawat ki team use dekhne pahunchi. || card || {"type":"date","props":{"big":"1968","sub":"Nanda Kot"}} || F39, F40 || stamp
+Wahan kuch bhi nahi dikha, toh unhone barf khodi. || still || k56 || F40 || setup
+Kuch feet neeche ek gol gufa thi, aur uske beech mein rakha tha, garam generator. || still || k57 || F40 || reveal
+Uski garmi ne chaaron taraf aath feet tak barf pighla di thi. || card || {"type":"figure","props":{"num":8,"unit":"feet","sub":"har taraf pighli barf"}} || F40 || reveal
+Yaani Nanda Kot wali machine khoyi nahi thi, apni hi garmi se barf mein khud ko dafna rahi thi. || still || k52 || F40 || reveal
+McCarthy maante hain ki Nanda Devi wali machine ne bhi yahi kiya, aur glacier ki sabse gehri jagah mein dhans gayi. || card || {"type":"quote","props":{"text":"It buried itself in the deepest part of the glacier.","label":"Jim McCarthy"}} || F38 || reveal || closes=L4
+Aur terah saal tak, yeh poora mission bhi ek raaz bana raha. || still || k58 || F41 || handoff
+Yeh raaz kaise khula, usse pehle bas ek chhoti si baat. || card || {"type":"title","props":{"kicker":"Jad Tak","title":"Har kahani, uski jad tak"}} || F41 || setup || opens=L7
+Jad Tak har kahani ko uski jad tak le jaata hai, aur yeh safar pasand aa raha ho, toh subscribe kar lijiye. || card || {"type":"title","props":{"kicker":"Jad Tak","title":"Subscribe kijiye","sub":"Har kahani, uski jad tak"}} || || midroll
+12 April 1978 ko, America ke patrakar Howard Kohn ne yeh kahani ek magazine mein chhaap di. || card || {"type":"date","props":{"big":"12 April 1978","sub":"The Nanda Devi Caper, Outside magazine"}} || F41 || stamp || closes=L7
+Bharat mein hungama mach gaya. || still || k59 || F42 || reveal
+Sadkon par takhtiyaan thin, ki CIA hamaare paani mein zehar ghol rahi hai. || card || {"type":"quote","props":{"text":"CIA is poisoning our waters.","label":"1978, Bharat ki sadkon par"}} || F42 || setup
+Pradhan Mantri Morarji Desai ne sansad mein kaha, ghabraane ki koi baat nahi hai, aur CIA ka naam tak nahi liya. || still || k61 || F43 || reveal
+Phir bhi, pavitra Ganga ke paani ki jaanch ke liye experts ki ek committee banaayi gayi. || card || {"type":"quote","props":{"text":"the waters of our sacred river Ganga","label":"Morarji Desai, sansad mein, 1978"}} || F43 || explainer
+1979 mein committee ne bataaya, ki machine ab bhi laapata hai, par paani mein radiation ka koi nishaan nahi mila. || card || {"type":"split","props":{"left":["Machine","ab bhi laapata"],"right":["Ganga ka paani","koi nishaan nahi"]}} || F45 || reveal
+Phir chaalees saal se zyada, yeh kahani khabron se door rahi. || still || k62 || || handoff
+7 February 2021. || card || {"type":"date","props":{"big":"7 February 2021","sub":"Raini, Chamoli"}} || F47 || stamp
+Raini gaon mein, Amrita Singh apne parivaar ke reshham ke keedon wale khet mein khaad daal rahi thin. || still || k63 || F47 || setup
+Tabhi Nanda Devi ke paas ek pahad se, chattan ka ek bahut bada tukda toot kar gira. || still || k64 || F47 || escalation
+Paani, keechad, barf aur pattharon ka ek sailaab, Rishiganga ki ghaati mein daud pada. || still || k65 || F47 || escalation
+Gaon waale chilla kar unhe bhaagne ko keh rahe the. || still || k66 || F47 || escalation
+Par der ho chuki thi, aur Amrita us sailaab mein beh gayin. || still || k67 || F47 || reveal
+Do sau se zyada log maare gaye. || card || {"type":"figure","props":{"num":200,"unit":"se zyada log","sub":"7 February 2021"}} || F47 || reveal
+Kuch vaigyanikon ke mutabik, iski wajah thi badhti garmi, jisne glacier mein ek badi daraar daal di thi. || still || k68 || F49 || explainer
+Experts ne generator se is aapda ka koi rishta, aaj tak confirm nahi kiya. || card || {"type":"split","props":{"left":["Aapda ki wajah","glacier ki daraar"],"right":["Generator se rishta","confirm nahi"]}} || F49 || reveal
+Phir bhi, Kohli ko yahi laga ki yeh usi generator ki garmi se hua, bina kisi saboot ke. || card || {"type":"quote","props":{"text":"It has to be that generator. What else can there be?","label":"Captain M.S. Kohli"}} || F48 || reveal
+Raini ke kisaan Dhan Singh Rana kehte the, machine phate ya na phate, woh wahan hai, aur yahi dar hai. || card || {"type":"quote","props":{"text":"Even if the device doesn't explode, it is still out there, and that in itself creates a sense of fear.","label":"Dhan Singh Rana, Raini"}} || F50 || reveal
+Unka sawal tha, ki agar insaan chaand tak ja sakta hai, toh yeh machine kyun nahi dhoondh sakta? || card || {"type":"quote","props":{"text":"If people can go to the moon, why can't they find out what happened to this device?","label":"Dhan Singh Rana"}} || F50 || question
+Aur un Sherpaon ka kya hua, jo raaton ko un garam capsulon se chipak kar sote the? || still || k70 || F52 || question || opens=L5
+Iska koi record nahi hai. || still || k71 || F52 || reveal || closes=L5
+Jim McCarthy ko 1971 mein cancer hua, aur woh iska zimmedaar usi generator ko maante hain. || still || k72 || F51 || setup
+Kohli ka June 2025 mein dehaant ho gaya. || still || k73 || F12 || setup
+Jaane se pehle unhone kaha tha, ki yeh poora mission unki zindagi ka ek dukh bhara adhyaay hai. || card || {"type":"quote","props":{"text":"The whole thing is a sad chapter in my life.","label":"Captain M.S. Kohli"}} || F53 || reveal || closes=L6
+Toh woh machine aaj kahan hai? || still || k52 || F35 || question
+Sach yeh hai, ki koi nahi jaanta. || still || k74 || F37, F55 || reveal || closes=L0
+January 2026 mein Bharat ke Videsh Mantralaya ne bhi yahi kaha, ki aisa kuch nahi mila. || card || {"type":"quote","props":{"text":"My understanding is that there is nothing of that sort … was found.","label":"Videsh Mantralaya, January 2026"}} || F55 || setup
+Woh bomb ki tarah phat nahi sakti, aur vaigyanik kehte hain ki Ganga ko bhi uska khatra bahut kam hai. || card || {"type":"split","props":{"left":["Visphot","nahi hoga"],"right":["Ganga","khatra bahut kam"]}} || F10, F45, F56 || reveal
+Asli dar kahin aur hai. || still || k76 || F57 || rehook
+Plutonium-238 ki aadhi umr 88 saal hai, yaani 2053 mein bhi usme aadha plutonium bacha hoga. || card || {"type":"figure","props":{"num":88,"unit":"saal","sub":"Plutonium-238 ki aadhi umr"}} || F11 || reveal
+Aur Himalaya ke glacier ab tezi se pighal rahe hain. || still || k76 || F57 || setup
+Ek din woh machine barf se baahar aa sakti hai, aur kisi ke bhi haath lag sakti hai. || still || k77 || F57 || reveal
+Par America ki sarkar, aaj bhi is mission par chup hai. || still || k78 || F58 || reveal
+1965 mein isi machine ki garmi, barfeeli raaton mein Sherpaon ka sahaara thi. || still || k33 || F22 || callback
+Wahi garmi use saal-dar-saal, barf mein aur gehra le jaati rahi. || still || k52 || F38, F40 || callback
+Aur ho sakta hai, ek din kisi gaon wale ko pighalti barf mein ek ajeeb si dhaatu ki machine mile. || still || k79 || F57 || callback
+Chhoone mein, ab bhi garam. || still || k80 || F57, F11 || payoff
+Aapko kya lagta hai, is machine ko dhoondh kar nikaalna chahiye, ya barf mein hi rehne dena chahiye? || card || {"type":"question","props":{"text":"Dhoondhein, ya barf mein rehne dein?"}} || || question
+Apna jawab neeche comment mein likhiye. || still || k12 || || cta
+Kahani achhi lagi ho, toh like kijiye, aur Jad Tak ko subscribe kar lijiye. || card || {"type":"title","props":{"kicker":"Jad Tak","title":"Subscribe kijiye","sub":"Har kahani, uski jad tak"}} || || cta
+Aur isi pahad ki ek aur kahani, sau saal pehle sardi mein poore gaon kahan chale jaate the, woh video yahan dekhiye. || card || {"type":"title","props":{"kicker":"Agli video","title":"Sardi mein pahad ke gaon kahan jaate the?"}} || || cta
+Agli kahani mein phir milenge, ek naye sawal ke saath. || card || {"type":"title","props":{"title":"Jad Tak","sub":"Agli kahani mein phir milenge"}} || || signoff

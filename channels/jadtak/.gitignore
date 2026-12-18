@@ -1,0 +1,24 @@
+# Jad Tak: code, scripts, ledgers and notes go in git; media and generated files stay on disk only.
+# (The root .gitignore already leaves out mp4, wav, mp3, png and jpg.)
+*.jpeg
+*.webp
+*.pdf
+*.ttf
+*.log
+*.bak
+*.pyc
+*.raw.wav
+# per-line paid voice takes and other generated folders
+videos/*/voice/chunks/
+videos/*/voice/fast/
+videos/*/cut/
+videos/*/audio-preview*/
+videos/*/scratch/
+videos/*/art/runner/rejected/
+remotion/public/
+remotion/_backup-*/
+# full text of articles and raw caption downloads: other people's copyrighted text, not for a public repo
+videos/*/research/sources/
+research/reference-transcripts/_raw/
+*.json3
+*.jsonl

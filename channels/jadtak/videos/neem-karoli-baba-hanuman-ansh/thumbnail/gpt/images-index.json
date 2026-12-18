@@ -1,0 +1,42 @@
+[
+ {
+  "n": 1,
+  "type": "character",
+  "name": "Neem Karoli Baba",
+  "prompt": "Neem Karoli Baba: reference photo",
+  "status": "have"
+ },
+ {
+  "n": 2,
+  "type": "scene",
+  "name": "hanuman-ansh",
+  "refs": [
+   1
+  ],
+  "prompt": "Wide 16:9 landscape YouTube thumbnail artwork, hyper-detailed cinematic digital painting, vivid saturated warm colours, high contrast, dramatic rim light, sharp focus, no text, no letters, no words, no logos anywhere in the image. The saint is Neem Karoli Baba and must look exactly like the man in the attached photo: bald head, short white beard and moustache, round heavy face, warm gentle smile, wrapped in a brown-red-cream checked woollen blanket. Close-up of the saint on the right third of the frame, head and shoulders, smiling softly at the viewer. Behind him, towering in a golden sunset sky over misty Himalayan foothills, a giant divine Lord Hanuman glows with saffron light, gada on his shoulder, his face calm and blessing; a small white hill temple with red spires below. Light rays. The left 45% of the frame is calmer, darker sky for a big title."
+ },
+ {
+  "n": 3,
+  "type": "scene",
+  "name": "saint-or-hanuman",
+  "refs": [
+   1
+  ],
+  "prompt": "Wide 16:9 landscape YouTube thumbnail artwork, hyper-detailed cinematic digital painting, vivid saturated warm colours, high contrast, dramatic rim light, sharp focus, no text, no letters, no words, no logos anywhere in the image. The saint is Neem Karoli Baba and must look exactly like the man in the attached photo: bald head, short white beard and moustache, round heavy face, warm gentle smile, wrapped in a brown-red-cream checked woollen blanket. A split composition. Left half: the saint, chest up, facing right, serene smile, soft warm light. Right half: the face of Lord Hanuman, powerful and divine, glowing saffron and gold, crown and tilak, facing left toward the saint, eyes closed in devotion. The two faces nearly touch in the centre where a bright golden glow joins them. Dark background. Leave the bottom third simple for a title."
+ },
+ {
+  "n": 4,
+  "type": "scene",
+  "name": "the-vision",
+  "prompt": "Wide 16:9 landscape YouTube thumbnail artwork, hyper-detailed cinematic digital painting, vivid saturated warm colours, high contrast, dramatic rim light, sharp focus, no text, no letters, no words, no logos anywhere in the image. Afternoon in 1968 at a hill ashram in the Kumaon hills, in front of a small white Shiv temple with a lingam visible inside. On a low wooden seat where a saint in a checked woollen blanket had been sitting, now sits a huge divine monkey figure, Hanuman, much bigger than a man: long shining golden hair over the whole body, a black face, the tail tucked under the feet, the checked blanket fallen around him, glowing with golden light. In the foreground on the left, seen from behind over his shoulder, a middle-aged Indian professor in a white kurta and spectacles stares up in shock, his hand still held in a tight grip by the figure. Bright afternoon sun, hazy hills, awe. Leave the right 35% calmer for a title."
+ },
+ {
+  "n": 5,
+  "type": "scene",
+  "name": "the-diary",
+  "refs": [
+   1
+  ],
+  "prompt": "Wide 16:9 landscape YouTube thumbnail artwork, hyper-detailed cinematic digital painting, vivid saturated warm colours, high contrast, dramatic rim light, sharp focus, no text, no letters, no words, no logos anywhere in the image. The saint is Neem Karoli Baba and must look exactly like the man in the attached photo: bald head, short white beard and moustache, round heavy face, warm gentle smile, wrapped in a brown-red-cream checked woollen blanket. The saint on the left third, chest up, looking down with a knowing smile at an old open diary in his hands. The diary pages are filled with tiny repeated handwritten blue marks in neat lines, glowing softly as if lit from within. Dark warm background with a faint glowing image of Lord Hanuman behind him. Oil lamp light. Leave the right half darker for a big title."
+ }
+]

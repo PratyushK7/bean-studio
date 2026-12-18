@@ -1,0 +1,188 @@
+"""Builds script.json from two aligned sources (the pattern of neem-karoli-baba-hanuman-ansh/build_v7.py):
+  script-hinglish-source.txt  what is shown: cards, subtitles, the script the owner reads (Hinglish, Latin script)
+  script-voice-source.txt     what the narrator says: the same lines in Devanagari, as Sarvam reads it most reliably
+Both have the same lines in the same order. Pictures are new ChatGPT stills (art/frames/<key>.png) from the prompts below.
+v3: one picture per line wherever possible (make_timeline shows one frame per line), so no picture holds past 15 s.
+Run: python build.py"""
+import json, re
+from pathlib import Path
+
+P = Path(__file__).resolve().parent
+STYLE = ("Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, "
+         "shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, "
+         "one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, "
+         "no borders, no halo, no glowing effects, no added religious symbols. Scene: ")
+# look lines: paste word for word wherever the person appears (the same person looks the same in every picture)
+OLDMAN = "a frail old Kumaoni man in his seventies with a thin white beard, a white cloth cap and a coarse grey woollen blanket around his shoulders"
+BHOTIA = "a Bhotia trader of the Kumaon Himalaya with a weathered face and a short dark moustache, in a long coarse grey-brown woollen coat, woollen trousers and a round woollen cap"
+BHOTIA_W = "Bhotia women of the Kumaon Himalaya in long dark woollen robes, silver ornaments and head cloths"
+FAMILY = ("a Kumaoni hill family: a man in his thirties in a white cap and a brown woollen coat, his wife in a long dark skirt, blouse and "
+          "head scarf, a boy and a girl, and a grandmother in a grey shawl")
+HOUSE = "a traditional two-storey Kumaon hill house with thick dry-stone walls, a grey slate roof and a carved wooden verandah along the upper floor"
+LOWVILLAGE = "a lower Kumaon hill village of two-storey stone houses with grey slate roofs on terraced slopes, oak and pine around"
+SAHIB = "an Englishman of the 1900s in a tweed coat and a pith helmet, seen from behind"
+DOCTOR = "an English doctor of 1850 in a dark frock coat and a wide hat, seen from behind"
+
+PICS = {  # key: (what is on screen, prompt body after the style line)
+    # cold open: Riuni in winter
+    "q01": ("Riuni in winter: a lower-hill village of stone houses, no people, no smoke", LOWVILLAGE + " in the dry winter around 1901, every door shut, no smoke from any roof, no people, bare trees, pale winter sun, wide shot, eerie stillness"),
+    "q02": ("An empty courtyard, doors shut, a broom leaning on the wall", "an empty paved courtyard of a Kumaon stone house in winter around 1901, wooden doors shut with iron latches, a broom leaning on the wall, dry leaves, terraced fields beyond, no people, medium shot"),
+    "q03": ("Empty terraced fields with dry stubble below a silent village", "empty terraced fields with dry stubble below a silent Kumaon hill village in winter, a single stone house, no people, no animals, pale haze, wide shot"),
+    "q04": ("The old man alone on the steps of a shut house", OLDMAN + ", sitting alone on the stone steps of a shut two-storey stone house in an emptied lower-hill village in winter around 1901, every other door closed, wide shot, deep loneliness"),
+    "q05": ("The old man with his staff, looking along a row of shut doors", OLDMAN + ", holding a wooden staff, looking along a row of shut doors in an empty village lane in winter, medium close shot, watchful"),
+    "q06": ("A census clerk with a ledger counting a family at their door", "an Indian census clerk in a dark coat and cap writing in a large ledger while a Kumaoni hill family stands at the door of their stone house in the autumn of 1900, the father giving names, terraced fields behind, medium wide shot, matter of fact"),
+    "q07": ("A high Himalayan valley village under deep snow, empty", "a high Himalayan valley village of flat-roofed stone houses under deep snow, no footprints, no smoke, a frozen river below, huge white peaks around, wide shot, complete emptiness"),
+    "q08": ("Families walking down a steep mountain road in November with loads and cattle", "a long line of Kumaoni hill families walking down a steep mountain road in early November around 1905, men ahead, women with heavy loads on their backs, children, cattle following, wide shot, morning light"),
+    "q09": ("A house in two levels at night: cows below, the family asleep above", "a cutaway view of a traditional Kumaon stone house at night around 1901: on the ground floor cows and a bullock lying on straw, above them on the wooden floor a hill family asleep under thick woollen blankets, warm lamp light, medium wide shot"),
+    "q10": ("Dry hill terraces under a heavy grey sky, bare soil", "steep Kumaon hill terraces in early winter under a heavy grey overcast sky, the soil dry and bare where the wheat should have come up, wide shot, anxious stillness"),
+    # act 1: the snow and the Bhotia movement
+    "q11": ("Slate roofs heavy with snow at dusk", "grey slate roofs of a high Himalayan stone village heavy with snow at dusk, icicles hanging from wooden eaves, one window faintly lit, close to medium shot, biting cold"),
+    "q12": ("A high valley buried in snow, a stone village half under it", "a remote high Himalayan valley completely buried under deep snow in winter, a small stone village half buried, no paths visible, heavy grey sky, wide shot, isolated and silent"),
+    "q13": ("A Bhotia trader leading pack sheep over a high pass in summer", BHOTIA + ", leading a line of pack sheep and goats with small twin saddle bags over a high stony pass in summer, the bare Tibetan plateau behind, wide shot, bright thin light"),
+    "q14": ("A high Bhotia village in summer above a river gorge, pack sheep resting", "a high Himalayan village of flat-roofed stone houses above a deep river gorge in summer around 1900, pack sheep resting in a yard, women spinning wool on a roof, wide shot, clear light"),
+    "q15": ("Pack sheep unloaded in a hill village, villagers buying salt", BHOTIA + ", unloading small bags of salt and wool from pack sheep in a Kumaon hill village, villagers holding brass bowls to buy salt, medium shot, busy"),
+    "q16": ("A heavy snowstorm burying a high village", "a heavy snowstorm sweeping over a high Himalayan stone village in November, roofs disappearing under snow, a lone figure struggling between houses, wide shot, harsh white light"),
+    "q17": ("A Bhotia family leaving the high village with loaded sheep, goats and ponies", BHOTIA + " and his family leading loaded sheep, goats and ponies down the path out of their high stone village at the start of winter around 1901, doors shut behind them, first snow on the slopes, wide shot, quiet farewell"),
+    "q18": ("A winter camp: Bhotia women and children with their flocks by a river", BHOTIA_W + " and children sitting outside tents and low stone shelters at a winter camp beside a wide river in a lower valley around 1905, flocks of sheep and goats, smoke from cooking fires, wide shot"),
+    "q19": ("Bhotia men driving pack animals down a forest path to the foothill markets", "Bhotia men in long woollen coats driving a line of pack sheep and ponies down a forest path toward the foothills in winter, bundles of wool and salt on the animals, medium wide shot, steady"),
+    "q20": ("An English officer writing at a camp table, a Bhotia camp beyond", SAHIB + ", writing in a notebook at a folding camp table outside his tent, a Bhotia winter camp of tents and smoke beyond him by a river, around 1905, medium wide shot"),
+    "q21": ("People marking out a flat spot at the edge of the winter camp", "Bhotia men and women marking out a flat open spot at the edge of their winter camp, laying a ring of stones, others watching from the tents, afternoon light, medium wide shot"),
+    "q22": ("Night in the camp: young people singing around a fire", "night at a Bhotia winter camp around 1905: young men and women in woollen robes sitting around a fire, singing, their faces lit warm by the flames, stars above the dark hills, medium shot, joyful and respectful"),
+    "q23": ("Two young women on a ridge waving a long white sheet held at both ends", "two young Bhotia women in dark woollen robes standing on a grassy ridge, each holding one end of a long white sheet and waving it high in the wind, a wide valley below, medium wide shot, playful"),
+    "q24": ("The tiny white waving sheet seen from far across the valley", "an extreme wide view across a Himalayan valley: on the far ridge a tiny white sheet waving between two small figures, the whole valley between, soft afternoon light, sense of distance"),
+    "q25": ("An older Bhotia woman singing by firelight, others around", "an older Bhotia woman singing by firelight with her eyes closed, silver ornaments catching the light, other faces around the fire smiling, close shot, warm"),
+    "q26": ("Lower Kumaon hills in winter: terraces, haze, no snow", "the lower Kumaon hills in winter: terraced slopes, oak and pine forest, a stone village on a spur, soft haze in the valleys, no snow, wide shot, mild winter light"),
+    # act 2: the road down to the Bhabar
+    "q27": ("The hills falling away to the flat forested Bhabar plain", "a wide view from the last ridge of the Kumaon hills down to the flat forested Bhabar plain at their foot, morning haze over the forest, a path winding down, wide shot"),
+    "q28": ("The family in their courtyard in autumn", FAMILY + ", in the courtyard of their slate-roofed stone house in Kali Kumaon in the autumn of 1901, terraced fields behind, medium wide shot, ordinary day"),
+    "q29": ("Clear autumn sky over harvested terraces, mist lifting", "a clear autumn sky over harvested terraced fields in the Kumaon hills, mist lifting from the valley below, sheaves of millet drying, wide shot, fresh light"),
+    "q30": ("Green fields at the edge of the forest in the Bhabar", "green fields of young crops at the edge of a sal forest in the Bhabar at the foot of the hills, a small thatched hut, warm winter sun, wide shot"),
+    "q31": ("The father scattering seed by hand on a hill terrace", "the man of " + FAMILY + ", scattering wheat seed by hand on a freshly ploughed hill terrace in autumn, his family's house above, medium shot"),
+    "q32": ("Seed lying on freshly turned dark soil", "close view of wheat seeds lying on freshly turned dark soil of a hill terrace, a footprint beside them, soft autumn light, close shot"),
+    "q33": ("The family packing bedding, pots and grain into baskets", FAMILY + ", packing bedding, brass pots and grain into conical baskets in their courtyard and tying them with rope, cattle waiting by the gate, early November morning, medium shot"),
+    "q34": ("A zigzag mountain path falling toward the plains", "a zigzag mountain bridle path dropping steeply through oak and pine toward the plains, a suspension bridge over a river far below, early morning, wide shot"),
+    "q35": ("Crowds of families on the path with loads and cattle", "groups of Kumaoni villagers on a mountain path in early November around 1905, families with bundles and baskets, a boy driving cattle, an old woman with a stick, medium wide shot, busy"),
+    "q36": ("Women carrying heavy loads on their backs downhill", "Kumaoni hill women carrying heavy loads in baskets on their backs with straps across their foreheads, walking downhill in single file, medium shot, determined"),
+    "q37": ("Shelters of branches roofed with thatch in the Bhabar", "temporary shelters of tree branches roofed with thatch and leaves in the flat Bhabar forest at the foot of the Kumaon hills in winter around 1905, cattle tethered, smoke from cooking fires, wide shot"),
+    "q38": ("Cattle grazing green grass in the Bhabar, the hills behind", "hill cattle grazing on green grass in the Bhabar in winter, the blue Kumaon hills rising behind, warm sun, wide shot"),
+    "q39": ("Hill men sawing a felled log in the forest", "two Kumaoni hill men sawing a felled sal log with a long two-man saw in a forest clearing in winter, sawdust in the sunlight, medium shot"),
+    "q40": ("A foothill winter market: salt, jaggery, iron tools, cloth", "a winter market in the foothills around 1910, hill men in woollens buying salt from sacks, lumps of jaggery, iron tools and bolts of cotton cloth at traders' stalls, medium wide shot, busy"),
+    "q41": ("An emptied upper village, and tiny figures far below on the path", "a wide view of an emptied hill village of stone houses at the start of winter, and far below on the mountain path a long line of tiny figures with loads walking down toward the plains, wide shot, pale light"),
+    "q42": ("A winter village where people stayed: smoke from the roofs", "a Kumaon hill village in winter with thin smoke rising from several slate roofs, a woman carrying water, children in a courtyard, frost on the terraces, wide shot, alive"),
+    "q43": ("An old couple sitting in the winter sun on their verandah", "an old Kumaoni couple wrapped in woollen blankets sitting in the winter sun on the wooden verandah of their stone house, medium shot, calm"),
+    "q44": ("The dark low doorway of a ground-floor cattle room in an old stone house", "the dark low doorway of the ground-floor cattle room of an old two-storey Kumaon stone house, worn wooden door frame, straw on the threshold, slate roof above, medium shot, quiet"),
+    # act 3: the people who stayed
+    "q45": ("A two-storey Kumaon stone house: slate roof, wooden verandah upstairs", HOUSE + " around 1901, a low dark doorway to the cattle room at ground level, an outside stone staircase to the upper floor, a paved courtyard, clear winter morning light, medium wide shot"),
+    "q46": ("The goth below: cows and a bullock on straw, light between the planks above", "the low dark stone ground-floor cattle room of a Kumaon hill house at night, two small hill cows and a bullock lying on straw, their breath visible in the cold air, wooden ceiling planks above with a thin line of amber light from the family room, medium shot"),
+    "q47": ("Cattle being led into the ground floor at dusk in winter", "a Kumaoni villager leading two cows into the low ground-floor doorway of his stone house at dusk in winter, frost on the courtyard, medium shot"),
+    "q48": ("A small cooking fire on the earthen floor beside the cattle", "a small cooking fire on the earthen floor of a dim ground-floor room of a stone house, a pot on three stones, cattle resting nearby, smoke rising to the wooden plank ceiling, medium shot, warm"),
+    "q49": ("The family resting above under thick woollen blankets", "the upper floor room of " + HOUSE + " on a winter night, a hill family resting close together under thick dark woollen blankets on a wooden plank floor, warm light from below showing through gaps in the planks, medium wide shot"),
+    "q50": ("A family sleeping huddled close together under blankets", "a Kumaoni family sleeping huddled close together on a floor under coarse woollen blankets in a low-ceilinged room on a winter night, a child between the parents, dim warm light, medium shot, tender"),
+    "q51": ("An English doctor walking up a mountain path with a porter", DOCTOR + ", walking up a steep Garhwal mountain path in 1850 behind a hill porter carrying a wooden medicine chest, wide shot"),
+    "q52": ("A low dark room with people huddled close together", "a low, dark, smoky room of a Garhwal village house in 1850, several people huddled close together for warmth, a small window letting in thin light, faces half in shadow, medium shot"),
+    "q53": ("The doctor writing notes by an oil lamp at night", DOCTOR + ", writing notes by an oil lamp at a camp table at night, a sheet of paper and an inkpot, medium close shot"),
+    "q54": ("The Bhotia trader spinning wool as he walks behind his pack sheep", BHOTIA + ", walking on a mountain path behind a line of pack sheep and goats, spinning wool on a hand spindle as he walks, medium shot, steady rhythm"),
+    "q55": ("A hand spindle turning, wool drawn from a bundle", "close view of weathered hands turning a wooden hand spindle, coarse grey wool drawn out from a bundle under the arm, close shot"),
+    "q56": ("The Bhotia trader weaving a thick blanket at a simple loom by his tent", BHOTIA + ", sitting at a simple wooden loom outside a small tent on a mountain meadow in the late morning, weaving a thick grey-brown woollen blanket, pack sheep resting, medium shot"),
+    "q57": ("A woollen blanket fastened at the shoulder with a large brass pin", "close view of a hill man's shoulder wrapped in a thick coarse woollen blanket fastened with a large brass pin, snow on the ground behind, his face out of frame, close shot"),
+    "q58": ("Bundles of dry grass stacked in the forks of trees beside a house", "large bundles of dried grass and straw stacked high in the forks of bare trees beside a Kumaon village stone house in early winter, late afternoon light, medium wide shot"),
+    "q59": ("A plain meal: dark finger-millet rotis and thick dal", "a simple meal on a brass plate in a Kumaon hill kitchen, dark brown finger millet rotis, a bowl of thick dark lentil soup, a little ghee, beside a clay hearth with glowing embers, close shot, warm"),
+    "q60": ("A torch of resinous pine wood burning at night by a doorway", "a burning torch of resin-rich pine wood held up at night outside a hill house doorway, lighting snowy stone steps, the holder's face out of frame, close shot, flickering amber light"),
+    "q61": ("Young wheat in rows on a hill terrace in early winter", "rows of young green wheat on a Kumaon hill terrace in early winter, a stone wall at the edge, cool light, wide shot"),
+    "q62": ("Light snow over green wheat seedlings", "a light layer of snow over green wheat seedlings on a hill terrace, the green tips showing through, soft morning light, close to medium shot"),
+    "q63": ("A thin, stunted rice and millet crop under a hard sky", "a thin, patchy, stunted rice and millet crop on Kumaon hill terraces under a hard pale sky in the autumn of 1907, bare patches of dry earth, wide shot, worry"),
+    "q64": ("A hand crumbling dry soil on a bare terrace", "close view of a farmer's hand crumbling dry, cracked soil on a bare hill terrace where nothing has sprouted, close shot"),
+    "q65": ("A farmer at the edge of his field looking up at grey clouds", "a Kumaoni farmer standing at the edge of his bare terraced field looking up at heavy grey clouds that bring no rain, his face turned away, wide shot, anxious"),
+    "q66": ("Rain over the terraces, snow dusting the higher ridge", "rain falling over Kumaon hill terraces in January, a fresh dusting of snow on the higher ridge, villagers watching from a doorway, wide shot, relief"),
+    "q67": ("Thin green wheat shoots breaking through damp soil", "close view of thin green wheat shoots breaking through dark damp soil on a hill terrace after rain, drops of water on the leaves, close shot, fragile hope"),
+    "q68": ("Villagers working again in green fields in the winter sun", "Kumaoni villagers working again on green terraced fields in bright winter sun, women weeding, a man with a hoe, smiles, wide shot"),
+    "q69": ("Withered young wheat on dry, cracked terraces in March", "withered, yellowed young wheat on dry cracked hill terraces under a harsh March sun, wide shot, loss"),
+    "q70": ("Sacks of grain at a dusty depot at the foot of the hills", "sacks of grain stacked under a tin-roofed shed at a dusty market town at the foot of the Kumaon hills in the spring of 1908, a clerk with a ledger, medium wide shot, weary"),
+    "q71": ("Tired hill men walking down a dusty road in the heat with empty sacks", "tired Kumaoni hill men walking down a dusty hill road in the heat with empty sacks over their shoulders, heat haze, wide shot, exhaustion"),
+    "q72": ("Bare dusty feet on a hot stony path", "close view of bare dusty feet and worn leather sandals walking on a hot stony mountain path, heat haze, close shot"),
+    "q73": ("A peach tree in pink blossom beside a stone house", "a peach tree in pink blossom beside a Kumaon stone house in March, thin late winter light, wide shot, beauty with unease"),
+    "q74": ("An empty grain basket upturned at a doorway, petals on the ground", "an empty woven grain basket upturned at the doorway of a stone house, pink peach petals scattered on the ground, medium close shot, quiet"),
+    "q75": ("A pot of green leaves boiling over a small fire", "a clay pot of green amaranth leaves boiling over a small wood fire, a woman's hands stirring with a wooden ladle, close shot"),
+    "q76": ("A hand dropping a few grains into the pot of leaves", "close view of a hand dropping a small pinch of grain into a pot of boiling green leaves, close shot"),
+    "q77": ("A woman grinding dried pumpkin slices on a stone", "a Kumaoni woman grinding dried pumpkin slices into flour on a flat stone quern in a courtyard, dried slices in a basket beside her, medium shot"),
+    "q78": ("An empty Kumaon village today: old stone houses, broken doors, weeds", "an abandoned Kumaon hill village in the present day, old two-storey stone houses with slate roofs, wooden doors broken, weeds and young trees growing through the courtyards, the dark low doorway of a ground-floor cattle room, no people, overcast light, wide shot, melancholy"),
+    "q79": ("Riuni in spring: smoke from the roofs, people arriving, peach blossom", LOWVILLAGE + " in March, thin smoke rising again from the roofs, families arriving on the path with baskets and cattle, a peach tree in blossom, wide shot, homecoming"),
+    "q80": ("Families and cattle climbing back up a mountain path in spring", "Kumaoni hill families with their cattle and loads walking back up a mountain path in spring around 1905, red rhododendron trees in bloom, wide shot, hopeful morning light"),
+    "q81": ("The old man smiling at his gate as a family arrives", OLDMAN + ", smiling at the gate of his stone house as a family with children and loaded baskets arrives up the path in spring, medium shot, warm"),
+    "q82": ("A sick cow lying in a cattle shed, a worried villager kneeling beside it", "a sick hill cow lying on straw in a dim stone cattle shed in spring, a worried Kumaoni villager kneeling beside it with his hand on its neck, medium shot, sorrow"),
+    "q83": ("An English missionary on a pony on the mountain path, villagers passing", "an English missionary of the 1900s in a dark coat and hat riding a hill pony up a mountain bridle path, seen from behind, Kumaoni villagers with loads passing him on their way down, medium wide shot"),
+}
+
+
+def rows(path):
+    out, chapter = [], None
+    for raw in (P / path).read_text(encoding="utf-8").splitlines():
+        if not raw.strip() or raw.startswith("#"): continue
+        if raw.startswith("@CH|"): chapter = raw[4:].strip(); continue
+        f = [x.strip() for x in raw.split("||")] + [""] * 6
+        out.append((chapter, f[:6])); chapter = None
+    return out
+
+
+def split(text, latin):
+    # one spoken sentence per line (quotes stay whole)
+    if '"' in text: return [text]
+    return re.split(r"(?<=[.?!])\s+(?=\S)" if latin else r"(?<=[।?!])\s+(?=\S)", text)
+
+
+def main():
+    show, say = rows("script-hinglish-source.txt"), rows("script-voice-source.txt")
+    if len(show) != len(say): raise SystemExit(f"sources out of step: {len(show)} shown lines, {len(say)} spoken lines")
+    lines = []
+    for n, ((chapter, f), (_, g)) in enumerate(zip(show, say), 1):
+        text, kind, asset, facts, beat, extra = f
+        l = {"text": text, "kind": kind}
+        if chapter: l["chapter"] = chapter
+        if kind == "still":
+            l["frame"] = f"frames/{asset}"
+            l["visual"], l["prompt"] = PICS[asset][0], STYLE + PICS[asset][1]
+        else:
+            card = json.loads(asset); l["card"] = card
+            pr = card.get("props", {})
+            words = pr.get("text") or pr.get("title") or pr.get("big") or pr.get("word") or " · ".join(pr.get("items", [])) or "map"
+            l["visual"] = f"{card['type']} card: {words}"
+        if facts: l["facts"] = [x.strip() for x in facts.split(",") if x.strip()]
+        if beat: l["beat"] = beat
+        for kv in extra.split():
+            k, v = kv.split("="); l.setdefault(k, []).append(v)
+        a = split(text, True) if kind == "still" else [text]
+        b = split(g[0], False) if kind == "still" else [g[0]]
+        if len(a) != len(b): raise SystemExit(f"source line {n}: {len(a)} Hinglish sentences but {len(b)} Devanagari ones")
+        for i, (pa, pb) in enumerate(zip(a, b)):
+            x = dict(l, text=pa, say=pb)
+            if i: x.pop("chapter", None); x.pop("opens", None)
+            if i < len(a) - 1: x.pop("closes", None); x["cont"] = True   # the line goes on: a short pause, not the beat's
+            lines.append(x)
+    doc = json.loads((P / "script.json").read_text(encoding="utf-8")) if (P / "script.json").exists() else {}
+    doc.update({
+        "title": "100 saal pehle sardi aate hi pahad ke poore gaon kahan chale jaate the?",
+        "alt_titles": ["100 साल पहले सर्दी आते ही पहाड़ के पूरे गाँव कहाँ चले जाते थे?",
+                       "100 साल पहले पहाड़ों में लोग बिना रजाई-हीटर के सर्दी कैसे काटते थे?",
+                       "जब हर सर्दी पहाड़ के गाँव ख़ाली हो जाते थे"],
+        "channel": "jadtak", "language": "hi-Latn (Hinglish on screen, Devanagari to the voice)", "band": "short", "target_minutes": 11,
+        "question": "Sardi aate hi pahad ke gaon kahan chale jaate the, aur jo ruk gaye unhone sardi kaise kaati?",
+        "answer": "Har sardi do badi awaajahi hoti thi: Tibet ki seema ke Bhotia November mein apne barf se dhake gaon chhodkar neeche deron mein aate, aur neeche ke Kumaon se bahut se parivaar Bhabar ke garam jungal mein khet jotne utar jaate. Zyadatar log phir bhi pahad mein rukte, aur goth ki garmi, ek-doosre ke saath, haath ki buni oon aur jama anaaj se sardi kaatte.",
+        "gain": "Pahad ne sardi se ladna nahi, uske saath chalna seekha tha: jawab koi ek jugaad nahi, poora saal tha.",
+        "ledger": "pahad-ki-sardi-100-saal-pehle-ledger.md", "references": ["V1", "V2", "V3", "V4"], "end_screen": 20,
+        "status": "v3 draft for the owner's approval (8 Dec 2026; v2 in script.v2.json, v1 in script.v1.json)",
+        "sources": ["H. G. Walton, Almora: A Gazetteer, 1911", "H. G. Walton, British Garhwal: A Gazetteer, 1910",
+                    "E. T. Atkinson, The Himalayan Districts of the North-Western Provinces, vols II and III, 1884 and 1886",
+                    "Dr. Renny, Notes for a Report on the Mahamurree in Gurhwal, 1849-50, in Official Reports on the Province of Kumaon, 1851",
+                    "E. S. Oakley, Holy Himalaya, 1905", "C. A. Sherring, Western Tibet and the British Borderland, 1906",
+                    "N. P. Dhobekar and J. Gupta, Journal of the Indian Institute of Architects, June 2022",
+                    "PTI, 734 villages depopulated, 9 Dec 2018"],
+        "lines": lines})
+    (P / "script.json").write_text(json.dumps(doc, ensure_ascii=False, indent=1), encoding="utf-8")
+    used = sorted({l["frame"].split("/")[1] for l in lines if l.get("frame")})
+    (P / "art").mkdir(exist_ok=True)
+    (P / "art/frames-prompts.json").write_text(json.dumps({k: STYLE + PICS[k][1] for k in used}, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(len(lines), "lines;", sum(len(l["say"].split()) for l in lines), "spoken words;", len(used), "pictures")
+
+
+if __name__ == "__main__":
+    main()

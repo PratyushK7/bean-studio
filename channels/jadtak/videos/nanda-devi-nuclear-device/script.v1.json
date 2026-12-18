@@ -1,0 +1,2289 @@
+{
+ "title": "Nanda Devi par khoya CIA ka nuclear device: 1965 ka mission aur aaj tak ka rahasya",
+ "alt_titles": [
+  "60 साल से हिमालय की बर्फ़ में खोया है CIA का न्यूक्लियर डिवाइस",
+  "नंदा देवी पर CIA ने क्या छोड़ा था? 1965 का वो तूफ़ान"
+ ],
+ "channel": "jadtak",
+ "language": "hi-Latn (Hinglish on screen, Devanagari to the voice)",
+ "band": "short",
+ "target_minutes": 11,
+ "question": "Nanda Devi par CIA ka nuclear device kaise kho gaya, aur woh aaj kahan hai?",
+ "answer": "16 October 1965 ke barfeele toofan mein, climberon ki jaan bachaane ke liye Kohli ne plutonium se chalne wala generator Camp Four par baandh kar chhodne ka hukm diya, aur May 1966 tak woh poori ledge hi avalanche mein gaayab ho chuki thi. 1967 aur 1968 ki khoj mein bhi woh nahi mila; sabse sambhav yahi hai ki woh apni garmi se glacier mein gehre dhans gaya, aur koi nahi jaanta ki woh theek kahan hai.",
+ "gain": "Woh machine bomb ki tarah phat nahi sakti, aur Ganga ke paani ko uska khatra bahut kam hai; asli dar yeh hai ki pighalte glacier ek din use kisi ke haath tak pahuncha sakte hain, abhi bhi garam.",
+ "ledger": "nanda-devi-nuclear-device-ledger.md",
+ "references": [
+  "V1",
+  "V2",
+  "V3",
+  "V4"
+ ],
+ "end_screen": 20,
+ "status": "v1 draft (17 Dec 2026), waiting for the owner's read and listen; nothing produced",
+ "sources": [
+  "J. Gettleman, H. Kumar, A. Chang, P. Robles, How Did the C.I.A. Lose a Nuclear Device?, The New York Times, 13 Dec 2025",
+  "M. S. Kohli, Indian Police Journal, Oct-Dec 2012, and M. S. Kohli and K. Conboy, Spies in the Himalayas, 2002 (both through The Wire, Dec 2025)",
+  "P. McGarr, War on the Rocks, 3 Feb 2026",
+  "MEA weekly briefing, 9 Jan 2026 (Swarajya, 10 Jan 2026)"
+ ],
+ "lines": [
+  {
+   "text": "Barf ke toofan ke beech, ek aadmi walkie-talkie par baar-baar ek hi sawal puchh raha hai.",
+   "kind": "still",
+   "chapter": "Nanda Devi ka plan",
+   "frame": "frames/k01",
+   "visual": "Kohli at advance base in the storm, shouting into a walkie-talkie",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: an Indian naval officer and mountaineer in his thirties, a Sikh with a full dark beard in a dark blue turban and a heavy olive-green down parka, seen from behind, standing by a large rock at advance base camp in a snowstorm in October 1965, shouting into a bulky walkie-talkie, canvas tents and the white mountain behind, medium shot",
+   "facts": [
+    "F27"
+   ],
+   "beat": "hook",
+   "say": "बर्फ़ के तूफ़ान के बीच, एक आदमी वॉकी-टॉकी पर बार-बार एक ही सवाल पूछ रहा है।"
+  },
+  {
+   "text": "Camp Four, kya aap sun rahe hain?",
+   "kind": "card",
+   "card": {
+    "type": "quote",
+    "props": {
+     "text": "Camp Four, this is Advance Base. Can you hear me?",
+     "label": "Captain M.S. Kohli, radio par"
+    }
+   },
+   "visual": "quote card: Camp Four, this is Advance Base. Can you hear me?",
+   "facts": [
+    "F27"
+   ],
+   "beat": "setup",
+   "say": "कैंप फ़ोर, क्या आप सुन रहे हैं?"
+  },
+  {
+   "text": "Yeh hain Navy ke Captain MS Kohli, aur yeh hai 16 October 1965, Nanda Devi.",
+   "kind": "card",
+   "card": {
+    "type": "date",
+    "props": {
+     "big": "16 October 1965",
+     "sub": "Nanda Devi, Garhwal Himalaya"
+    }
+   },
+   "visual": "date card: 16 October 1965",
+   "facts": [
+    "F24",
+    "F27"
+   ],
+   "beat": "stamp",
+   "say": "ये हैं नेवी के कैप्टन एम एस कोहली, और ये है 16 अक्टूबर 1965, नंदा देवी।"
+  },
+  {
+   "text": "Upar, choti safed dhundh mein gaayab ho chuki hai.",
+   "kind": "still",
+   "frame": "frames/k02",
+   "visual": "The summit of Nanda Devi swallowed by a white blizzard",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: the summit of Nanda Devi swallowed by a white blizzard, only the dark edge of the ridge visible through blowing snow, wide shot, menace",
+   "facts": [
+    "F24"
+   ],
+   "beat": "setup",
+   "say": "ऊपर, चोटी सफ़ेद धुंध में ग़ायब हो चुकी है।"
+  },
+  {
+   "text": "Wahan, Camp Four par, kuch climber barf mein phanse hain, aur unke paas ek machine hai.",
+   "kind": "still",
+   "frame": "frames/k03",
+   "visual": "Camp Four's tent half buried, two climbers, the generator pack beside them",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a small canvas tent at a high camp on Nanda Devi half buried in a blizzard, mountaineers of 1965 in bulky down suits, wool balaclavas and dark snow goggles that hide their faces huddled in its doorway, a squat dull-grey metal generator the size of a beach ball with short radiating cooling fins, strapped to a wooden pack frame beside them in the snow, medium wide shot",
+   "facts": [
+    "F24",
+    "F32"
+   ],
+   "beat": "setup",
+   "say": "वहाँ, कैंप फ़ोर पर, कुछ क्लाइंबर बर्फ़ में फँसे हैं, और उनके पास एक मशीन है।"
+  },
+  {
+   "text": "Ek aisi machine, jiske andar plutonium hai.",
+   "kind": "still",
+   "frame": "frames/k04",
+   "visual": "The finned generator on its pack frame in the snow",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a squat dull-grey metal generator the size of a beach ball with short radiating cooling fins, strapped to a wooden pack frame, lying in fresh snow at a high camp, ice crusting its fins, close shot, ominous",
+   "facts": [
+    "F7",
+    "F9"
+   ],
+   "beat": "reveal",
+   "say": "एक ऐसी मशीन, जिसके अंदर प्लूटोनियम है।"
+  },
+  {
+   "text": "Nagasaki par gire atom bomb mein jitna plutonium tha, uska karib ek-tihaai is machine mein hai.",
+   "kind": "card",
+   "card": {
+    "type": "label",
+    "props": {
+     "kicker": "Machine ke andar",
+     "text": "Plutonium",
+     "sub": "Nagasaki bomb ka karib ek-tihaai"
+    }
+   },
+   "visual": "label card: Plutonium",
+   "facts": [
+    "F9"
+   ],
+   "beat": "reveal",
+   "say": "नागासाकी पर गिरे एटम बम में जितना प्लूटोनियम था, उसका क़रीब एक-तिहाई इस मशीन में है।"
+  },
+  {
+   "text": "Aakhir radio mein ek dheemi si awaaz aati hai, ki haan, yeh Camp Four hai.",
+   "kind": "still",
+   "frame": "frames/k05",
+   "visual": "A gloved hand holding a 1960s walkie-talkie in the snow",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: close view of a bulky 1960s walkie-talkie held in a gloved hand, snow on its casing, its long antenna bent in the wind, close shot",
+   "facts": [
+    "F27"
+   ],
+   "beat": "setup",
+   "say": "आख़िर रेडियो में एक धीमी सी आवाज़ आती है, कि हाँ, ये कैंप फ़ोर है।"
+  },
+  {
+   "text": "Kohli turant wapas aane ka hukm dete hain, ek minute bhi gavaaye bina.",
+   "kind": "still",
+   "frame": "frames/k06",
+   "visual": "Kohli lowers the radio and looks up at the hidden summit",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: an Indian naval officer and mountaineer in his thirties, a Sikh with a full dark beard in a dark blue turban and a heavy olive-green down parka, seen from behind, lowering a walkie-talkie and looking up toward the hidden summit in the blowing snow, medium wide shot, a heavy decision",
+   "facts": [
+    "F27"
+   ],
+   "beat": "escalation",
+   "say": "कोहली तुरंत वापस आने का हुक्म देते हैं, एक मिनट भी गँवाए बिना।"
+  },
+  {
+   "text": "Aur phir aata hai woh hukm, jisne is kahani ko saath saal ka rahasya bana diya.",
+   "kind": "still",
+   "frame": "frames/k07",
+   "visual": "Advance base at dusk in the storm, a lone figure by a rock with a radio",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: the advance base camp below Nanda Devi in a snowstorm at dusk, a lone small figure by a rock holding a radio, the mountain lost in cloud above, wide shot, fateful",
+   "facts": [
+    "F27"
+   ],
+   "beat": "rehook",
+   "say": "और फिर आता है वो हुक्म, जिसने इस कहानी को साठ साल का रहस्य बना दिया।"
+  },
+  {
+   "text": "Saamaan ko upar hi baandh do, neeche mat laao.",
+   "kind": "card",
+   "card": {
+    "type": "quote",
+    "props": {
+     "text": "Secure the equipment. Don't bring it down.",
+     "label": "Captain Kohli ka hukm"
+    }
+   },
+   "visual": "quote card: Secure the equipment. Don't bring it down.",
+   "facts": [
+    "F27"
+   ],
+   "beat": "reveal",
+   "say": "सामान को ऊपर ही बाँध दो, नीचे मत लाओ।"
+  },
+  {
+   "text": "Climber jaan bachaakar neeche utre, aur woh machine barf mein peeche chhoot gayi.",
+   "kind": "still",
+   "frame": "frames/k08",
+   "visual": "Climbers rushing down fixed ropes in a blizzard",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: mountaineers of 1965 in bulky down suits, wool balaclavas and dark snow goggles that hide their faces, descending a steep snow slope fast on fixed ropes in a blizzard, leaning into the wind, wide shot, escape",
+   "facts": [
+    "F32"
+   ],
+   "beat": "setup",
+   "say": "क्लाइंबर जान बचाकर नीचे उतरे, और वो मशीन बर्फ़ में पीछे छूट गई।"
+  },
+  {
+   "text": "Uske baad use kisi ne nahi dekha.",
+   "kind": "still",
+   "frame": "frames/k09",
+   "visual": "A bare, wind-scoured ledge high on the mountain, nothing on it",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a bare wind-scoured ledge of ice and rock high on Nanda Devi, nothing on it, fresh snow streaming off the edge, wide shot, emptiness",
+   "facts": [
+    "F35",
+    "F37"
+   ],
+   "beat": "reveal",
+   "say": "उसके बाद उसे किसी ने नहीं देखा।"
+  },
+  {
+   "text": "Saath saal baad bhi, koi nahi jaanta ki woh kahan hai.",
+   "kind": "card",
+   "card": {
+    "type": "question",
+    "props": {
+     "text": "Woh machine kahan gayi?"
+    }
+   },
+   "visual": "question card: Woh machine kahan gayi?",
+   "facts": [
+    "F55"
+   ],
+   "beat": "question",
+   "opens": [
+    "L0"
+   ],
+   "say": "साठ साल बाद भी, कोई नहीं जानता कि वो कहाँ है।"
+  },
+  {
+   "text": "Is kahani mein ek cocktail party hai, jahan se yeh poora plan shuru hua.",
+   "kind": "still",
+   "frame": "frames/k10",
+   "visual": "A Washington cocktail party, 1964",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: an elegant Washington cocktail party in 1964, men in dark suits and women in evening dresses, glasses of whisky, cigarette smoke, warm lamplight, wide shot, every face soft and out of focus",
+   "facts": [
+    "F4"
+   ],
+   "beat": "promise",
+   "say": "इस कहानी में एक कॉकटेल पार्टी है, जहाँ से ये पूरा प्लान शुरू हुआ।"
+  },
+  {
+   "text": "Kuch Sherpa hain, jo is machine ke capsule uthaane ke liye aapas mein hod lagaate the.",
+   "kind": "still",
+   "frame": "frames/k11",
+   "visual": "A Sherpa's hands cupped around a warm metal capsule",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: close view of the weathered hands of a Sherpa porter cupped around a short dull metal capsule, faint vapour rising from it in the cold, snow behind, close shot",
+   "facts": [
+    "F22"
+   ],
+   "beat": "promise",
+   "opens": [
+    "L1"
+   ],
+   "say": "कुछ शेरपा हैं, जो इस मशीन के कैप्सूल उठाने के लिए आपस में होड़ लगाते थे।"
+  },
+  {
+   "text": "Aur ek gaon hai, jahan log aaj bhi us machine ke naam se darte hain.",
+   "kind": "still",
+   "frame": "frames/k12",
+   "visual": "Raini today, houses above the Rishiganga gorge",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: present-day Raini village in Chamoli, Uttarakhand: stone and slate houses clinging to a steep slope above the Rishiganga gorge, terraced fields, the snow peaks of the Nanda Devi range behind, overcast, wide shot, quiet unease",
+   "facts": [
+    "F50"
+   ],
+   "beat": "promise",
+   "say": "और एक गाँव है, जहाँ लोग आज भी उस मशीन के नाम से डरते हैं।"
+  },
+  {
+   "text": "Yeh kahani hai, Nanda Devi par khoye CIA ke nuclear device ki.",
+   "kind": "card",
+   "card": {
+    "type": "title",
+    "props": {
+     "kicker": "Jad Tak",
+     "title": "Nanda Devi ka khoya nuclear device",
+     "highlight": "khoya"
+    }
+   },
+   "visual": "title card: Nanda Devi ka khoya nuclear device",
+   "facts": [
+    "F5"
+   ],
+   "beat": "name",
+   "say": "ये कहानी है, नंदा देवी पर खोए सीआईए के न्यूक्लियर डिवाइस की।"
+  },
+  {
+   "text": "October 1964 mein, China ne apna pehla atom bomb phoda.",
+   "kind": "card",
+   "card": {
+    "type": "date",
+    "props": {
+     "big": "October 1964",
+     "sub": "China ka pehla atom bomb"
+    }
+   },
+   "visual": "date card: October 1964",
+   "facts": [
+    "F1"
+   ],
+   "beat": "stamp",
+   "say": "अक्टूबर 1964 में, चीन ने अपना पहला एटम बम फोड़ा।"
+  },
+  {
+   "text": "Bharat do saal pehle hi China se jung haar chuka tha.",
+   "kind": "still",
+   "frame": "frames/k13",
+   "visual": "Indian soldiers of 1962 on a snowy ridge, seen from behind",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: Indian soldiers of 1962 in woollen greatcoats on a bleak snowy Himalayan ridge, seen from behind, looking across a misty border valley, wide shot, defeat and cold",
+   "facts": [
+    "F2"
+   ],
+   "beat": "setup",
+   "say": "भारत दो साल पहले ही चीन से जंग हार चुका था।"
+  },
+  {
+   "text": "Ek purane intelligence afsar ke shabdon mein, woh sirf haar nahi, beizzati thi.",
+   "kind": "card",
+   "card": {
+    "type": "quote",
+    "props": {
+     "text": "No, not just lost, we had been humiliated.",
+     "label": "R.K. Yadav, purane intelligence afsar"
+    }
+   },
+   "visual": "quote card: No, not just lost, we had been humiliated.",
+   "facts": [
+    "F2"
+   ],
+   "beat": "setup",
+   "say": "एक पुराने इंटेलिजेंस अफ़सर के शब्दों में, वो सिर्फ़ हार नहीं, बेइज़्ज़ती थी।"
+  },
+  {
+   "text": "Ab Bharat aur America, dono China ki missiles par nazar rakhna chahte the.",
+   "kind": "still",
+   "frame": "frames/k14",
+   "visual": "A 1964 intelligence office: hands spreading a map of the Himalaya under a lamp",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a dim intelligence office in 1964, a desk lamp over a large relief map of the Himalaya and Tibet with no readable writing, a man's hands in shirt sleeves spreading it flat, close-medium shot, tense",
+   "facts": [
+    "F3",
+    "F5"
+   ],
+   "beat": "setup",
+   "say": "अब भारत और अमेरिका, दोनों चीन की मिसाइलों पर नज़र रखना चाहते थे।",
+   "cont": true
+  },
+  {
+   "text": "Par China ke andar jhaankne ka koi raasta nahi tha.",
+   "kind": "still",
+   "frame": "frames/k14",
+   "visual": "A 1964 intelligence office: hands spreading a map of the Himalaya under a lamp",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a dim intelligence office in 1964, a desk lamp over a large relief map of the Himalaya and Tibet with no readable writing, a man's hands in shirt sleeves spreading it flat, close-medium shot, tense",
+   "facts": [
+    "F3",
+    "F5"
+   ],
+   "beat": "setup",
+   "say": "पर चीन के अंदर झाँकने का कोई रास्ता नहीं था।"
+  },
+  {
+   "text": "Raasta nikla, Washington ki ek cocktail party mein.",
+   "kind": "still",
+   "frame": "frames/k10",
+   "visual": "A Washington cocktail party, 1964",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: an elegant Washington cocktail party in 1964, men in dark suits and women in evening dresses, glasses of whisky, cigarette smoke, warm lamplight, wide shot, every face soft and out of focus",
+   "facts": [
+    "F4"
+   ],
+   "beat": "reveal",
+   "say": "रास्ता निकला, वॉशिंगटन की एक कॉकटेल पार्टी में।"
+  },
+  {
+   "text": "Wahan America ki Air Force ke chief, General Curtis LeMay, ek mountaineer ke saath drink le rahe the.",
+   "kind": "still",
+   "frame": "frames/k15",
+   "visual": "An Air Force general with a drink, seen from behind, talking to a bearded climber",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a stout American Air Force general of the 1960s in dress uniform, seen from behind, holding a cocktail glass and talking with a lean bearded man in a tweed jacket at a crowded Washington cocktail party, warm lamps, medium shot",
+   "facts": [
+    "F4"
+   ],
+   "beat": "setup",
+   "say": "वहाँ अमेरिका की एयर फ़ोर्स के चीफ़, जनरल कर्टिस लीमे, एक माउंटेनियर के साथ ड्रिंक ले रहे थे।"
+  },
+  {
+   "text": "Barry Bishop, National Geographic ke photographer, jo Everest par chadh chuke the.",
+   "kind": "still",
+   "frame": "frames/k16",
+   "visual": "The mountaineer-photographer with his camera, seen from behind",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a lean bearded American mountaineer and photographer in his thirties in a tweed jacket, seen from behind, holding a camera by a tall window at night, medium shot",
+   "facts": [
+    "F4"
+   ],
+   "beat": "setup",
+   "say": "बैरी बिशप, नेशनल जियोग्राफ़िक के फ़ोटोग्राफ़र, जो एवरेस्ट पर चढ़ चुके थे।"
+  },
+  {
+   "text": "Bishop ne bataaya ki Everest ki choti se, Tibet ke andar sainkdon kilometre door tak dikhta hai.",
+   "kind": "still",
+   "frame": "frames/k17",
+   "visual": "The view from Everest's summit deep into Tibet",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: the view from the summit of Everest across the Tibetan plateau, endless brown and white ranges fading into haze, a climber's gloved hand in the foreground, wide shot, vast",
+   "facts": [
+    "F4"
+   ],
+   "beat": "reveal",
+   "say": "बिशप ने बताया कि एवरेस्ट की चोटी से, तिब्बत के अंदर सैकड़ों किलोमीटर दूर तक दिखता है।"
+  },
+  {
+   "text": "Party ke kuch hi samay baad, CIA ne Bishop ko bulaaya.",
+   "kind": "still",
+   "frame": "frames/k18",
+   "visual": "A government corridor at night, a man in a hat walking to a lit door",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a corridor of a 1960s government building at night, a man in a suit and hat walking toward a lit office door, seen from behind, long shadows, medium wide shot, secretive",
+   "facts": [
+    "F5"
+   ],
+   "beat": "setup",
+   "say": "पार्टी के कुछ ही समय बाद, सीआईए ने बिशप को बुलाया।"
+  },
+  {
+   "text": "Plan tha, Himalaya ki ek choti par chupke se ek antenna lagana, jo China ke missile test ke signal pakde.",
+   "kind": "card",
+   "card": {
+    "type": "flow",
+    "props": {
+     "items": [
+      "Himalaya ki choti",
+      "Antenna",
+      "China ke missile signal"
+     ]
+    }
+   },
+   "visual": "flow card: Himalaya ki choti · Antenna · China ke missile signal",
+   "facts": [
+    "F5"
+   ],
+   "beat": "explainer",
+   "say": "प्लान था, हिमालय की एक चोटी पर चुपके से एक एंटीना लगाना, जो चीन के मिसाइल टेस्ट के सिग्नल पकड़े।"
+  },
+  {
+   "text": "China ka missile test centre, Lop Nur, wahan se karib solah sau kilometre door tha.",
+   "kind": "card",
+   "card": {
+    "type": "figure",
+    "props": {
+     "num": 1600,
+     "unit": "km",
+     "sub": "Himalaya se Lop Nur"
+    }
+   },
+   "visual": "figure card: 1,600 km (Himalaya se Lop Nur)",
+   "facts": [
+    "F6"
+   ],
+   "beat": "explainer",
+   "say": "चीन का मिसाइल टेस्ट सेंटर, लोप नूर, वहाँ से क़रीब सोलह सौ किलोमीटर दूर था।"
+  },
+  {
+   "text": "Par barf se dhaki choti par, us antenna ko saalon tak bijli kaun deta?",
+   "kind": "still",
+   "frame": "frames/k19",
+   "visual": "A thin antenna on a lone snowy summit above the clouds",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a lone Himalayan summit ridge above the clouds in deep snow, a thin metal antenna mast standing alone in the snow, no people, wide shot, cold blue light",
+   "facts": [
+    "F5"
+   ],
+   "beat": "question",
+   "opens": [
+    "L2"
+   ],
+   "say": "पर बर्फ़ से ढकी चोटी पर, उस एंटीना को सालों तक बिजली कौन देता?"
+  },
+  {
+   "text": "Jawab tha, ek chhota sa nuclear generator, SNAP-19C.",
+   "kind": "still",
+   "frame": "frames/k04",
+   "visual": "The finned generator on its pack frame in the snow",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a squat dull-grey metal generator the size of a beach ball with short radiating cooling fins, strapped to a wooden pack frame, lying in fresh snow at a high camp, ice crusting its fins, close shot, ominous",
+   "facts": [
+    "F7"
+   ],
+   "beat": "reveal",
+   "closes": [
+    "L2"
+   ],
+   "say": "जवाब था, एक छोटा सा न्यूक्लियर जनरेटर, स्नैप नाइनटीन सी।"
+  },
+  {
+   "text": "Iske andar plutonium dheere-dheere garmi chhodta hai, aur woh garmi bijli ban jaati hai.",
+   "kind": "card",
+   "card": {
+    "type": "define",
+    "props": {
+     "word": "SNAP-19C",
+     "meaning": "Plutonium ki garmi se bijli banane wali machine"
+    }
+   },
+   "visual": "define card: SNAP-19C",
+   "facts": [
+    "F7",
+    "F11"
+   ],
+   "beat": "explainer",
+   "say": "इसके अंदर प्लूटोनियम धीरे-धीरे गर्मी छोड़ता है, और वो गर्मी बिजली बन जाती है।"
+  },
+  {
+   "text": "Aisi hi machinon ki bijli se, Voyager naam ka space probe aaj bhi dharti se baat karta hai.",
+   "kind": "still",
+   "frame": "frames/k20",
+   "visual": "The Voyager probe in deep space",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: the Voyager space probe with its large white dish antenna drifting in deep black space, the faint band of the Milky Way behind, wide shot",
+   "facts": [
+    "F7"
+   ],
+   "beat": "explainer",
+   "say": "ऐसी ही मशीनों की बिजली से, वॉयेजर नाम का स्पेस प्रोब आज भी धरती से बात करता है।"
+  },
+  {
+   "text": "Bharat ki taraf se is mission ki kaman mili, Navy ke Captain Kohli ko.",
+   "kind": "still",
+   "frame": "frames/k21",
+   "visual": "Kohli at an office window in Delhi, 1965",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: an Indian naval officer and mountaineer in his thirties, a Sikh with a full dark beard in a dark blue turban and a white naval uniform, seen from behind, standing at the window of a government office in Delhi in 1965, a file in his hand, medium shot",
+   "facts": [
+    "F12"
+   ],
+   "beat": "setup",
+   "say": "भारत की तरफ़ से इस मिशन की कमान मिली, नेवी के कैप्टन कोहली को।"
+  },
+  {
+   "text": "Kuch hi mahine pehle, woh nau Bharatiyon ko Everest ki choti tak le gaye the.",
+   "kind": "still",
+   "frame": "frames/k22",
+   "visual": "Tiny climbers on Everest's summit ridge, 1965",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: Indian climbers of 1965 in down suits and goggles on the summit ridge of Everest, tiny figures against a deep blue sky, wide shot, triumph",
+   "facts": [
+    "F12"
+   ],
+   "beat": "setup",
+   "say": "कुछ ही महीने पहले, वो नौ भारतीयों को एवरेस्ट की चोटी तक ले गए थे।"
+  },
+  {
+   "text": "Par CIA ka plan sunkar Kohli ne kaha, yeh bakwaas hai.",
+   "kind": "card",
+   "card": {
+    "type": "quote",
+    "props": {
+     "text": "It was nonsense.",
+     "label": "Captain M.S. Kohli"
+    }
+   },
+   "visual": "quote card: It was nonsense.",
+   "facts": [
+    "F13"
+   ],
+   "beat": "reveal",
+   "say": "पर सीआईए का प्लान सुनकर कोहली ने कहा, ये बकवास है।"
+  },
+  {
+   "text": "CIA pehle yeh station Kanchenjunga par lagaana chahti thi, duniya ki teesri sabse oonchi choti par.",
+   "kind": "still",
+   "frame": "frames/k23",
+   "visual": "Kanchenjunga at dawn",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: the massive Kanchenjunga massif at dawn, pink light on its snow summits, the Sikkim hills in blue shadow below, wide shot, majestic and forbidding",
+   "facts": [
+    "F13"
+   ],
+   "beat": "setup",
+   "say": "सीआईए पहले ये स्टेशन कंचनजंगा पर लगाना चाहती थी, दुनिया की तीसरी सबसे ऊँची चोटी पर।"
+  },
+  {
+   "text": "Kohli ne unse kaha, ki jo bhi CIA ko salaah de raha hai, woh bewakoof hai.",
+   "kind": "card",
+   "card": {
+    "type": "quote",
+    "props": {
+     "text": "Whoever is advising the CIA is a stupid man.",
+     "label": "Captain M.S. Kohli"
+    }
+   },
+   "visual": "quote card: Whoever is advising the CIA is a stupid man.",
+   "facts": [
+    "F13"
+   ],
+   "beat": "escalation",
+   "say": "कोहली ने उनसे कहा, कि जो भी सीआईए को सलाह दे रहा है, वो बेवक़ूफ़ है।"
+  },
+  {
+   "text": "Bishop ne tab tak ek naqli naam se visiting card aur letterhead chhapwa liye the.",
+   "kind": "card",
+   "card": {
+    "type": "label",
+    "props": {
+     "kicker": "Naqli naam",
+     "text": "Sikkim Scientific Expedition"
+    }
+   },
+   "visual": "label card: Sikkim Scientific Expedition",
+   "facts": [
+    "F15"
+   ],
+   "beat": "setup",
+   "say": "बिशप ने तब तक एक नक़ली नाम से विज़िटिंग कार्ड और लेटरहेड छपवा लिए थे।"
+  },
+  {
+   "text": "Duniya ko bataaya gaya ki yeh log pahad par hawa aur shareer par research karne ja rahe hain.",
+   "kind": "still",
+   "frame": "frames/k24",
+   "visual": "Climbers dressed as scientists unpacking weather instruments",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: American mountaineers of 1965 posing as scientists, unpacking wooden crates of weather instruments and thermometers at a mountain camp, their faces turned away, medium shot",
+   "facts": [
+    "F15"
+   ],
+   "beat": "explainer",
+   "say": "दुनिया को बताया गया कि ये लोग पहाड़ पर हवा और शरीर पर रिसर्च करने जा रहे हैं।"
+  },
+  {
+   "text": "Par Bharat ne Kanchenjunga se mana kar diya, kyunki woh fauj ke liye bahut naazuk ilaaka tha.",
+   "kind": "still",
+   "frame": "frames/k23",
+   "visual": "Kanchenjunga at dawn",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: the massive Kanchenjunga massif at dawn, pink light on its snow summits, the Sikkim hills in blue shadow below, wide shot, majestic and forbidding",
+   "facts": [
+    "F16"
+   ],
+   "beat": "setup",
+   "say": "पर भारत ने कंचनजंगा से मना कर दिया, क्योंकि वो फ़ौज के लिए बहुत नाज़ुक इलाक़ा था।"
+  },
+  {
+   "text": "Tab chuni gayi, Nanda Devi.",
+   "kind": "still",
+   "frame": "frames/k25",
+   "visual": "Nanda Devi rising above a ring of snow peaks",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: Nanda Devi, the twin-summited Himalayan peak, rising sharp and white above a ring of other snow peaks, clouds at its base, late afternoon light, wide shot, mythic",
+   "facts": [
+    "F17"
+   ],
+   "beat": "reveal",
+   "say": "तब चुनी गई, नंदा देवी।"
+  },
+  {
+   "text": "Saat hazaar aath sau solah metre oonchi, poori tarah Bharat ke andar, aur China ki seema ke paas.",
+   "kind": "card",
+   "card": {
+    "type": "figure",
+    "props": {
+     "num": 7816,
+     "unit": "metre",
+     "sub": "Nanda Devi, Chamoli"
+    }
+   },
+   "visual": "figure card: 7,816 metre (Nanda Devi, Chamoli)",
+   "facts": [
+    "F17"
+   ],
+   "beat": "explainer",
+   "say": "सात हज़ार आठ सौ सोलह मीटर ऊँची, पूरी तरह भारत के अंदर, और चीन की सीमा के पास।"
+  },
+  {
+   "text": "Ek angrez mountaineer ne kabhi kaha tha, ki Nanda Devi tak pahunchna North Pole se bhi mushkil hai.",
+   "kind": "still",
+   "frame": "frames/k26",
+   "visual": "The Rishiganga gorge into the Nanda Devi Sanctuary, a tiny climber",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: the deep gorge of the Rishiganga leading into the Nanda Devi Sanctuary, sheer rock walls and a ring of white peaks, one tiny climber for scale, wide shot, forbidding",
+   "facts": [
+    "F17"
+   ],
+   "beat": "setup",
+   "say": "एक अंग्रेज़ माउंटेनियर ने कभी कहा था, कि नंदा देवी तक पहुँचना नॉर्थ पोल से भी मुश्किल है।"
+  },
+  {
+   "text": "Kohli ne phir chetaaya, ki yeh agar namumkin nahi, toh behad mushkil zaroor hai.",
+   "kind": "card",
+   "card": {
+    "type": "quote",
+    "props": {
+     "text": "If not impossible, extremely difficult.",
+     "label": "Captain M.S. Kohli"
+    }
+   },
+   "visual": "quote card: If not impossible, extremely difficult.",
+   "facts": [
+    "F18"
+   ],
+   "beat": "escalation",
+   "say": "कोहली ने फिर चेताया, कि ये अगर नामुमकिन नहीं, तो बेहद मुश्किल ज़रूर है।"
+  },
+  {
+   "text": "Is baar bhi unki baat nahi suni gayi.",
+   "kind": "still",
+   "frame": "frames/k27",
+   "visual": "A closed file on a desk, a man in a suit walking out",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a 1965 meeting room, a file closed on a desk, a man in a dark suit walking out of the door, seen from behind, an empty chair, medium shot, dismissal",
+   "facts": [
+    "F18"
+   ],
+   "beat": "handoff",
+   "say": "इस बार भी उनकी बात नहीं सुनी गई।"
+  },
+  {
+   "text": "September 1965 ke beech, American climber chupchaap Dilli utre.",
+   "kind": "card",
+   "chapter": "16 October 1965",
+   "card": {
+    "type": "date",
+    "props": {
+     "big": "September 1965",
+     "sub": "Palam, Dilli"
+    }
+   },
+   "visual": "date card: September 1965",
+   "facts": [
+    "F21"
+   ],
+   "beat": "stamp",
+   "say": "सितंबर 1965 के बीच, अमेरिकी क्लाइंबर चुपचाप दिल्ली उतरे।"
+  },
+  {
+   "text": "Helicopter unhe Nanda Devi ke paas, karib saadhe chaar hazaar metre ki oonchai par chhod aaye.",
+   "kind": "still",
+   "frame": "frames/k28",
+   "visual": "A helicopter setting climbers down on a high meadow below Nanda Devi",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a small 1960s helicopter setting down on a high snowy meadow below Nanda Devi in September 1965, mountaineers of 1965 in bulky down suits, wool balaclavas and dark snow goggles that hide their faces ducking under the rotor wash with crates, wide shot",
+   "facts": [
+    "F21"
+   ],
+   "beat": "setup",
+   "say": "हेलिकॉप्टर उन्हें नंदा देवी के पास, क़रीब साढ़े चार हज़ार मीटर की ऊँचाई पर छोड़ आए।"
+  },
+  {
+   "text": "Shareer ko oonchai ki aadat daalne ka waqt hi nahi mila, aur sab beemaar pad gaye.",
+   "kind": "still",
+   "frame": "frames/k29",
+   "visual": "A sick climber in a tent at a high camp",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: inside a small orange canvas tent at a high camp in 1965, a climber lying in a sleeping bag with his gloved hand over his eyes, another holding a metal mug, grey light, medium shot, altitude sickness",
+   "facts": [
+    "F21"
+   ],
+   "beat": "setup",
+   "say": "शरीर को ऊँचाई की आदत डालने का वक़्त ही नहीं मिला, और सब बीमार पड़ गए।"
+  },
+  {
+   "text": "Aage teen hazaar metre ki chadhai thi, ek aise ridge par, jo upar jaakar chaaku ki dhaar jaisa patla ho jaata tha.",
+   "kind": "still",
+   "frame": "frames/k30",
+   "visual": "Roped climbers on a knife-edge snow ridge",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a narrow knife-edge snow ridge of Nanda Devi with a line of roped climbers far below the summit, sheer drops on both sides, wide shot, danger",
+   "facts": [
+    "F21"
+   ],
+   "beat": "escalation",
+   "say": "आगे तीन हज़ार मीटर की चढ़ाई थी, एक ऐसे रिज पर, जो ऊपर जाकर चाकू की धार जैसा पतला हो जाता था।"
+  },
+  {
+   "text": "Saamaan peeth par upar le ja rahe the Sherpa.",
+   "kind": "still",
+   "frame": "frames/k31",
+   "visual": "Sherpas climbing a snow slope with tall loads",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: Sherpa porters of 1965 in thick wool sweaters, quilted jackets and wool caps, climbing a steep snow slope in single file with tall loads on wooden frames tied with rope, wide shot",
+   "facts": [
+    "F22"
+   ],
+   "beat": "setup",
+   "say": "सामान पीठ पर ऊपर ले जा रहे थे शेरपा।"
+  },
+  {
+   "text": "Aur unme ek ajeeb hod lagti thi, ki plutonium ke capsule kaun uthaayega.",
+   "kind": "still",
+   "frame": "frames/k32",
+   "visual": "Sherpas reaching for a crate of metal capsules",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: Sherpa porters of 1965 in thick wool sweaters, quilted jackets and wool caps, gathered around a small open wooden crate holding seven short metal capsules, two of them reaching for it at once, medium shot, eager",
+   "facts": [
+    "F22"
+   ],
+   "beat": "escalation",
+   "say": "और उनमें एक अजीब होड़ लगती थी, कि प्लूटोनियम के कैप्सूल कौन उठाएगा।"
+  },
+  {
+   "text": "Wajah thi, ki woh capsule garam rehte the.",
+   "kind": "still",
+   "frame": "frames/k11",
+   "visual": "A Sherpa's hands cupped around a warm metal capsule",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: close view of the weathered hands of a Sherpa porter cupped around a short dull metal capsule, faint vapour rising from it in the cold, snow behind, close shot",
+   "facts": [
+    "F22",
+    "F11"
+   ],
+   "beat": "reveal",
+   "closes": [
+    "L1"
+   ],
+   "say": "वजह थी, कि वो कैप्सूल गरम रहते थे।"
+  },
+  {
+   "text": "Raat ko Sherpa unhe apne tent mein rakhte, aur unse chipak kar sote.",
+   "kind": "still",
+   "frame": "frames/k33",
+   "visual": "Sherpas asleep in a tent, huddled around the generator",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: night inside a canvas tent at a high camp in 1965, Sherpa porters of 1965 in thick wool sweaters, quilted jackets and wool caps asleep huddled close around a small finned metal generator in the middle, the light of one candle lantern, frost on the tent walls, medium shot, tender and uneasy",
+   "facts": [
+    "F22"
+   ],
+   "beat": "setup",
+   "say": "रात को शेरपा उन्हें अपने टेंट में रखते, और उनसे चिपककर सोते।"
+  },
+  {
+   "text": "Sherpa us machine ko Guru Rinpoche kehte the, ek Buddh sant ke naam par, kyunki woh itni garam thi.",
+   "kind": "card",
+   "card": {
+    "type": "label",
+    "props": {
+     "kicker": "Sherpaon ka diya naam",
+     "text": "Guru Rinpoche"
+    }
+   },
+   "visual": "label card: Guru Rinpoche",
+   "facts": [
+    "F22"
+   ],
+   "beat": "reveal",
+   "say": "शेरपा उस मशीन को गुरु रिनपोछे कहते थे, एक बौद्ध संत के नाम पर, क्योंकि वो इतनी गरम थी।"
+  },
+  {
+   "text": "Par Sherpaon ko kabhi bataaya hi nahi gaya, ki yeh garmi aa kahan se rahi hai.",
+   "kind": "still",
+   "frame": "frames/k34",
+   "visual": "A Sherpa holding a capsule to his chest, looking up at the mountain",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a single Sherpa porter of 1965 in a wool cap sitting in the snow outside his tent, holding a short metal capsule against his chest, looking up at the mountain, medium wide shot, innocent",
+   "facts": [
+    "F22"
+   ],
+   "beat": "reveal",
+   "say": "पर शेरपाओं को कभी बताया ही नहीं गया, कि ये गर्मी आ कहाँ से रही है।"
+  },
+  {
+   "text": "Saalon baad yeh yaad karke Kohli pehle muskuraaye, phir unki bhaunhein gusse se tan gayin.",
+   "kind": "still",
+   "frame": "frames/k35",
+   "visual": "The old Kohli in his Delhi study, seen from behind",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a very old Sikh man in a white turban and a grey cardigan, seen from behind, sitting in his study in Delhi in the evening, shelves of mountaineering books and a painting of a Himalayan peak on the wall, medium shot, memory",
+   "facts": [
+    "F22"
+   ],
+   "beat": "setup",
+   "say": "सालों बाद ये याद करके कोहली पहले मुस्कुराए, फिर उनकी भौंहें ग़ुस्से से तन गईं।"
+  },
+  {
+   "text": "Unhone maana ki us waqt unhe khud khatre ka koi andaaza nahi tha.",
+   "kind": "card",
+   "card": {
+    "type": "quote",
+    "props": {
+     "text": "At the time, we had no idea about the danger.",
+     "label": "Captain M.S. Kohli"
+    }
+   },
+   "visual": "quote card: At the time, we had no idea about the danger.",
+   "facts": [
+    "F22"
+   ],
+   "beat": "reveal",
+   "say": "उन्होंने माना कि उस वक़्त उन्हें ख़ुद ख़तरे का कोई अंदाज़ा नहीं था।"
+  },
+  {
+   "text": "Upar mausam roz bigad raha tha, aur Barry Bishop ki files mein mile notes, ek-ek din ka haal dikhate hain.",
+   "kind": "still",
+   "frame": "frames/k36",
+   "visual": "A notebook on a sleeping bag in a tent, lit by a headlamp",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a weathered notebook and a pencil lying on a sleeping bag in a tent lit by a headlamp, frost crystals on the canvas, the page too dark to read, close shot",
+   "facts": [
+    "F23"
+   ],
+   "beat": "setup",
+   "say": "ऊपर मौसम रोज़ बिगड़ रहा था, और बैरी बिशप की फ़ाइलों में मिले नोट्स, एक-एक दिन का हाल दिखाते हैं।"
+  },
+  {
+   "text": "4 October, tez hawa, aur ek tent kho gaya.",
+   "kind": "card",
+   "card": {
+    "type": "list",
+    "props": {
+     "items": [
+      "4 Oct: tez hawa, tent kho gaya",
+      "5 Oct: khaana kam",
+      "11 Oct: din bhar barf",
+      "15 Oct: frostbite"
+     ],
+     "lit": 0
+    }
+   },
+   "visual": "list card: 4 Oct: tez hawa, tent kho gaya · 5 Oct: khaana kam · 11 Oct: din bhar barf · 15 Oct: frostbite",
+   "facts": [
+    "F23"
+   ],
+   "beat": "escalation",
+   "say": "4 अक्टूबर, तेज़ हवा, और एक टेंट खो गया।"
+  },
+  {
+   "text": "5 October, khaana kam pad gaya.",
+   "kind": "card",
+   "card": {
+    "type": "list",
+    "props": {
+     "items": [
+      "4 Oct: tez hawa, tent kho gaya",
+      "5 Oct: khaana kam",
+      "11 Oct: din bhar barf",
+      "15 Oct: frostbite"
+     ],
+     "lit": 1
+    }
+   },
+   "visual": "list card: 4 Oct: tez hawa, tent kho gaya · 5 Oct: khaana kam · 11 Oct: din bhar barf · 15 Oct: frostbite",
+   "facts": [
+    "F23"
+   ],
+   "beat": "escalation",
+   "say": "5 अक्टूबर, खाना कम पड़ गया।"
+  },
+  {
+   "text": "11 October, din bhar barf giri.",
+   "kind": "card",
+   "card": {
+    "type": "list",
+    "props": {
+     "items": [
+      "4 Oct: tez hawa, tent kho gaya",
+      "5 Oct: khaana kam",
+      "11 Oct: din bhar barf",
+      "15 Oct: frostbite"
+     ],
+     "lit": 2
+    }
+   },
+   "visual": "list card: 4 Oct: tez hawa, tent kho gaya · 5 Oct: khaana kam · 11 Oct: din bhar barf · 15 Oct: frostbite",
+   "facts": [
+    "F23"
+   ],
+   "beat": "escalation",
+   "say": "11 अक्टूबर, दिन भर बर्फ़ गिरी।"
+  },
+  {
+   "text": "15 October, lagaataar barf, aur frostbite.",
+   "kind": "card",
+   "card": {
+    "type": "list",
+    "props": {
+     "items": [
+      "4 Oct: tez hawa, tent kho gaya",
+      "5 Oct: khaana kam",
+      "11 Oct: din bhar barf",
+      "15 Oct: frostbite"
+     ],
+     "lit": 3
+    }
+   },
+   "visual": "list card: 4 Oct: tez hawa, tent kho gaya · 5 Oct: khaana kam · 11 Oct: din bhar barf · 15 Oct: frostbite",
+   "facts": [
+    "F23"
+   ],
+   "beat": "escalation",
+   "say": "15 अक्टूबर, लगातार बर्फ़, और फ़्रॉस्टबाइट।"
+  },
+  {
+   "text": "Ab ridge par darjanon climber aur porter apni jagah par the, aur generator mein capsule bhar diye gaye the.",
+   "kind": "still",
+   "frame": "frames/k37",
+   "visual": "Climbers and porters along the ridge, tents on a narrow ledge",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: mountaineers of 1965 in bulky down suits, wool balaclavas and dark snow goggles that hide their faces and Sherpa porters of 1965 in thick wool sweaters, quilted jackets and wool caps, spread along the steep snow and rock south-west ridge of Nanda Devi in October 1965, tents pitched on a narrow ledge, heavy packs, grey sky, wide shot",
+   "facts": [
+    "F24"
+   ],
+   "beat": "setup",
+   "say": "अब रिज पर दर्जनों क्लाइंबर और पोर्टर अपनी जगह पर थे, और जनरेटर में कैप्सूल भर दिए गए थे।"
+  },
+  {
+   "text": "Phir aaya 16 October.",
+   "kind": "card",
+   "card": {
+    "type": "date",
+    "props": {
+     "big": "16 October 1965",
+     "sub": "Choti ki taraf aakhri chadhai"
+    }
+   },
+   "visual": "date card: 16 October 1965",
+   "facts": [
+    "F24"
+   ],
+   "beat": "stamp",
+   "say": "फिर आया 16 अक्टूबर।"
+  },
+  {
+   "text": "Choti ki taraf chadhai shuru hi hui thi, ki barf ka toofan aa gaya.",
+   "kind": "still",
+   "frame": "frames/k02",
+   "visual": "The summit of Nanda Devi swallowed by a white blizzard",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: the summit of Nanda Devi swallowed by a white blizzard, only the dark edge of the ridge visible through blowing snow, wide shot, menace",
+   "facts": [
+    "F24"
+   ],
+   "beat": "reveal",
+   "say": "चोटी की तरफ़ चढ़ाई शुरू ही हुई थी, कि बर्फ़ का तूफ़ान आ गया।"
+  },
+  {
+   "text": "Choti ke kareeb barf mein dubke the Sonam Wangyal, Intelligence Bureau ke ek bahut taqatwar climber.",
+   "kind": "still",
+   "frame": "frames/k38",
+   "visual": "Wangyal huddled in deep snow near the summit ridge",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a Ladakhi climber in his twenties in a dark blue down suit, his face hidden by a wool balaclava and dark snow goggles, huddled in deep snow near the summit ridge of Nanda Devi in a blizzard, gripping a rope, medium shot",
+   "facts": [
+    "F24",
+    "F25"
+   ],
+   "beat": "setup",
+   "say": "चोटी के क़रीब बर्फ़ में दुबके थे सोनम वांग्याल, इंटेलिजेंस ब्यूरो के एक बहुत ताक़तवर क्लाइंबर।"
+  },
+  {
+   "text": "Unhone baad mein kaha, hum ninyaanve percent mar chuke the.",
+   "kind": "card",
+   "card": {
+    "type": "quote",
+    "props": {
+     "text": "We were 99 percent dead.",
+     "label": "Sonam Wangyal"
+    }
+   },
+   "visual": "quote card: We were 99 percent dead.",
+   "facts": [
+    "F25"
+   ],
+   "beat": "reveal",
+   "say": "उन्होंने बाद में कहा, हम निन्यानवे परसेंट मर चुके थे।"
+  },
+  {
+   "text": "Na khaana tha, na paani, aur barf jaanghon tak thi.",
+   "kind": "still",
+   "frame": "frames/k39",
+   "visual": "Climbers wading through thigh-deep snow",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: mountaineers of 1965 in bulky down suits, wool balaclavas and dark snow goggles that hide their faces, wading through thigh-deep snow on a steep ridge in a blizzard, medium shot, exhaustion",
+   "facts": [
+    "F25"
+   ],
+   "beat": "escalation",
+   "say": "न खाना था, न पानी, और बर्फ़ जाँघों तक थी।"
+  },
+  {
+   "text": "Barf itni tez gir rahi thi, ki bagal wala aadmi bhi nahi dikhta tha, na rassi.",
+   "kind": "still",
+   "frame": "frames/k40",
+   "visual": "A rope vanishing into a whiteout, a silhouette two metres away",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a fixed rope disappearing into a total whiteout on a Himalayan ridge, a single climber's silhouette barely visible two metres away, medium shot",
+   "facts": [
+    "F25"
+   ],
+   "beat": "escalation",
+   "say": "बर्फ़ इतनी तेज़ गिर रही थी, कि बग़ल वाला आदमी भी नहीं दिखता था, न रस्सी।"
+  },
+  {
+   "text": "Neeche base camp mein, isi waqt, Kohli ne radio par woh hukm diya tha.",
+   "kind": "still",
+   "frame": "frames/k01",
+   "visual": "Kohli at advance base in the storm, shouting into a walkie-talkie",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: an Indian naval officer and mountaineer in his thirties, a Sikh with a full dark beard in a dark blue turban and a heavy olive-green down parka, seen from behind, standing by a large rock at advance base camp in a snowstorm in October 1965, shouting into a bulky walkie-talkie, canvas tents and the white mountain behind, medium shot",
+   "facts": [
+    "F27",
+    "F29"
+   ],
+   "beat": "rehook",
+   "say": "नीचे बेस कैंप में, इसी वक़्त, कोहली ने रेडियो पर वो हुक्म दिया था।"
+  },
+  {
+   "text": "Paas hi khade the American climber Jim McCarthy, jo abhi-abhi Camp Two tak saamaan pahuncha kar laute the.",
+   "kind": "still",
+   "frame": "frames/k41",
+   "visual": "McCarthy walking into base camp under a heavy pack",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a tall lean American climber in his thirties in a red down jacket and a black wool cap, seen from behind, walking into advance base camp under a heavy pack in a snowstorm, medium wide shot",
+   "facts": [
+    "F29"
+   ],
+   "beat": "setup",
+   "say": "पास ही खड़े थे अमेरिकी क्लाइंबर जिम मैकार्थी, जो अभी-अभी कैंप टू तक सामान पहुँचाकर लौटे थे।"
+  },
+  {
+   "text": "McCarthy chillaaye, ki generator ko neeche laana hi padega.",
+   "kind": "card",
+   "card": {
+    "type": "quote",
+    "props": {
+     "text": "You have to bring that generator down!",
+     "label": "Jim McCarthy"
+    }
+   },
+   "visual": "quote card: You have to bring that generator down!",
+   "facts": [
+    "F29"
+   ],
+   "beat": "escalation",
+   "say": "मैकार्थी चिल्लाए, कि जनरेटर को नीचे लाना ही पड़ेगा।"
+  },
+  {
+   "text": "Dono ek-doosre ko ghoorte rahe.",
+   "kind": "still",
+   "frame": "frames/k42",
+   "visual": "Kohli and McCarthy facing each other in silhouette by a rock",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: an Indian naval officer and mountaineer in his thirties, a Sikh with a full dark beard in a dark blue turban and a heavy olive-green down parka, and a tall lean American climber in his thirties in a red down jacket and a black wool cap, facing each other a few steps apart by a rock at base camp in the blowing snow, both dark silhouettes against the white with no faces visible, medium shot, tense",
+   "facts": [
+    "F29"
+   ],
+   "beat": "setup",
+   "say": "दोनों एक-दूसरे को घूरते रहे।"
+  },
+  {
+   "text": "Phir McCarthy ne kaha ki Kohli bahut badi galti kar rahe hain, aur gusse mein wahan se chale gaye.",
+   "kind": "card",
+   "card": {
+    "type": "quote",
+    "props": {
+     "text": "You're making a huge mistake!",
+     "label": "Jim McCarthy"
+    }
+   },
+   "visual": "quote card: You're making a huge mistake!",
+   "facts": [
+    "F29"
+   ],
+   "beat": "reveal",
+   "say": "फिर मैकार्थी ने कहा कि कोहली बहुत बड़ी ग़लती कर रहे हैं, और ग़ुस्से में वहाँ से चले गए।"
+  },
+  {
+   "text": "McCarthy ke hisaab se, bag samet machine sirf karib 23 kilo ki thi, jise Sherpa utha sakte the.",
+   "kind": "still",
+   "frame": "frames/k43",
+   "visual": "The generator pack resting against a rock",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a squat dull-grey metal generator the size of a beach ball with short radiating cooling fins, strapped to a wooden pack frame, the whole pack resting against a rock at a high camp, a coil of rope beside it, medium close shot",
+   "facts": [
+    "F30"
+   ],
+   "beat": "setup",
+   "say": "मैकार्थी के हिसाब से, बैग समेत मशीन सिर्फ़ क़रीब तेईस किलो की थी, जिसे शेरपा उठा सकते थे।"
+  },
+  {
+   "text": "Par upar phanse Wangyal ki kahani alag hai.",
+   "kind": "still",
+   "frame": "frames/k40",
+   "visual": "A rope vanishing into a whiteout, a silhouette two metres away",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a fixed rope disappearing into a total whiteout on a Himalayan ridge, a single climber's silhouette barely visible two metres away, medium shot",
+   "facts": [
+    "F31"
+   ],
+   "beat": "rehook",
+   "say": "पर ऊपर फँसे वांग्याल की कहानी अलग है।"
+  },
+  {
+   "text": "Jo raasta aam taur par teen ghante ka tha, us din usme pandrah ghante lage.",
+   "kind": "card",
+   "card": {
+    "type": "split",
+    "props": {
+     "left": [
+      "Aam din",
+      "3 ghante"
+     ],
+     "right": [
+      "16 October",
+      "15 ghante"
+     ]
+    }
+   },
+   "visual": "split card: Aam din 3 ghante · 16 October 15 ghante",
+   "facts": [
+    "F31"
+   ],
+   "beat": "reveal",
+   "say": "जो रास्ता आम तौर पर तीन घंटे का था, उस दिन उसमें पंद्रह घंटे लगे।"
+  },
+  {
+   "text": "Wangyal kehte hain, aise mein aap ek extra sui bhi nahi utha sakte.",
+   "kind": "card",
+   "card": {
+    "type": "quote",
+    "props": {
+     "text": "You can't carry an extra needle.",
+     "label": "Sonam Wangyal"
+    }
+   },
+   "visual": "quote card: You can't carry an extra needle.",
+   "facts": [
+    "F31"
+   ],
+   "beat": "reveal",
+   "say": "वांग्याल कहते हैं, ऐसे में आप एक एक्स्ट्रा सुई भी नहीं उठा सकते।"
+  },
+  {
+   "text": "Toh Camp Four par, saare box barf ki ek chhoti si gufa mein dhakel diye gaye.",
+   "kind": "still",
+   "frame": "frames/k44",
+   "visual": "Climbers pushing boxes and the generator into a small ice cave",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: mountaineers of 1965 in bulky down suits, wool balaclavas and dark snow goggles that hide their faces, pushing wooden boxes and a squat dull-grey metal generator the size of a beach ball with short radiating cooling fins, strapped to a wooden pack frame into a small ice cave on a narrow ledge at a high camp in a blizzard, medium shot",
+   "facts": [
+    "F32"
+   ],
+   "beat": "setup",
+   "say": "तो कैंप फ़ोर पर, सारे बॉक्स बर्फ़ की एक छोटी सी गुफ़ा में धकेल दिए गए।"
+  },
+  {
+   "text": "Unhe lohe ke khoonton aur nylon ki rassi se baandh diya gaya.",
+   "kind": "still",
+   "frame": "frames/k45",
+   "visual": "Metal stakes in the ice, orange nylon rope lashed round the boxes",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: close view of metal stakes driven into ice and orange nylon rope lashed tight around wooden boxes inside a small ice cave, snow blowing in, close shot",
+   "facts": [
+    "F32"
+   ],
+   "beat": "setup",
+   "say": "उन्हें लोहे के खूँटों और नायलॉन की रस्सी से बाँध दिया गया।"
+  },
+  {
+   "text": "Aur sab, jitni tezi se ho saka, neeche utar aaye.",
+   "kind": "still",
+   "frame": "frames/k08",
+   "visual": "Climbers rushing down fixed ropes in a blizzard",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: mountaineers of 1965 in bulky down suits, wool balaclavas and dark snow goggles that hide their faces, descending a steep snow slope fast on fixed ropes in a blizzard, leaning into the wind, wide shot, escape",
+   "facts": [
+    "F32"
+   ],
+   "beat": "setup",
+   "say": "और सब, जितनी तेज़ी से हो सका, नीचे उतर आए।"
+  },
+  {
+   "text": "Kuch din baad, climbing ka season khatam ho gaya.",
+   "kind": "still",
+   "frame": "frames/k46",
+   "visual": "Nanda Devi's ridge under winter cloud, no tents",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: the upper ridge of Nanda Devi under heavy winter cloud, snow plastered over everything, no tents, no people, wide shot, closed",
+   "facts": [
+    "F34"
+   ],
+   "beat": "setup",
+   "say": "कुछ दिन बाद, क्लाइंबिंग का सीज़न ख़त्म हो गया।"
+  },
+  {
+   "text": "Plan tha ki sardi beetegi, toh wapas aakar machine utha lenge.",
+   "kind": "still",
+   "frame": "frames/k47",
+   "visual": "An empty base camp under deep winter snow",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a frozen Himalayan valley below Nanda Devi in deep winter, the peak in cloud, an empty base camp site buried under snow, wide shot, waiting",
+   "facts": [
+    "F34"
+   ],
+   "beat": "handoff",
+   "say": "प्लान था कि सर्दी बीतेगी, तो वापस आकर मशीन उठा लेंगे।"
+  },
+  {
+   "text": "May 1966 mein, Kohli ki team phir Camp Four ki taraf chadhi.",
+   "kind": "card",
+   "card": {
+    "type": "date",
+    "props": {
+     "big": "May 1966",
+     "sub": "Wapas Camp Four"
+    }
+   },
+   "visual": "date card: May 1966",
+   "facts": [
+    "F34"
+   ],
+   "beat": "stamp",
+   "say": "मई 1966 में, कोहली की टीम फिर कैंप फ़ोर की तरफ़ चढ़ी।"
+  },
+  {
+   "text": "Wahan jo mila, usne CIA ki neend uda di.",
+   "kind": "still",
+   "frame": "frames/k48",
+   "visual": "Climbers going back up the ridge in May under a blue sky",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: mountaineers of 1965 in bulky down suits, wool balaclavas and dark snow goggles that hide their faces, climbing back up the steep snow and rock south-west ridge of Nanda Devi in May 1966 under a clear blue sky, the summit bright above, wide shot, hope",
+   "facts": [
+    "F36"
+   ],
+   "beat": "rehook",
+   "opens": [
+    "L3"
+   ],
+   "say": "वहाँ जो मिला, उसने सीआईए की नींद उड़ा दी।"
+  },
+  {
+   "text": "Usse pehle, bas ek chhoti si baat. Jad Tak par har kahani uski jad tak jaati hai, aur yeh safar pasand aa raha ho, toh channel ko subscribe kar lijiye.",
+   "kind": "card",
+   "card": {
+    "type": "title",
+    "props": {
+     "kicker": "Jad Tak",
+     "title": "Har kahani, uski jad tak"
+    }
+   },
+   "visual": "title card: Har kahani, uski jad tak",
+   "beat": "midroll",
+   "say": "उससे पहले, बस एक छोटी सी बात। जड़ तक पर हर कहानी उसकी जड़ तक जाती है, और ये सफ़र पसंद आ रहा हो, तो चैनल को सब्सक्राइब कर लीजिए।"
+  },
+  {
+   "text": "Camp Four par generator nahi tha.",
+   "kind": "still",
+   "chapter": "Jo kabhi nahi mila",
+   "frame": "frames/k09",
+   "visual": "A bare, wind-scoured ledge high on the mountain, nothing on it",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a bare wind-scoured ledge of ice and rock high on Nanda Devi, nothing on it, fresh snow streaming off the edge, wide shot, emptiness",
+   "facts": [
+    "F35"
+   ],
+   "beat": "reveal",
+   "say": "कैंप फ़ोर पर जनरेटर नहीं था।"
+  },
+  {
+   "text": "Generator toh chhodiye, barf aur chattan ki woh poori ledge hi nahi thi, jahan use baandha gaya tha.",
+   "kind": "still",
+   "frame": "frames/k49",
+   "visual": "A fresh scar where the ledge sheared away",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a fresh scar of bare rock and broken ice where a whole ledge has sheared away from the face of Nanda Devi, a sheer drop below, wide shot, shock",
+   "facts": [
+    "F35"
+   ],
+   "beat": "reveal",
+   "closes": [
+    "L3"
+   ],
+   "say": "जनरेटर तो छोड़िए, बर्फ़ और चट्टान की वो पूरी लेज ही नहीं थी, जहाँ उसे बाँधा गया था।"
+  },
+  {
+   "text": "Bache the, bas taaron ke kuch tukde.",
+   "kind": "still",
+   "frame": "frames/k50",
+   "visual": "A few scraps of wire in hard snow",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: close view of a few short scraps of wire sticking out of hard snow on a high mountain ledge, close shot, loss",
+   "facts": [
+    "F35"
+   ],
+   "beat": "reveal",
+   "say": "बचे थे, बस तारों के कुछ टुकड़े।"
+  },
+  {
+   "text": "Lagta hai, sardi mein ek avalanche us poori ledge ko kaat kar le gaya.",
+   "kind": "still",
+   "frame": "frames/k51",
+   "visual": "A winter avalanche pouring down the face",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a huge winter avalanche pouring down the face of Nanda Devi in a cloud of snow, wide shot, overwhelming power",
+   "facts": [
+    "F35"
+   ],
+   "beat": "explainer",
+   "say": "लगता है, सर्दी में एक एवलांच उस पूरी लेज को काटकर ले गया।"
+  },
+  {
+   "text": "Kohli ko yaad tha ki CIA ke afsar ghabra gaye, aur bole ki yeh plutonium ke capsule hain.",
+   "kind": "card",
+   "card": {
+    "type": "quote",
+    "props": {
+     "text": "These are plutonium capsules!",
+     "label": "CIA ke afsar, Kohli ki yaad mein"
+    }
+   },
+   "visual": "quote card: These are plutonium capsules!",
+   "facts": [
+    "F36"
+   ],
+   "beat": "reveal",
+   "say": "कोहली को याद था कि सीआईए के अफ़सर घबरा गए, और बोले कि ये प्लूटोनियम के कैप्सूल हैं।"
+  },
+  {
+   "text": "Kohli ne baad mein kaha, ki agar unhe khatre ka andaaza hota, toh woh generator ko kabhi peeche na chhodte.",
+   "kind": "still",
+   "frame": "frames/k35",
+   "visual": "The old Kohli in his Delhi study, seen from behind",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a very old Sikh man in a white turban and a grey cardigan, seen from behind, sitting in his study in Delhi in the evening, shelves of mountaineering books and a painting of a Himalayan peak on the wall, medium shot, memory",
+   "facts": [
+    "F36"
+   ],
+   "beat": "setup",
+   "say": "कोहली ने बाद में कहा, कि अगर उन्हें ख़तरे का अंदाज़ा होता, तो वो जनरेटर को कभी पीछे न छोड़ते।"
+  },
+  {
+   "text": "1967 mein khoj hui, aur 1968 mein phir.",
+   "kind": "card",
+   "card": {
+    "type": "words",
+    "props": {
+     "items": [
+      "1967",
+      "1968"
+     ]
+    }
+   },
+   "visual": "words card: 1967 · 1968",
+   "facts": [
+    "F37"
+   ],
+   "beat": "stamp",
+   "say": "1967 में खोज हुई, और 1968 में फिर।"
+  },
+  {
+   "text": "Radiation naapne ke meter, doorbeenein, garmi pakadne wale infrared sensor, aur dhaatu dhoondhne wale mine sweeper.",
+   "kind": "card",
+   "card": {
+    "type": "words",
+    "props": {
+     "items": [
+      "Radiation meter",
+      "Doorbeen",
+      "Infrared",
+      "Mine sweeper"
+     ],
+     "vertical": true
+    }
+   },
+   "visual": "words card: Radiation meter · Doorbeen · Infrared · Mine sweeper",
+   "facts": [
+    "F37"
+   ],
+   "beat": "explainer",
+   "say": "रेडिएशन नापने के मीटर, दूरबीनें, गर्मी पकड़ने वाले इन्फ़्रारेड सेंसर, और धातु ढूँढने वाले माइन स्वीपर।"
+  },
+  {
+   "text": "Kuch nahi mila.",
+   "kind": "card",
+   "card": {
+    "type": "stamp",
+    "props": {
+     "text": "Kuch nahi mila"
+    }
+   },
+   "visual": "stamp card: Kuch nahi mila",
+   "facts": [
+    "F37"
+   ],
+   "beat": "reveal",
+   "say": "कुछ नहीं मिला।"
+  },
+  {
+   "text": "Sab jaante the ki machine isi pahad par kahin hai, par kahan, yeh koi nahi bata saka.",
+   "kind": "still",
+   "frame": "frames/k52",
+   "visual": "Deep inside a blue glacier, a crevasse falling into darkness",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: deep inside a blue Himalayan glacier, layered ice and a dark crevasse falling away into blackness, wide shot, mystery",
+   "facts": [
+    "F37"
+   ],
+   "beat": "setup",
+   "say": "सब जानते थे कि मशीन इसी पहाड़ पर कहीं है, पर कहाँ, ये कोई नहीं बता सका।"
+  },
+  {
+   "text": "Iska ek ishaara mila, paas ki ek doosri choti, Nanda Kot se.",
+   "kind": "still",
+   "frame": "frames/k53",
+   "visual": "Nanda Kot across a valley",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: Nanda Kot, a broad snow-capped Himalayan peak with a flat icy shoulder near its summit, seen across a deep valley, clear morning, wide shot",
+   "facts": [
+    "F39"
+   ],
+   "beat": "rehook",
+   "opens": [
+    "L4"
+   ],
+   "say": "इसका एक इशारा मिला, पास की एक दूसरी चोटी, नंदा कोट से।"
+  },
+  {
+   "text": "1967 mein wahan ek aur aisi hi machine lagaayi gayi, aur woh kuch mahine chali bhi.",
+   "kind": "still",
+   "frame": "frames/k54",
+   "visual": "A small station on an ice shelf: generator, antenna, boxes",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a small monitoring station on a flat ice shelf near a Himalayan summit in 1967: a finned metal generator, a short antenna and two metal boxes in the snow, mountaineers of 1965 in bulky down suits, wool balaclavas and dark snow goggles that hide their faces finishing the work, wide shot",
+   "facts": [
+    "F39"
+   ],
+   "beat": "setup",
+   "say": "1967 में वहाँ एक और ऐसी ही मशीन लगाई गई, और वो कुछ महीने चली भी।"
+  },
+  {
+   "text": "Phir uske signal aane band ho gaye.",
+   "kind": "still",
+   "frame": "frames/k55",
+   "visual": "An antenna tip just poking out of deep snow",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: the tip of a short metal antenna just poking out of deep fresh snow on a flat ice shelf, the rest buried, grey sky, close-medium shot, silence",
+   "facts": [
+    "F39",
+    "F40"
+   ],
+   "beat": "escalation",
+   "say": "फिर उसके सिग्नल आने बंद हो गए।"
+  },
+  {
+   "text": "1968 mein Harish Rawat ki team use dekhne pahunchi, toh wahan kuch bhi nahi dikha.",
+   "kind": "card",
+   "card": {
+    "type": "date",
+    "props": {
+     "big": "1968",
+     "sub": "Nanda Kot"
+    }
+   },
+   "visual": "date card: 1968",
+   "facts": [
+    "F40"
+   ],
+   "beat": "stamp",
+   "say": "1968 में हरीश रावत की टीम उसे देखने पहुँची, तो वहाँ कुछ भी नहीं दिखा।"
+  },
+  {
+   "text": "Unhone barf khodi.",
+   "kind": "still",
+   "frame": "frames/k56",
+   "visual": "Climbers digging into the snow on the ice shelf",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: mountaineers of 1965 in bulky down suits, wool balaclavas and dark snow goggles that hide their faces, digging into deep snow with ice axes and shovels on a flat ice shelf near a summit in 1968, medium shot",
+   "facts": [
+    "F40"
+   ],
+   "beat": "setup",
+   "say": "उन्होंने बर्फ़ खोदी।"
+  },
+  {
+   "text": "Kuch feet neeche ek gol gufa thi, aur uske beech mein rakha tha, garam generator.",
+   "kind": "still",
+   "frame": "frames/k57",
+   "visual": "A dome-shaped cave melted in the snow, the generator in its middle",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a round dome-shaped cave melted inside deep snow, smooth wet walls, and in the middle a finned metal generator with faint steam rising from it, daylight falling through the hole above, medium shot, eerie",
+   "facts": [
+    "F40"
+   ],
+   "beat": "reveal",
+   "say": "कुछ फ़ीट नीचे एक गोल गुफ़ा थी, और उसके बीच में रखा था, गरम जनरेटर।"
+  },
+  {
+   "text": "Uski garmi ne chaaron taraf aath feet tak barf pighla di thi.",
+   "kind": "card",
+   "card": {
+    "type": "figure",
+    "props": {
+     "num": 8,
+     "unit": "feet",
+     "sub": "har taraf pighli barf"
+    }
+   },
+   "visual": "figure card: 8 feet (har taraf pighli barf)",
+   "facts": [
+    "F40"
+   ],
+   "beat": "reveal",
+   "say": "उसकी गर्मी ने चारों तरफ़ आठ फ़ीट तक बर्फ़ पिघला दी थी।"
+  },
+  {
+   "text": "Yaani yeh machine apni hi garmi se, barf mein khud ko dafnaati jaati hai.",
+   "kind": "still",
+   "frame": "frames/k52",
+   "visual": "Deep inside a blue glacier, a crevasse falling into darkness",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: deep inside a blue Himalayan glacier, layered ice and a dark crevasse falling away into blackness, wide shot, mystery",
+   "facts": [
+    "F38",
+    "F40"
+   ],
+   "beat": "reveal",
+   "closes": [
+    "L4"
+   ],
+   "say": "यानी ये मशीन अपनी ही गर्मी से, बर्फ़ में ख़ुद को दफ़नाती जाती है।"
+  },
+  {
+   "text": "McCarthy maante hain ki Nanda Devi wala generator bhi aise hi, glacier ki sabse gehri jagah mein dhans gaya.",
+   "kind": "card",
+   "card": {
+    "type": "quote",
+    "props": {
+     "text": "It buried itself in the deepest part of the glacier.",
+     "label": "Jim McCarthy"
+    }
+   },
+   "visual": "quote card: It buried itself in the deepest part of the glacier.",
+   "facts": [
+    "F38"
+   ],
+   "beat": "setup",
+   "say": "मैकार्थी मानते हैं कि नंदा देवी वाला जनरेटर भी ऐसे ही, ग्लेशियर की सबसे गहरी जगह में धँस गया।"
+  },
+  {
+   "text": "Aur saalon tak, yeh raaz bhi barf ke neeche daba raha.",
+   "kind": "still",
+   "frame": "frames/k58",
+   "visual": "Nanda Devi under a starry night sky",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: Nanda Devi under a cold night sky full of stars, the peak a pale silhouette, wide shot, a silent secret",
+   "facts": [
+    "F41"
+   ],
+   "beat": "handoff",
+   "say": "और सालों तक, ये राज़ भी बर्फ़ के नीचे दबा रहा।"
+  },
+  {
+   "text": "Terah saal baad, 12 April 1978 ko, America ke patrakar Howard Kohn ne yeh kahani chhaap di.",
+   "kind": "card",
+   "card": {
+    "type": "date",
+    "props": {
+     "big": "12 April 1978",
+     "sub": "The Nanda Devi Caper, Outside magazine"
+    }
+   },
+   "visual": "date card: 12 April 1978",
+   "facts": [
+    "F41"
+   ],
+   "beat": "stamp",
+   "say": "तेरह साल बाद, 12 अप्रैल 1978 को, अमेरिका के पत्रकार हॉवर्ड कोन ने ये कहानी छाप दी।"
+  },
+  {
+   "text": "Bharat mein hungama mach gaya.",
+   "kind": "still",
+   "frame": "frames/k59",
+   "visual": "A 1978 street protest in Delhi with blank placards",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a crowd of Indian protesters on a Delhi street in 1978, men in kurtas and women in saris holding blank placards and raising fists, dusty light, wide shot, anger",
+   "facts": [
+    "F42"
+   ],
+   "beat": "reveal",
+   "say": "भारत में हंगामा मच गया।"
+  },
+  {
+   "text": "Sadkon par takhtiyaan thin, ki CIA hamaare paani mein zehar ghol rahi hai.",
+   "kind": "card",
+   "card": {
+    "type": "quote",
+    "props": {
+     "text": "CIA is poisoning our waters.",
+     "label": "1978, Bharat ki sadkon par"
+    }
+   },
+   "visual": "quote card: CIA is poisoning our waters.",
+   "facts": [
+    "F42"
+   ],
+   "beat": "setup",
+   "say": "सड़कों पर तख़्तियाँ थीं, कि सीआईए हमारे पानी में ज़हर घोल रही है।"
+  },
+  {
+   "text": "Sansad mein vipaksh ne Pradhan Mantri Morarji Desai par, CIA ka saath dene ka aarop lagaya.",
+   "kind": "still",
+   "frame": "frames/k60",
+   "visual": "India's Parliament in uproar, 1978, from the back",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: the interior of India's Parliament in 1978, rows of members in white kurtas and Gandhi caps on green benches, several standing and shouting, wide shot from the back of the chamber, uproar",
+   "facts": [
+    "F42"
+   ],
+   "beat": "setup",
+   "say": "संसद में विपक्ष ने प्रधानमंत्री मोरारजी देसाई पर, सीआईए का साथ देने का आरोप लगाया।"
+  },
+  {
+   "text": "Desai ne kaha ki ghabraane ki koi baat nahi hai, par poori tasalli ke liye experts ki ek committee banegi.",
+   "kind": "still",
+   "frame": "frames/k61",
+   "visual": "An elderly statesman in a Gandhi cap rising to speak, seen from behind",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: an elderly Indian statesman in a white Gandhi cap and a white kurta, seen from behind, standing to speak in Parliament in 1978, rows of members facing him, medium shot",
+   "facts": [
+    "F43"
+   ],
+   "beat": "setup",
+   "say": "देसाई ने कहा कि घबराने की कोई बात नहीं है, पर पूरी तसल्ली के लिए एक्सपर्ट्स की एक कमेटी बनेगी।"
+  },
+  {
+   "text": "Committee dekhegi ki hamaari pavitra Ganga ke paani ko koi khatra toh nahi.",
+   "kind": "card",
+   "card": {
+    "type": "quote",
+    "props": {
+     "text": "the waters of our sacred river Ganga",
+     "label": "Morarji Desai, sansad mein, 1978"
+    }
+   },
+   "visual": "quote card: the waters of our sacred river Ganga",
+   "facts": [
+    "F43"
+   ],
+   "beat": "explainer",
+   "say": "कमेटी देखेगी कि हमारी पवित्र गंगा के पानी को कोई ख़तरा तो नहीं।"
+  },
+  {
+   "text": "Apne bayaan mein unhone CIA ka naam tak nahi liya.",
+   "kind": "still",
+   "frame": "frames/k61",
+   "visual": "An elderly statesman in a Gandhi cap rising to speak, seen from behind",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: an elderly Indian statesman in a white Gandhi cap and a white kurta, seen from behind, standing to speak in Parliament in 1978, rows of members facing him, medium shot",
+   "facts": [
+    "F43"
+   ],
+   "beat": "reveal",
+   "say": "अपने बयान में उन्होंने सीआईए का नाम तक नहीं लिया।"
+  },
+  {
+   "text": "Kuch hafte baad, America ke Rashtrapati Jimmy Carter ne Desai ko ek gupt chitthi likhi, aur unki taareef ki.",
+   "kind": "card",
+   "card": {
+    "type": "quote",
+    "props": {
+     "text": "May I express my admiration and appreciation for the manner in which you handled the Himalayan device problem.",
+     "label": "Jimmy Carter, 8 May 1978"
+    }
+   },
+   "visual": "quote card: May I express my admiration and appreciation for the manner in which you handled the Himalayan device problem.",
+   "facts": [
+    "F44"
+   ],
+   "beat": "reveal",
+   "say": "कुछ हफ़्ते बाद, अमेरिका के राष्ट्रपति जिमी कार्टर ने देसाई को एक गुप्त चिट्ठी लिखी, और उनकी तारीफ़ की।"
+  },
+  {
+   "text": "1979 mein committee ne bataaya, ki machine ab bhi laapata hai, par paani mein radiation ka koi nishaan nahi mila.",
+   "kind": "card",
+   "card": {
+    "type": "split",
+    "props": {
+     "left": [
+      "Machine",
+      "ab bhi laapata"
+     ],
+     "right": [
+      "Ganga ka paani",
+      "koi nishaan nahi"
+     ]
+    }
+   },
+   "visual": "split card: Machine ab bhi laapata · Ganga ka paani koi nishaan nahi",
+   "facts": [
+    "F45"
+   ],
+   "beat": "reveal",
+   "say": "1979 में कमेटी ने बताया, कि मशीन अब भी लापता है, पर पानी में रेडिएशन का कोई निशान नहीं मिला।"
+  },
+  {
+   "text": "Lagta tha, yeh kahani bhi ab barf mein hamesha ke liye dab gayi.",
+   "kind": "still",
+   "frame": "frames/k62",
+   "visual": "The empty Nanda Devi Sanctuary in evening light",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: the Nanda Devi Sanctuary in silence, a ring of snow peaks above empty meadows, no people, soft evening light, wide shot, forgotten",
+   "beat": "handoff",
+   "say": "लगता था, ये कहानी भी अब बर्फ़ में हमेशा के लिए दब गई।"
+  },
+  {
+   "text": "7 February 2021.",
+   "kind": "card",
+   "card": {
+    "type": "date",
+    "props": {
+     "big": "7 February 2021",
+     "sub": "Raini, Chamoli"
+    }
+   },
+   "visual": "date card: 7 February 2021",
+   "facts": [
+    "F47"
+   ],
+   "beat": "stamp",
+   "say": "7 फ़रवरी 2021।"
+  },
+  {
+   "text": "Raini gaon mein, Amrita Singh apne parivaar ke reshham ke keedon wale khet mein khaad daal rahi thin.",
+   "kind": "still",
+   "frame": "frames/k63",
+   "visual": "A village woman spreading fertiliser on a terrace above the gorge",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a Garhwali village woman in a shawl, seen from behind, spreading fertiliser by hand on a small terraced field on a steep slope above a river gorge, February morning, wide shot",
+   "facts": [
+    "F47"
+   ],
+   "beat": "setup",
+   "say": "रैणी गाँव में, अमृता सिंह अपने परिवार के रेशम के कीड़ों वाले खेत में खाद डाल रही थीं।"
+  },
+  {
+   "text": "Tabhi Nanda Devi ke paas ek pahad se, chattan ka ek bahut bada tukda toot kar gira.",
+   "kind": "still",
+   "frame": "frames/k64",
+   "visual": "A giant wedge of rock and ice breaking off a mountainside",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a giant wedge of rock and ice breaking away from a Himalayan mountainside high above a narrow gorge, dust exploding, wide shot",
+   "facts": [
+    "F47"
+   ],
+   "beat": "escalation",
+   "say": "तभी नंदा देवी के पास एक पहाड़ से, चट्टान का एक बहुत बड़ा टुकड़ा टूटकर गिरा।"
+  },
+  {
+   "text": "Paani, keechad, barf aur pattharon ka ek sailaab, Rishiganga ki ghaati mein daud pada.",
+   "kind": "still",
+   "frame": "frames/k65",
+   "visual": "A surge of water, mud and boulders through the Rishiganga gorge",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a roaring surge of grey water, mud, ice and boulders thundering through the narrow Rishiganga gorge, wide shot, terror",
+   "facts": [
+    "F47"
+   ],
+   "beat": "escalation",
+   "say": "पानी, कीचड़, बर्फ़ और पत्थरों का एक सैलाब, ऋषिगंगा की घाटी में दौड़ पड़ा।"
+  },
+  {
+   "text": "Gaon waale chilla kar unhe bhaagne ko keh rahe the.",
+   "kind": "still",
+   "frame": "frames/k66",
+   "visual": "Villagers on a hillside shouting and waving toward the valley",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: Garhwali villagers on a steep hillside in winter clothes shouting and waving their arms toward the valley below, seen from behind, wide shot, panic",
+   "facts": [
+    "F47"
+   ],
+   "beat": "escalation",
+   "say": "गाँव वाले चिल्लाकर उन्हें भागने को कह रहे थे।"
+  },
+  {
+   "text": "Par der ho chuki thi, aur Amrita us sailaab mein beh gayin.",
+   "kind": "still",
+   "frame": "frames/k67",
+   "visual": "Terraces and riverbank buried in grey mud and boulders",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: terraced fields and a riverbank buried under grey mud and boulders after a flash flood in the Rishiganga valley, broken trees, wide shot, grief",
+   "facts": [
+    "F47"
+   ],
+   "beat": "reveal",
+   "say": "पर देर हो चुकी थी, और अमृता उस सैलाब में बह गईं।"
+  },
+  {
+   "text": "Do sau se zyada log maare gaye.",
+   "kind": "card",
+   "card": {
+    "type": "figure",
+    "props": {
+     "num": 200,
+     "unit": "se zyada log",
+     "sub": "7 February 2021"
+    }
+   },
+   "visual": "figure card: 200 se zyada log (7 February 2021)",
+   "facts": [
+    "F47"
+   ],
+   "beat": "reveal",
+   "say": "दो सौ से ज़्यादा लोग मारे गए।"
+  },
+  {
+   "text": "Dilli mein, Kohli ko ek hi baat soojhi.",
+   "kind": "still",
+   "frame": "frames/k35",
+   "visual": "The old Kohli in his Delhi study, seen from behind",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a very old Sikh man in a white turban and a grey cardigan, seen from behind, sitting in his study in Delhi in the evening, shelves of mountaineering books and a painting of a Himalayan peak on the wall, medium shot, memory",
+   "facts": [
+    "F48"
+   ],
+   "beat": "setup",
+   "say": "दिल्ली में, कोहली को एक ही बात सूझी।"
+  },
+  {
+   "text": "Unhe laga ki yeh usi generator ki garmi ki wajah se hua hai, haalaanki unke paas koi saboot nahi tha.",
+   "kind": "card",
+   "card": {
+    "type": "quote",
+    "props": {
+     "text": "It has to be that generator. What else can there be?",
+     "label": "Captain M.S. Kohli"
+    }
+   },
+   "visual": "quote card: It has to be that generator. What else can there be?",
+   "facts": [
+    "F48"
+   ],
+   "beat": "reveal",
+   "say": "उन्हें लगा कि ये उसी जनरेटर की गर्मी की वजह से हुआ है, हालाँकि उनके पास कोई सबूत नहीं था।"
+  },
+  {
+   "text": "Kuch vaigyanikon ke mutabik, asli wajah thi badhti garmi, jisne glacier mein ek badi daraar daal di thi.",
+   "kind": "still",
+   "frame": "frames/k68",
+   "visual": "A huge crack across a glacier",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a huge crack running across a Himalayan glacier and the rock above it, meltwater streaks, wide shot, fragile",
+   "facts": [
+    "F49"
+   ],
+   "beat": "explainer",
+   "say": "कुछ वैज्ञानिकों के मुताबिक़, असली वजह थी बढ़ती गर्मी, जिसने ग्लेशियर में एक बड़ी दरार डाल दी थी।"
+  },
+  {
+   "text": "Raini ke kisaan Dhan Singh Rana ne bhi yeh baat maan li thi.",
+   "kind": "still",
+   "frame": "frames/k69",
+   "visual": "An old farmer on his terrace looking up at the peaks, seen from behind",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: an old Garhwali farmer in a woollen jacket and cap, seen from behind, standing on his terrace looking up at the snow peaks above Raini, wide shot, thoughtful",
+   "facts": [
+    "F50"
+   ],
+   "beat": "setup",
+   "say": "रैणी के किसान धन सिंह राणा ने भी ये बात मान ली थी।"
+  },
+  {
+   "text": "Phir bhi unka kehna tha, ki machine phate ya na phate, woh wahan hai, aur yahi baat dar paida karti hai.",
+   "kind": "card",
+   "card": {
+    "type": "quote",
+    "props": {
+     "text": "Even if the device doesn't explode, it is still out there, and that in itself creates a sense of fear.",
+     "label": "Dhan Singh Rana, Raini"
+    }
+   },
+   "visual": "quote card: Even if the device doesn't explode, it is still out there, and that in itself creates a sense of fear.",
+   "facts": [
+    "F50"
+   ],
+   "beat": "reveal",
+   "say": "फिर भी उनका कहना था, कि मशीन फटे या न फटे, वो वहाँ है, और यही बात डर पैदा करती है।"
+  },
+  {
+   "text": "Woh puchhte the, ki agar insaan chaand tak ja sakta hai, toh yeh machine kyun nahi dhoondh sakta?",
+   "kind": "card",
+   "card": {
+    "type": "quote",
+    "props": {
+     "text": "If people can go to the moon, why can't they find out what happened to this device?",
+     "label": "Dhan Singh Rana"
+    }
+   },
+   "visual": "quote card: If people can go to the moon, why can't they find out what happened to this device?",
+   "facts": [
+    "F50"
+   ],
+   "beat": "question",
+   "say": "वो पूछते थे, कि अगर इंसान चाँद तक जा सकता है, तो ये मशीन क्यों नहीं ढूँढ सकता?"
+  },
+  {
+   "text": "Aur un Sherpaon ka kya hua, jo raaton ko un garam capsulon se chipak kar sote the?",
+   "kind": "still",
+   "frame": "frames/k70",
+   "visual": "An empty tent at night, a ring pressed in the snow where men slept",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: an empty canvas tent at a high camp at night, frost on the walls, a ring pressed into the snow floor where people had slept close together, medium shot, absence",
+   "facts": [
+    "F52"
+   ],
+   "beat": "question",
+   "opens": [
+    "L5"
+   ],
+   "say": "और उन शेरपाओं का क्या हुआ, जो रातों को उन गरम कैप्सूलों से चिपककर सोते थे?"
+  },
+  {
+   "text": "Iska koi record nahi hai.",
+   "kind": "still",
+   "frame": "frames/k71",
+   "visual": "Old load frames and tumplines against a stone wall",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: old wooden load frames and woven head straps of Sherpa porters leaning against a stone wall in a Himalayan village, no people, medium shot, forgotten",
+   "facts": [
+    "F52"
+   ],
+   "beat": "reveal",
+   "closes": [
+    "L5"
+   ],
+   "say": "इसका कोई रिकॉर्ड नहीं है।"
+  },
+  {
+   "text": "Jim McCarthy ko 1971 mein cancer hua, aur woh iska zimmedaar usi generator ko maante hain.",
+   "kind": "still",
+   "frame": "frames/k72",
+   "visual": "A red down jacket hanging alone on a hook",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a faded red down jacket hanging alone on a hook in a dim American house, light through a window, medium shot, quiet",
+   "facts": [
+    "F51"
+   ],
+   "beat": "setup",
+   "say": "जिम मैकार्थी को 1971 में कैंसर हुआ, और वो इसका ज़िम्मेदार उसी जनरेटर को मानते हैं।"
+  },
+  {
+   "text": "Kohli ka June 2025 mein dehaant ho gaya.",
+   "kind": "still",
+   "frame": "frames/k73",
+   "visual": "Climbing medals and a mountain painting in a quiet hallway, an empty chair",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a glass-fronted chest of climbing medals and a painting of a Himalayan peak in a quiet Delhi hallway in the evening, an empty chair, medium shot, farewell",
+   "facts": [
+    "F12"
+   ],
+   "beat": "setup",
+   "say": "कोहली का जून 2025 में देहांत हो गया।"
+  },
+  {
+   "text": "Jaane se pehle unhone kaha tha, ki yeh poora mission unki zindagi ka ek dukh bhara adhyaay hai.",
+   "kind": "card",
+   "card": {
+    "type": "quote",
+    "props": {
+     "text": "The whole thing is a sad chapter in my life.",
+     "label": "Captain M.S. Kohli"
+    }
+   },
+   "visual": "quote card: The whole thing is a sad chapter in my life.",
+   "facts": [
+    "F53"
+   ],
+   "beat": "reveal",
+   "say": "जाने से पहले उन्होंने कहा था, कि ये पूरा मिशन उनकी ज़िंदगी का एक दुख भरा अध्याय है।"
+  },
+  {
+   "text": "Toh woh machine aaj kahan hai?",
+   "kind": "still",
+   "frame": "frames/k52",
+   "visual": "Deep inside a blue glacier, a crevasse falling into darkness",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: deep inside a blue Himalayan glacier, layered ice and a dark crevasse falling away into blackness, wide shot, mystery",
+   "facts": [
+    "F35"
+   ],
+   "beat": "question",
+   "say": "तो वो मशीन आज कहाँ है?"
+  },
+  {
+   "text": "Sach yeh hai, ki koi nahi jaanta.",
+   "kind": "still",
+   "frame": "frames/k74",
+   "visual": "The white glacier at the foot of Nanda Devi fading into mist",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: the white glacier at the foot of Nanda Devi stretching into mist, no people, wide shot, unanswerable",
+   "facts": [
+    "F37",
+    "F55"
+   ],
+   "beat": "reveal",
+   "closes": [
+    "L0"
+   ],
+   "say": "सच ये है, कि कोई नहीं जानता।"
+  },
+  {
+   "text": "January 2026 mein Bharat ke Videsh Mantralaya ne bhi yahi kaha, ki aisa kuch nahi mila.",
+   "kind": "card",
+   "card": {
+    "type": "quote",
+    "props": {
+     "text": "My understanding is that there is nothing of that sort … was found.",
+     "label": "Videsh Mantralaya, January 2026"
+    }
+   },
+   "visual": "quote card: My understanding is that there is nothing of that sort … was found.",
+   "facts": [
+    "F55"
+   ],
+   "beat": "setup",
+   "say": "जनवरी 2026 में भारत के विदेश मंत्रालय ने भी यही कहा, कि ऐसा कुछ नहीं मिला।"
+  },
+  {
+   "text": "Zyadatar log maante hain ki woh apni hi garmi se, glacier mein kahin gehre dhans gayi hai.",
+   "kind": "still",
+   "frame": "frames/k52",
+   "visual": "Deep inside a blue glacier, a crevasse falling into darkness",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: deep inside a blue Himalayan glacier, layered ice and a dark crevasse falling away into blackness, wide shot, mystery",
+   "facts": [
+    "F38",
+    "F40"
+   ],
+   "beat": "explainer",
+   "say": "ज़्यादातर लोग मानते हैं कि वो अपनी ही गर्मी से, ग्लेशियर में कहीं गहरे धँस गई है।"
+  },
+  {
+   "text": "Woh bomb ki tarah phat nahi sakti, kyunki usme visphot ka koi trigger hi nahi hai.",
+   "kind": "card",
+   "card": {
+    "type": "split",
+    "props": {
+     "left": [
+      "Visphot",
+      "nahi hoga"
+     ],
+     "right": [
+      "Ganga",
+      "khatra bahut kam"
+     ]
+    }
+   },
+   "visual": "split card: Visphot nahi hoga · Ganga khatra bahut kam",
+   "facts": [
+    "F10"
+   ],
+   "beat": "reveal",
+   "say": "वो बम की तरह फट नहीं सकती, क्योंकि उसमें विस्फोट का कोई ट्रिगर ही नहीं है।"
+  },
+  {
+   "text": "Aur vaigyanik kehte hain, ki Ganga ke itne paani mein uska asar na ke barabar hoga.",
+   "kind": "still",
+   "frame": "frames/k75",
+   "visual": "The Alaknanda roaring through a Garhwal gorge",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: the Alaknanda river roaring through a deep Garhwal gorge toward the plains, white water, wide shot, life",
+   "facts": [
+    "F45",
+    "F56"
+   ],
+   "beat": "explainer",
+   "say": "और वैज्ञानिक कहते हैं, कि गंगा के इतने पानी में उसका असर न के बराबर होगा।"
+  },
+  {
+   "text": "Asli dar kahin aur hai.",
+   "kind": "still",
+   "frame": "frames/k76",
+   "visual": "A melting glacier snout today, a river pouring out",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: the snout of a melting Himalayan glacier today, grey ice cliffs dripping, a river pouring out from beneath it, wide shot",
+   "facts": [
+    "F57"
+   ],
+   "beat": "rehook",
+   "say": "असली डर कहीं और है।"
+  },
+  {
+   "text": "Plutonium-238 ki aadhi umr 88 saal hai, yaani 2053 mein bhi usme aadha plutonium bacha hoga.",
+   "kind": "card",
+   "card": {
+    "type": "figure",
+    "props": {
+     "num": 88,
+     "unit": "saal",
+     "sub": "Plutonium-238 ki aadhi umr"
+    }
+   },
+   "visual": "figure card: 88 saal (Plutonium-238 ki aadhi umr)",
+   "facts": [
+    "F11"
+   ],
+   "beat": "reveal",
+   "say": "प्लूटोनियम दो सौ अड़तीस की आधी उम्र अठासी साल है, यानी 2053 में भी उसमें आधा प्लूटोनियम बचा होगा।"
+  },
+  {
+   "text": "Aur Himalaya ke glacier ab tezi se pighal rahe hain.",
+   "kind": "still",
+   "frame": "frames/k76",
+   "visual": "A melting glacier snout today, a river pouring out",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: the snout of a melting Himalayan glacier today, grey ice cliffs dripping, a river pouring out from beneath it, wide shot",
+   "facts": [
+    "F57"
+   ],
+   "beat": "setup",
+   "say": "और हिमालय के ग्लेशियर अब तेज़ी से पिघल रहे हैं।"
+  },
+  {
+   "text": "Ek din woh machine barf se baahar aa sakti hai, aur kisi ke bhi haath lag sakti hai.",
+   "kind": "still",
+   "frame": "frames/k77",
+   "visual": "The finned generator half out of melting ice",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a finned metal generator half emerging from melting grey ice on a glacier, water trickling around it, close-medium shot, ominous",
+   "facts": [
+    "F57"
+   ],
+   "beat": "reveal",
+   "say": "एक दिन वो मशीन बर्फ़ से बाहर आ सकती है, और किसी के भी हाथ लग सकती है।"
+  },
+  {
+   "text": "Isiliye Uttarakhand ke mantri Satpal Maharaj chaahte hain, ki ise khod kar nikaala jaaye, taaki yeh dar khatam ho.",
+   "kind": "card",
+   "card": {
+    "type": "quote",
+    "props": {
+     "text": "Once and for all, this device must be excavated and the fears put to rest.",
+     "label": "Satpal Maharaj, Uttarakhand"
+    }
+   },
+   "visual": "quote card: Once and for all, this device must be excavated and the fears put to rest.",
+   "facts": [
+    "F54"
+   ],
+   "beat": "setup",
+   "say": "इसीलिए उत्तराखंड के मंत्री सतपाल महाराज चाहते हैं, कि इसे खोदकर निकाला जाए, ताकि ये डर ख़त्म हो।"
+  },
+  {
+   "text": "Par America ki sarkar, aaj bhi is mission par chup hai.",
+   "kind": "still",
+   "frame": "frames/k78",
+   "visual": "A closed government door at dusk, one lit window",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: the closed heavy door of a government building at dusk, a single lit window above, no people, medium shot, silence",
+   "facts": [
+    "F58"
+   ],
+   "beat": "reveal",
+   "say": "पर अमेरिका की सरकार, आज भी इस मिशन पर चुप है।"
+  },
+  {
+   "text": "1965 mein isi machine ki garmi, barfeeli raaton mein Sherpaon ka sahaara thi.",
+   "kind": "still",
+   "frame": "frames/k33",
+   "visual": "Sherpas asleep in a tent, huddled around the generator",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: night inside a canvas tent at a high camp in 1965, Sherpa porters of 1965 in thick wool sweaters, quilted jackets and wool caps asleep huddled close around a small finned metal generator in the middle, the light of one candle lantern, frost on the tent walls, medium shot, tender and uneasy",
+   "facts": [
+    "F22"
+   ],
+   "beat": "callback",
+   "say": "1965 में इसी मशीन की गर्मी, बर्फ़ीली रातों में शेरपाओं का सहारा थी।"
+  },
+  {
+   "text": "Wahi garmi use saal-dar-saal, barf mein aur gehra le jaati rahi.",
+   "kind": "still",
+   "frame": "frames/k52",
+   "visual": "Deep inside a blue glacier, a crevasse falling into darkness",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: deep inside a blue Himalayan glacier, layered ice and a dark crevasse falling away into blackness, wide shot, mystery",
+   "facts": [
+    "F38",
+    "F40"
+   ],
+   "beat": "callback",
+   "say": "वही गर्मी उसे साल-दर-साल, बर्फ़ में और गहरा ले जाती रही।"
+  },
+  {
+   "text": "Aur ho sakta hai, ek din kisi gaon wale ko pighalti barf mein ek ajeeb si dhaatu ki machine mile.",
+   "kind": "still",
+   "frame": "frames/k79",
+   "visual": "A villager crouching on a melting glacier, reaching toward a finned object",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: a Garhwali villager in a woollen jacket, seen from behind, crouching on a melting glacier and reaching toward a strange finned metal object half buried in the snow, wide shot",
+   "facts": [
+    "F57"
+   ],
+   "beat": "callback",
+   "say": "और हो सकता है, एक दिन किसी गाँव वाले को पिघलती बर्फ़ में एक अजीब सी धातु की मशीन मिले।"
+  },
+  {
+   "text": "Chhoone mein, ab bhi garam.",
+   "kind": "still",
+   "frame": "frames/k80",
+   "visual": "A hand on the finned object, the snow melted round it",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: close view of a bare weathered hand resting on a finned metal object in the snow, the snow around it melted into a small wet ring, faint vapour rising, close shot",
+   "facts": [
+    "F57",
+    "F11"
+   ],
+   "beat": "payoff",
+   "say": "छूने में, अब भी गरम।"
+  },
+  {
+   "text": "Aapko kya lagta hai, is machine ko dhoondh kar nikaalna chahiye, ya barf mein hi rehne dena chahiye?",
+   "kind": "card",
+   "card": {
+    "type": "question",
+    "props": {
+     "text": "Dhoondhein, ya barf mein rehne dein?"
+    }
+   },
+   "visual": "question card: Dhoondhein, ya barf mein rehne dein?",
+   "beat": "question",
+   "say": "आपको क्या लगता है, इस मशीन को ढूँढकर निकालना चाहिए, या बर्फ़ में ही रहने देना चाहिए?"
+  },
+  {
+   "text": "Apna jawab neeche comment mein likhiye.",
+   "kind": "still",
+   "frame": "frames/k12",
+   "visual": "Raini today, houses above the Rishiganga gorge",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, muted colour grade with deep forest greens, earthy browns and warm cream highlights, one small warm amber light source. Quiet, respectful, dignified documentary mood. No text, no letters, no logos, no watermark, no borders, no halo, no glowing effects, no added religious symbols. Scene: present-day Raini village in Chamoli, Uttarakhand: stone and slate houses clinging to a steep slope above the Rishiganga gorge, terraced fields, the snow peaks of the Nanda Devi range behind, overcast, wide shot, quiet unease",
+   "beat": "cta",
+   "say": "अपना जवाब नीचे कमेंट में लिखिए।"
+  },
+  {
+   "text": "Kahani achhi lagi ho, toh like kijiye, aur Jad Tak ko subscribe kar lijiye.",
+   "kind": "card",
+   "card": {
+    "type": "title",
+    "props": {
+     "kicker": "Jad Tak",
+     "title": "Subscribe kijiye",
+     "sub": "Har kahani, uski jad tak"
+    }
+   },
+   "visual": "title card: Subscribe kijiye",
+   "beat": "cta",
+   "say": "कहानी अच्छी लगी हो, तो लाइक कीजिए, और जड़ तक को सब्सक्राइब कर लीजिए।"
+  },
+  {
+   "text": "Aur isi pahad ki ek aur kahani, sau saal pehle sardi mein poore gaon kahan chale jaate the, woh video yahan dekhiye.",
+   "kind": "card",
+   "card": {
+    "type": "title",
+    "props": {
+     "kicker": "Agli video",
+     "title": "Sardi mein pahad ke gaon kahan jaate the?"
+    }
+   },
+   "visual": "title card: Sardi mein pahad ke gaon kahan jaate the?",
+   "beat": "cta",
+   "say": "और इसी पहाड़ की एक और कहानी, सौ साल पहले सर्दी में पूरे गाँव कहाँ चले जाते थे, वो वीडियो यहाँ देखिए।"
+  },
+  {
+   "text": "Agli kahani mein phir milenge, ek naye sawal ke saath.",
+   "kind": "card",
+   "card": {
+    "type": "title",
+    "props": {
+     "title": "Jad Tak",
+     "sub": "Agli kahani mein phir milenge"
+    }
+   },
+   "visual": "title card: Jad Tak",
+   "beat": "signoff",
+   "say": "अगली कहानी में फिर मिलेंगे, एक नए सवाल के साथ।"
+  }
+ ]
+}

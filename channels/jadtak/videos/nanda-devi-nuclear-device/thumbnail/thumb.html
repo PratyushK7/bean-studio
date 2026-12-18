@@ -1,0 +1,45 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- Jad Tak thumbnails for "Nanda Devi par khoya CIA ka nuclear device": ChatGPT art (gpt/images/002..004, the video's device
+     sheet attached) + code text, the pahad layout that drew a 4.8% CTR.
+     ?v=1 A: the machine still glowing under the glacier (the payoff no competitor shows)
+     ?v=2 B: the competitors' winning layout: the peak, the glowing machine, "60 साल से लापता"
+     ?v=3 C: the opening scene: climbers coming down in the storm, the machine left behind -->
+<style>
+@font-face { font-family: Khand; src: url(fonts/Khand-Bold.ttf); }
+html, body { margin: 0; width: 1280px; height: 720px; overflow: hidden; background: #000; }
+.f { position: absolute; inset: 0; }
+.bg { position: absolute; inset: 0; background-size: cover; background-position: center; }
+.t { position: absolute; font-family: Khand; line-height: .92; white-space: nowrap; }
+.gold { background: linear-gradient(#fff3b0, #ffc928 45%, #ff8a00); -webkit-background-clip: text; background-clip: text; color: transparent;
+        padding-top: .3em; margin-top: -.3em; filter: drop-shadow(0 0 2px #2a0d00) drop-shadow(5px 6px 0 #2a0d00) drop-shadow(0 0 18px rgba(0,0,0,.6)); }
+.white { color: #fff; filter: drop-shadow(4px 5px 0 #1a0800) drop-shadow(0 0 14px rgba(0,0,0,.7)); }
+.ice { background: linear-gradient(#ffffff, #d8f1ff 50%, #8fd3ff); -webkit-background-clip: text; background-clip: text; color: transparent;
+       padding-top: .3em; margin-top: -.3em; filter: drop-shadow(0 0 2px #001a2a) drop-shadow(5px 6px 0 #001a2a) drop-shadow(0 0 18px rgba(0,0,0,.6)); }
+.badge { position: absolute; font-family: Khand; color: #fff; background: #c4120c; padding: 6px 22px 2px; font-size: 64px; line-height: 1;
+         border-radius: 8px; box-shadow: 4px 5px 0 #3a0400; }
+</style></head><body>
+<div id="v1" class="f" hidden>
+  <div class="bg" style="background-image:url(gpt/images/002.png); background-position: 70% 50%; filter: saturate(1.1) contrast(1.08)"></div>
+  <div class="bg" style="background: linear-gradient(90deg, rgba(0,10,24,.92) 0%, rgba(0,10,24,.66) 34%, transparent 52%)"></div>
+  <div class="badge" style="left:44px; top:40px">CIA · 1965</div>
+  <div class="t ice" style="left:40px; top:190px; font-size:120px">बर्फ़ के नीचे</div>
+  <div class="t gold" style="left:36px; top:370px; font-size:210px">आज भी</div>
+  <div class="t gold" style="left:40px; top:555px; font-size:150px">गरम?</div>
+</div>
+<div id="v2" class="f" hidden>
+  <div class="bg" style="background-image:url(gpt/images/003.png); background-position: 60% 50%; filter: saturate(1.12) contrast(1.06)"></div>
+  <div class="bg" style="background: linear-gradient(160deg, rgba(0,6,20,.9) 0%, rgba(0,6,20,.55) 32%, transparent 52%)"></div>
+  <div class="badge" style="left:40px; top:36px; font-size:78px">60 साल से लापता</div>
+  <div class="t white" style="left:40px; top:190px; font-size:120px">न्यूक्लियर</div>
+  <div class="t gold" style="left:36px; top:330px; font-size:170px">डिवाइस</div>
+</div>
+<div id="v3" class="f" hidden>
+  <div class="bg" style="background-image:url(gpt/images/004.png); background-position: 65% 50%; filter: saturate(1.1) contrast(1.08)"></div>
+  <div class="bg" style="background: linear-gradient(90deg, rgba(0,6,16,.92) 0%, rgba(0,6,16,.6) 34%, transparent 52%)"></div>
+  <div class="badge" style="left:44px; top:40px">1965</div>
+  <div class="t white" style="left:40px; top:185px; font-size:112px">तूफ़ान में छूटा</div>
+  <div class="t gold" style="left:34px; top:380px; font-size:170px">प्लूटोनियम!</div>
+</div>
+<script>document.getElementById('v' + (new URLSearchParams(location.search).get('v') || 1)).hidden = false;</script>
+</body></html>
