@@ -163,6 +163,28 @@ video 3 on, the music carries the emotion as a second narrator.
   - Silence is still a tool: half a second to a second before a reveal.
 - **The owner listens before the render.** Send the `preview` mix and the cue list (time, feeling, track) and wait for the
   owner's OK on the music. Never render on unheard music again.
+- **Pick each track by how it sounds, never by its name** (the owner, 18 Dec 2026: "the music doesn't align with what's
+  being said"). Names misled us:
+  - "Danger Storm" is "Humorous, Grooving".
+  - "Spy Glass" is cool jazz "for ennui or boredom".
+  - "Covert Affair" is "Bouncy".
+
+  For incompetech, read the composer's own data in `pieces.json` (https://incompetech.com/music/royalty-free/pieces.json):
+  feel tags, instruments and notes.
+  - Match every stretch of the emotion map to a track whose feel fits it.
+  - Avoid Humorous, Bouncy, Grooving and jazz instruments in a documentary.
+  - Start the cue at the part of the track whose measured energy fits the moment (a build's fullest part for a storm).
+  - Nanda Devi's `make_cues.py` is the worked example: 18 cues, each with its story feeling and the composer's description.
+- **Recorded sound effects, placed on the words** (`channels/jadtak/sfx/get_recorded.py`, Mixkit free licence, levelled to one
+  standard).
+  - Every object or event the narration names gets its sound at that word: the radio squelch on the call, the helicopter,
+    a pendulum clock under a countdown, the hammer on "lohe ke khoonte", the rumble on "avalanche", cave drips, a typewriter
+    for the article, a rioting crowd, a river at sunrise, a torrent for the flood.
+  - Cut long recordings to the moment so they don't run into the next sentence.
+  - The synthesised placeholders are for nothing new.
+- **Check the mix by measurement too.** In the speech band, every spoken word must stay at least 6 dB clear of the effects
+  and the music, and most must stay 10 dB clear. Turn down a cue that comes closer: the measurement in the Nanda Devi pass
+  found the helicopter, the storm build and the funeral-march hit.
 - **Library** (`channels/jadtak/music/`):
   - Grow it per video, and log every track's source and licence in `CREDITS.md`.
   - Measure every track's loudness with `python channels/jadtak/music/analyse.py`.
