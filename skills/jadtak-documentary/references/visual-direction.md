@@ -106,6 +106,11 @@ no signage
 | `figure` | a counting number | `num`, `unit`, `sub` |
 | `split` | two sides of an answer | `left: [head, line]`, `right: [head, line]` |
 | `statement` | a line of narration on screen (last resort) | `text` |
+| `fraction` | a part of a whole, as two discs | `kicker`, `whole`, `part`, `frac` (0 to 1), `sub` |
+| `race` | two durations as racing bars | `labels: [a, b]`, `hours: [a, b]`, `unit` |
+| `wipe` | the same place before and after | `before`, `after` (shot keys; their frames are copied in), `labels: [a, b]` |
+| `melt` | a spreading circle with a count | `num`, `unit`, `sub` |
+| `halflife` | a timeline to a half-life | `from`, `half`, `years`, `sub` |
 | `map` | places on a real map | `places: [[lon, lat, label]]`, `focus`, `zoom: [from, to]`, `bbox`, `ring: {at, km}`, `caption: {title, text}` |
 
 Card text is short (2 to 8 words), comes from the narration or the ledger, and never introduces a fact the narration does
@@ -115,21 +120,24 @@ not say. Card text never carries a source tag, a status word or a disclaimer. Ke
 
 | Beat | Picture | Cut length | Camera | Sound |
 |---|---|---|---|---|
-| Cold open | strongest illustrations, close and medium | 2 to 4 s | push-in | low drone, single instrument |
-| Date-place stamp | `date` card or a wide establishing shot | 3 s | hold or slow push | one bell or a sting |
-| Anecdote setup | wide → medium | 4 to 6 s | slow pan | ambient (village, rain, train) |
-| Unusual act / escalation | medium → close on the object (soap, blanket, pill) | 3 to 4 s | push-in | music thins out |
+| Cold open | strongest illustrations, close and medium | 2 to 4 s | zoom in | low drone, single instrument |
+| Date-place stamp | `date` card or a wide establishing shot | 3 s | hold or zoom in | one bell or a sting |
+| Anecdote setup | wide → medium | 4 to 6 s | zoom out | ambient (village, rain, train) |
+| Unusual act / escalation | medium → close on the object (soap, blanket, pill) | 3 to 4 s | zoom in | music thins out |
 | Before the reveal | hold on a face or object | 2 s + 0.5 to 1 s silence | hold | silence |
-| Reveal | the image that carries the strangest fact | 3 s | slow pull-out | a single hit, then music returns |
+| Reveal | the image that carries the strangest fact | 3 s | zoom out | a single hit, then music returns |
 | Explainer | `define`, `flow` or map card | 5 to 8 s | none | music low |
 | Testimony / quote | `quote` or `source` card on paper | as long as the words take | none | quiet bed |
-| Emotional beat | wide landscape, small figure | 8 to 12 s | very slow | strings or flute, sparse |
-| Montage of names | `words` or `books` card, licensed photos | 1.5 to 2 s each | quick pushes | pulse |
+| Emotional beat | wide landscape, small figure | 8 to 12 s | zoom, slowest | strings or flute, sparse |
+| Montage of names | `words` or `books` card, licensed photos | 1.5 to 2 s each | zoom in | pulse |
 | Chapter seam | chapter bumper + establishing shot | 3 s | hold | transition swell |
-| Ending callback | the cold open's image again | 4 to 6 s | slow pull-out | the opening's motif, resolved |
+| Ending callback | the cold open's image again | 4 to 6 s | zoom out | the opening's motif, resolved |
 
 Average shot length targets: Short 3 to 4 s, Standard 4 to 5 s, Long 4 to 6 s. One AI still may cover two or three lines
 when the camera keeps moving; never more than 15 s on one image.
+
+Camera means the plain zoom only: each picture zooms in or out, by turns, centred, at one steady speed (`Doc.tsx` `RATE`).
+No punch-ins, pans or multi-point glides: the owner rejected them as abrupt (18 Dec 2026).
 
 ## Music and sound
 

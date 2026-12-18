@@ -94,6 +94,16 @@ essence, one "somebody wanted, but, so, then" for the whole video, and the endin
   use an open loop only where the next part really is bigger.
 - **The hook proves the click within 30 seconds:** the title's subject and question are in the narration by then. Don't
   spend three minutes on a side character first.
+- **Plan from the channel's real retention graph.** Before the plan, read the last upload's graph in YouTube Studio
+  through neo (open `studio.youtube.com/video/<id>/analytics/tab-engagement/period-default` directly, since switching
+  channels there fails; the graph's SVG path gives the curve). Write the drop points into the plan. The pahad video
+  (18 Dec 2026) lost 31% by 0:17 and half by 0:50, then sat flat at 15% after 5:30, with no spikes. The owner's rules from
+  that:
+  - The core shock is in the first 10 s.
+  - No context, statistics or title narration in the first two minutes; background comes later, inside the story.
+  - Every key number gets a rewind card (`fraction`, `race`, `wipe`, `melt`, `halflife`): a picture of the fact that people
+    replay, not a number read aloud.
+  - Nanda Devi v5 (`v5-line-map.json`, the eval's v5 section) is the worked example: the reorder and four cuts it made.
 
 Pick the central question, its honest answer and the takeaway. Choose the cold open, the best story's slot, the seed and
 its payoff, the emotional low, and the callback. Lay the chapters on the band's template
@@ -187,6 +197,11 @@ A few lines, then stop:
     - Textures go in an awaited `<Img>`, not a CSS background.
     - Never animate letter-spacing or anything else that changes line breaks.
     - A counting number keeps its final width.
+    - Two cards in a row never show at once: the outgoing card's content fades over its last 10 frames (`EXIT` in
+      `Doc.tsx`).
+    - When the next card is the same card moving on (a list lighting its next item, steps showing one more), it continues
+      in place and never re-enters. Re-entering made the text blink out and back, which the owner saw as a glitch.
+    - Text is sized to fit its box (the `split` card), never clipped or wrapped mid-word.
 - **Voice:** the scratch narration is free; any paid voice (Sarvam or others) waits for the owner's OK on the cost.
   `channels/jadtak/voice/make_voice.py <slug>` reads one line per request, so line times are exact. The pause after each
   line comes from its beat (`voice.json` "pauses": escalation runs on; reveal, payoff and question get room). Whisper
@@ -194,11 +209,27 @@ A few lines, then stop:
   that still fail are listed in `voice/voice-check.md`; reword them and re-run. `make_timeline.py` refuses a take that
   hasn't passed. Never use `--chunks`: reading many lines per request dropped words and put pauses mid-sentence (the
   Neem Karoli Baba take, 2026-11-19).
+  - **Pace (from the retention data):** the narration runs about 8% faster than pace 0.92, with pauses about 20% shorter.
+    Takes are cached by a hash of the text and the settings, so changing `pace` in `voice.json` re-records (and pays for)
+    every line. To speed up takes you already have, run `voice/speed_up.py <slug>` (atempo 1.08; it rescales the line
+    times and the srt). Then run the music holds from the sped-up folder, so the held srt matches.
 - **Music and sound** (`references/visual-direction.md`, "Music and sound"): an emotion map, then 8 to 12 line-anchored
   music cues with one motif, Indian instruments for the heart, music moments of 3 to 6 s, stings, risers and ambience.
   `channels/jadtak/remotion/make_music.py <slug> preview` makes the listening mix. The owner hears it and approves the
   music before the render.
 - Subtitles are never burned in.
+- **Master:** `master.py` to −14 LUFS; `check_glitches.py` must report 0 before the owner sees a cut.
+- **The upload sheet** (`<slug>-upload.md`; Nanda Devi's is the worked example):
+  - three titles to test, the description, and the YouTube chapters printed by the video's `chapters.py` from the current
+    timeline, so they stay right after a re-voice;
+  - one credit line for every music track used (each Kevin MacLeod track, and any Audio Library line it asks for);
+  - tags, the upload settings, the end screen pointing to the last Jad Tak video, and a pinned comment;
+  - a runbook for re-rendering after a new voice.
+  Thumbnails: ChatGPT art through `tools/chatgpt_runner.py <video>/thumbnail/gpt`, with the words set in code
+  (`thumbnail/thumb.html`, rendered by headless Edge), and three variants in `thumbnail/final/`. Never run the upload
+  itself.
+- **The repo is public.** Commit code, scripts, ledgers and notes only. Media, voice takes, cuts, previews, renders and
+  copied article texts stay out (`channels/jadtak/.gitignore`).
 
 ## References
 
