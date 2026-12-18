@@ -183,6 +183,8 @@ video 3 on, the music carries the emotion as a second narrator.
   - Avoid Humorous, Bouncy, Grooving and jazz instruments in a documentary.
   - Start the cue at the part of the track whose measured energy fits the moment (a build's fullest part for a storm).
   - Nanda Devi's `make_cues.py` is the worked example: 18 cues, each with its story feeling and the composer's description.
+    The owner approved that mix (final-v8, 18 Dec 2026: "music sfx are better"), so it is the standard every new video
+    starts from: the cue density, the bansuri motif twice, the silence before the big hit, recorded effects on the words.
 - **Recorded sound effects, placed on the words** (`channels/jadtak/sfx/get_recorded.py`, Mixkit free licence, levelled to one
   standard).
   - Every object or event the narration names gets its sound at that word: the radio squelch on the call, the helicopter,
