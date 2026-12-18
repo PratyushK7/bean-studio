@@ -220,8 +220,15 @@ A few lines, then stop:
 - Subtitles are never burned in.
 - **Master:** `master.py` to −14 LUFS; `check_glitches.py` must report 0 before the owner sees a cut.
 - **The upload sheet** (`<slug>-upload.md`; Nanda Devi's is the worked example):
-  - three titles to test, the description, and the YouTube chapters printed by the video's `chapters.py` from the current
-    timeline, so they stay right after a re-voice;
+  - one title, then thumbnails to test against each other under it. The owner rejected Nanda Devi's first titles
+    (18 Dec 2026). The rules from that:
+    - Ask the video's own central question, in the form that worked on the sardi and Neem Karoli Baba videos:
+      `<question>? | <hook phrase> | <search words>`.
+    - Claim only what the ledger supports. "बर्फ़ में खोया" was dropped because nobody knows where the machine is.
+    - Call things what they are. A generator is "मशीन", never "न्यूक्लियर डिवाइस", which reads as a bomb.
+    - The thumbnail answers the title with a picture and 2 to 4 words; it doesn't repeat the title.
+  - the description, and the YouTube chapters printed by the video's `chapters.py` from the current timeline, so they stay
+    right after a re-voice;
   - one credit line for every music track used (each Kevin MacLeod track, and any Audio Library line it asks for);
   - tags, the upload settings, the end screen pointing to the last Jad Tak video, and a pinned comment;
   - a runbook for re-rendering after a new voice.
