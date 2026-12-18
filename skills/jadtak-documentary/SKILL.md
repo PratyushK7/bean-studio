@@ -177,6 +177,16 @@ A few lines, then stop:
   plan, saved to `art/frames/` and named in `frame`.
 - **Edit:** the Remotion project `channels/jadtak/remotion/` (`make_timeline.py <slug>` reads `frame`, `card`, `credit`
   and `chapter` from `script.json`; `npx remotion render`).
+  - **Pictures:** each one only zooms, in or out by turns, at one steady speed. The owner rejected punch-in cuts and
+    multi-point glides as abrupt.
+  - **Before a render goes to the owner:** run `python check_glitches.py <slug>`.
+    - It flags flicker (a card flashing empty for a frame) and jumps inside a shot (text re-wrapping, a count making its
+      label wobble).
+    - Fix the card in `src/Cards.tsx`, never only in one video.
+  - **Card rules from the glitches the owner found:**
+    - Textures go in an awaited `<Img>`, not a CSS background.
+    - Never animate letter-spacing or anything else that changes line breaks.
+    - A counting number keeps its final width.
 - **Voice:** the scratch narration is free; any paid voice (Sarvam or others) waits for the owner's OK on the cost.
   `channels/jadtak/voice/make_voice.py <slug>` reads one line per request, so line times are exact. The pause after each
   line comes from its beat (`voice.json` "pauses": escalation runs on; reveal, payoff and question get room). Whisper
