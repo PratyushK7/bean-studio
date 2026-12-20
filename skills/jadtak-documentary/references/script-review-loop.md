@@ -97,3 +97,23 @@ They break the channel's rules, and viewers who notice leave, which costs more r
 - Past this point the reviews start recommending the structure the script already has, so further rounds are noise.
 - When that happens, report the scores to the owner, with the reason. Ask whether to keep going, relax a rule (for example
   a clearly labelled reconstructed scene), or accept. Don't claim a 9.5 the scorer didn't give.
+
+## Checking that it is really better (the owner asked, 20 Dec 2026)
+
+Absolute scores drift. Prove an improvement with a **blind head-to-head**:
+- Give one fresh chat two drafts labelled A and B, never v1 or v11. The upload's file name is visible to the scorer, so use
+  `drafts-ab.txt`, not `compare-v11-v1.txt`.
+- Ask: which would you watch longer, and where would you leave each one; section by section; what the weaker draft does
+  better; the verdict and its confidence.
+
+What the first run showed:
+- v11 beat v1 only 9.0 to 8.8. It was better on story, emotion and pacing, worse on the first 30 seconds, curiosity hooks
+  and historical texture.
+- The loop had pruned too many curiosities. Keep the 2 or 3 best "wow" details of v1 even when a reviewer calls them
+  detours, as long as they're tied to the person.
+
+**ChatGPT as the writer, not only the critic** (a full revamp from a brief with the ledger facts as the only facts):
+- It produced an essay: twice the length, bookish Hindi, lecture lines, a garbled fact, and the format ignored.
+- It scored 7.45 against v11's 8.45, and lost the blind A/B.
+- So use ChatGPT to criticise and suggest line rewrites. Write the script yourself, and check every suggested line against
+  the ledger.
