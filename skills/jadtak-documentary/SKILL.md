@@ -38,7 +38,17 @@ topic disagree, say so and ask. Never mix branding, voice, cast or pipelines bet
 
 ## Inputs
 
-- **The topic** (required).
+- **The topic** (required). When choosing it, stay in one audience until the channel has one. Studio on 20 Dec 2026:
+  99.1% of viewers were new, regular viewers were 0%, and the sardi video's 1,000 views brought one subscriber.
+  - Only the "100 साल पहले" daily-life niche found viewers. The sardi video got about 3,600 impressions within hours, fed
+    from that niche's suggested videos.
+  - The saint video got 77 views. The Cold War mystery (Nanda Devi) got 31 impressions in two days.
+  - So pick topics from that niche, set in the hills (Kumaon and Garhwal) and told from records, until regular viewers
+    appear.
+  - Check the niche first with `tools/yt_research.py search` and yt-dlp's upload date and subscriber count. Prefer an
+    angle that's winning this month on small channels but that nobody has done for the hills. Skip a cluster that's already
+    full of copies getting under 1k views.
+  - Log the choice and its evidence in `channels/jadtak/topics.md`.
 - **The runtime band**: Short (10 to 12), Standard (18 to 22) or Long (35 to 40). If not given, choose from the material:
   count the anecdotes that score 18+ (see `references/chapter-architecture.md`); 4 to 5 → Short, 7 to 10 → Standard,
   14+ → Long. Say which and why in the hand-back.
