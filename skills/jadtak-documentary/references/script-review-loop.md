@@ -109,8 +109,11 @@ Absolute scores drift. Prove an improvement with a **blind head-to-head**:
 What the first run showed:
 - v11 beat v1 only 9.0 to 8.8. It was better on story, emotion and pacing, worse on the first 30 seconds, curiosity hooks
   and historical texture.
-- The loop had pruned too many curiosities. Keep the 2 or 3 best "wow" details of v1 even when a reviewer calls them
-  detours, as long as they're tied to the person.
+- That chat suggested bringing back v1's best curiosities. v12 did it, tied to the girl. It dropped to 7.8, and v11 beat
+  it in a blind A/B with high confidence ("more encyclopedic, less cinematic").
+- So focus beats texture: add a curiosity only if it moves the person's story forward.
+- One A/B's advice can contradict the next. Decide by repeated tests (alternate which draft is A), not by one chat's
+  suggestion.
 
 **ChatGPT as the writer, not only the critic** (a full revamp from a brief with the ledger facts as the only facts):
 - It produced an essay: twice the length, bookish Hindi, lecture lines, a garbled fact, and the format ignored.
