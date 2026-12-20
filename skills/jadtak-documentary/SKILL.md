@@ -158,7 +158,14 @@ write a new prompt and generate the picture in ChatGPT.
 ```bash
 python ~/.claude/skills/jadtak-documentary/scripts/scriptcheck.py channels/jadtak/videos/<slug> --out channels/jadtak/videos/<slug>/<slug>-check.md
 ```
-Fix every hard fail. Then score script-base's 10-point review, and both scorecards in `references/evaluation.md`, as an
+Fix every hard fail.
+
+**Then the owner's review loop (20 Dec 2026),** before anything is produced. Have ChatGPT score the script through neo, in
+a fresh chat with the channel's rules stated. Rewrite the weak sections and repeat until the score is 9.5 or more, or until
+it plateaus; then report honestly. The method, the neo code, what moved the score, and the retention psychology we use (and
+don't) are in `references/script-review-loop.md`. The prompt is built by `scripts/review_prompt.py`.
+
+Then score script-base's 10-point review, and both scorecards in `references/evaluation.md`, as an
 independent editor with evidence (line numbers). Fix until the 10-point review is at least 8/10 and both scorecards pass
 (average ≥ 8, no dimension < 7). Below 8/10, rewrite rather than patch. Write all three into `<slug>-eval.md`. Then do
 script-base's edit: rest it, comment line by line, read it aloud, check the flow.
@@ -262,7 +269,8 @@ A few lines, then stop:
 | `references/chapter-architecture.md` | the central question, story scoring, opening choice, sequencing, withholding, loops |
 | `references/visual-direction.md` | fields, picture sources, prompts, the Remotion card catalogue, rhythm, music, honesty |
 | `references/evaluation.md` | the two scorecards, hard fails, the evaluation file |
+| `references/script-review-loop.md` | the ChatGPT scoring loop through neo, what raised the score, honest retention psychology |
 | `templates/` | the ledger, the plan and the script.json schema |
-| `scripts/` | `timed_transcript.py`, `scriptcheck.py`, `render_script.py`, `scratch_narration.py` |
+| `scripts/` | `timed_transcript.py`, `scriptcheck.py`, `render_script.py`, `scratch_narration.py`, `review_prompt.py` |
 
 The Neem Karoli Baba material is a worked example. The method works for any documentary subject.
