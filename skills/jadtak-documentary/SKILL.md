@@ -31,7 +31,8 @@ Don't stop for approval of minor stages. Ask only when the channel is unclear or
 
 ## Routing
 
-Channel identity decides the skill, not the topic: Jad Tak (`channels/jadtak/`, studio channel `jadtak`) uses this skill;
+Channel identity decides the skill, not the topic: Jad Tak (`channels/jadtak/`) uses this skill, and its videos are made in the current
+session: never through Bean Studio or a separate session per video;
 Decoding Vyapaar business videos use `hindi-case-study`; cartoon explainers use `line-boil`. If the active channel and the
 topic disagree, say so and ask. Never mix branding, voice, cast or pipelines between channels. Read the channel voice in
 `~/.claude/youtube/voice-jadtak.md` before writing.

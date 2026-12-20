@@ -9,8 +9,8 @@ The live copy is `~/.claude/skills/jadtak-documentary/`; Claude Code loads it au
 python tools/sync_skills.py out    # live → repo, then commit and push
 ```
 
-Bean Studio routes the Jad Tak channel (`jadtak`) to this skill (`app/server.py`, `"skill": "jadtak-documentary"`); "＋ New
-video" on Jad Tak opens a Claude session that follows it.
+Jad Tak videos are made in the owner's current Claude Code session, not through Bean Studio (the owner, 20 Dec 2026):
+no "＋ New video" button and no separate session per video.
 
 ## On another PC
 
@@ -30,8 +30,7 @@ Requirements:
 
 ## Use
 
-Say "make a Jad Tak documentary on <topic>" (optionally "standard length" or "35 minutes"), or use Bean Studio's ＋ New video
-on the Jad Tak channel. The skill delivers `<slug>-plan.md`, `<slug>-ledger.md`, `script.json`, `<slug>-script.md`,
+Say "make a Jad Tak documentary on <topic>" (optionally "standard length" or "35 minutes") in the current session. The skill delivers `<slug>-plan.md`, `<slug>-ledger.md`, `script.json`, `<slug>-script.md`,
 `<slug>-check.md`, `<slug>-eval.md` and a free scratch listen in `channels/jadtak/videos/<slug>/`, then stops for the owner.
 
 ## Files
