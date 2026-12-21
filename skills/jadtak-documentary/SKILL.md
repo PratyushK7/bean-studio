@@ -258,6 +258,16 @@ A few lines, then stop:
   music before the render.
 - Subtitles are never burned in.
 - **Master:** `master.py` to −14 LUFS; `check_glitches.py` must report 0 before the owner sees a cut.
+- **Render safety** (shaadi v6, 21 Dec 2026):
+  - Run a render in the background with the 2-hour limit; the default 30 minutes kills it.
+  - Stopping the background task does not stop Remotion's Node process: kill its process tree (`taskkill /PID <npx pid>
+    /T /F`), or two renders end up writing the same file.
+  - After a timeline change, check that the first "Rendered n/TOTAL" shows the new timeline's total. A render that started
+    beside a stale one used a cached bundle with the old timeline. Fix it by deleting `remotion/node_modules/.cache`.
+- **Re-scripting a finished video:**
+  - `art/make_index.py` keeps every picture in the slot it was made in, and new pictures take the next free slots. A
+    sorted renumbering would make `collect.py` copy the wrong images.
+  - Check each new picture before collecting. The runner once saved an old image still showing in the reused chat tab.
 - **The upload sheet** (`<slug>-upload.md`; Nanda Devi's is the worked example):
   - one title, then thumbnails to test against each other under it. The owner rejected Nanda Devi's first titles
     (18 Dec 2026). The rules from that:
