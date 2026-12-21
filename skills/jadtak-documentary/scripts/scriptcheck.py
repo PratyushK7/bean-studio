@@ -188,8 +188,10 @@ def main():
     # warnings: length, sentences, words, rhythm
     lo, hi = band["words"]
     if not lo <= words <= hi: warn.append(f"length: {words} words for band '{doc.get('band', 'standard')}' ({lo} to {hi})")
-    long_s = [(n, len(said(l).split())) for n, l in enumerate(lines, 1) if len(said(l).split()) > 22]
-    for n, w in long_s: warn.append(f"L{n}: {w} words in one sentence (ceiling 22)")
+    # ceiling 34 (owner, 21 Dec 2026): long warm spoken sentences averaging 18-22 words are the style now (the reference
+    # channels average 22.5); only a sentence too long to follow by ear is flagged
+    long_s = [(n, len(said(l).split())) for n, l in enumerate(lines, 1) if len(said(l).split()) > 34]
+    for n, w in long_s: warn.append(f"L{n}: {w} words in one sentence (ceiling 34)")
     for n, l in enumerate(lines, 1):
         t = said(l)
         for f in FORMAL:
