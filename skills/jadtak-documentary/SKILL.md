@@ -295,8 +295,22 @@ A few lines, then stop:
   - tags, the upload settings, the end screen pointing to the last Jad Tak video, and a pinned comment;
   - a runbook for re-rendering after a new voice.
   Thumbnails: ChatGPT art through `tools/chatgpt_runner.py <video>/thumbnail/gpt`, with the words set in code
-  (`thumbnail/thumb.html`, rendered by headless Edge), and three variants in `thumbnail/final/`. Never run the upload
-  itself.
+  (`thumbnail/thumb.html`, rendered by headless Edge), and three variants in `thumbnail/final/`.
+- **The upload:** don't run it unless the owner asks for that video. The project settings deny `yt_upload.py upload`. When
+  the owner says "do it yourself" (shaadi, 21 Dec 2026), lift that one deny rule, upload, then put the rule back.
+  - Jad Tak has its own sign-in, `tools/.secrets/token-jadtak.json`. Never use the default `token.json`: that's The Bean,
+    and the video would land on the wrong channel. The sign-in expires after 7 days while the Google app is in Testing;
+    renew it with `BEAN_TOKEN=<that path> yt_upload.py auth` and the owner picks Jad Tak.
+  - Put these in the video folder:
+    - `<slug>.mp4`, a hard link to the master;
+    - `<slug>.srt`, the held subtitles;
+    - `<slug>-thumbnail.png`, under 2 MB;
+    - `<slug>-youtube.txt`, the sheet in TITLE / DESCRIPTION / TAGS / SETTINGS / PINNED COMMENT sections.
+  - Run with `BEAN_PROJECTS_DIR=channels/jadtak/videos BEAN_TOKEN=<jadtak token>`, then
+    `upload <slug> --at "YYYY-MM-DD 20:00" --lang hi --expect-channel "Jad Tak"`. Do `--dry-run` first. The channel
+    guard refuses any other sign-in.
+  - By hand in Studio: the end screen, the Education fields and the pinned comment (`yt_upload.py comment` after it's
+    public, then pin it).
 - **The repo is public.** Commit code, scripts, ledgers and notes only. Media, voice takes, cuts, previews, renders and
   copied article texts stay out (`channels/jadtak/.gitignore`).
 
