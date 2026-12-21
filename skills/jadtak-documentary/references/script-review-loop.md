@@ -112,6 +112,14 @@ What the first run showed:
 - That chat suggested bringing back v1's best curiosities. v12 did it, tied to the girl. It dropped to 7.8, and v11 beat
   it in a blind A/B with high confidence ("more encyclopedic, less cinematic").
 - So focus beats texture: add a curiosity only if it moves the person's story forward.
+- **The owner overruled that (21 Dec 2026).** Even after the new opening, v11 "feels so plain, not interesting like other
+  channels' scripts". ChatGPT scores structure; it underrates the sensory, told-from-inside writing that the niche's big
+  videos live on.
+  - Never let the score strip out texture. The texture has to be told as a scene, not listed. v12 failed because its
+    curiosities were bolted on as facts.
+  - The owner's own reaction outranks any score. Ask the scorer specifically about immersion: "can you see, hear and feel
+    the scene?"
+  - Use the writing rules in SKILL.md step 7, "Tell it from inside".
 - One A/B's advice can contradict the next. Decide by repeated tests (alternate which draft is A), not by one chat's
   suggestion.
 

@@ -130,6 +130,27 @@ Write `script.json` (`templates/script-schema.md`), one spoken sentence per line
 `references/hindi-narration.md`:
 - Tell each important anecdote with the ten steps of `references/anecdote-engine.md`, using every detail the sources give
   and nothing they don't. No invented dialogue or scenes; quotation marks only for recorded words with a quotable ledger row.
+- **Tell it from inside, never as a report** (owner, 21 Dec 2026). The owner found the shaadi v11 script "so plain, not
+  interesting like other channels' scripts". Measured against the 300k–1.6M "100 साल पहले शादी" videos, v11:
+  - averaged 11.6 words a sentence against their 22.5;
+  - had 13% fragments of five words or fewer;
+  - named a record aloud in 15 of 114 lines;
+  - argued a custom instead of walking the viewer through the wedding the title promised.
+
+  So:
+  - **Put the viewer in the scene.** Use "Kalpana kijiye…" or "Sochiye, aap … khade hain", built only from documented
+    details: the sounds, objects and actions the sources describe. The frame makes it imagination, not an invented
+    event, and every detail in it still carries its ledger id.
+  - **Texture is the content.** The title's "कैसे होती थी" means the viewer wants to see, hear and taste it: the rituals,
+    the food, the objects, the music, who did what. Research these on purpose, from the old gazetteers' customs chapters
+    and eyewitness books, not only the economics. Shaadi v13 drew them from Atkinson 1884, Oakley 1905 and Sherring 1906.
+  - **Long, warm spoken sentences**, averaging about 18–22 words. Keep fragments under about 6%, and save them for the
+    biggest reveals.
+  - **Say a source aloud three or four times a video**, where knowing who saw it helps: the record at the start, an
+    eyewitness once. Everything else lives in the ledger and the description.
+  - **Today against then** ("aaj ladki ka pita dahej ke liye karz leta hai, tab…") and **wonder beside the weight.** Put a
+    delight (potlis against ghosts, a third marriage to a plant) between the hard truths, so the video isn't only grim.
+  - **People doing things**: the father with the turmeric, the women at the stove, boys whistling. Never just "ladke wale".
 - Attribution is natural and rare: once at the start of an account, where knowing who tells it helps. The method note
   appears once, near the end, if the evidence is thin.
 - Every fact-bearing line carries its ledger ids in `facts`; every line carries a `beat`; loops use `opens`/`closes`.
