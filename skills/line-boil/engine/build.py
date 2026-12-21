@@ -38,7 +38,7 @@ def proj_path(name):
     return p.resolve()
 FPS = 24
 # the two formats. A project is 'short' (9:16) unless its project.json says {"format": "wide"} (16:9, long video).
-THEME_NAMES = ('classic', 'noir', 'sepia', 'soft', 'hype')   # keep in step with THEMES in web/ink.js
+THEME_NAMES = ('classic', 'noir', 'sepia', 'soft', 'hype', 'pop')   # keep in step with THEMES in web/ink.js
 FORMATS = {
     'short': dict(world=(540, 960), canvas=(1080, 1920), thumb=(1080, 1920), tile=(270, 480)),
     'wide': dict(world=(960, 540), canvas=(1920, 1080), thumb=(1280, 720), tile=(480, 270)),
@@ -59,6 +59,16 @@ def theme_name(proj):
     except Exception:
         t = 'classic'
     return t if t in THEME_NAMES else 'classic'
+
+
+def look_motion(proj):
+    """the project's look and motion (project.json "look": rich | flat, "motion": smooth | twos). New projects get rich + smooth from
+    build.py new; a project.json without them (every video made before Dec 2026) keeps flat + twos, so it re-renders exactly as it was"""
+    try:
+        m = json.loads((Path(proj) / 'project.json').read_text(encoding='utf-8'))
+    except Exception:
+        m = {}
+    return ('rich' if m.get('look') == 'rich' else 'flat'), ('smooth' if m.get('motion') == 'smooth' else 'twos')
 
 
 def fmt(proj):
@@ -122,8 +132,10 @@ def write_pages(proj):
         html = html.replace('canvas { height: 100vh; width: auto; aspect-ratio: 9 / 16; display: block; }',
                             'canvas { width: 100vw; max-height: 100vh; height: auto; aspect-ratio: 16 / 9; display: block; }')
     theme = theme_name(proj)
-    if theme != 'classic':   # the palette is read when ink.js loads, so the theme goes in just before it
-        html = html.replace('<script src="engine/ink.js"></script>', f'<script>window.THEME = "{theme}";</script>\n<script src="engine/ink.js"></script>')
+    look, motion = look_motion(proj)
+    pre = (f'window.THEME = "{theme}"; ' if theme != 'classic' else '') + (f'window.LOOK = "{look}"; window.MOTION = "{motion}"; ' if (look, motion) != ('flat', 'twos') else '')
+    if pre:   # the palette, look and motion are read when ink.js loads, so they go in just before it
+        html = html.replace('<script src="engine/ink.js"></script>', f'<script>{pre.strip()}</script>\n<script src="engine/ink.js"></script>')
     thumb = html.replace('<script src="shots.js"></script>', '<script src="thumb.js"></script>')
     chapters = sorted((web / 'shots').glob('*.js')) if (web / 'shots').is_dir() else []
     html = html.replace('<script src="shots.js"></script>', '<script src="shots.js"></script>' + ''.join(f'\n<script src="shots/{f.name}"></script>' for f in chapters))
@@ -150,7 +162,7 @@ def cmd_new(a):
     if proj.exists() and any(proj.iterdir()):
         sys.exit(f'{proj} already exists and is not empty')
     wide = getattr(a, 'wide', False)
-    theme = getattr(a, 'theme', None) or 'classic'
+    theme = getattr(a, 'theme', None) or 'pop'
     ex = ENGINE / ('example-wide' if wide else 'example')
     if wide:
         (proj / 'web' / 'shots').mkdir(parents=True, exist_ok=True)       # one chNN.js per chapter goes here
@@ -164,11 +176,13 @@ def cmd_new(a):
         shutil.copy(ex / 'web' / 'shots' / 'ch01.js' if wide else ex / 'web' / 'shots.js', proj / 'web' / 'shots.example.js')
         if wide:
             (proj / 'chapters.json').write_text(json.dumps([{'title': 'Intro', 'line': 0}], indent=2) + '\n', encoding='utf-8')
+    pj = proj / 'project.json'
+    meta = json.loads(pj.read_text(encoding='utf-8')) if pj.exists() else {}
     if theme != 'classic':
-        pj = proj / 'project.json'
-        meta = json.loads(pj.read_text(encoding='utf-8')) if pj.exists() else {}
         meta['theme'] = theme
-        pj.parent.mkdir(parents=True, exist_ok=True); pj.write_text(json.dumps(meta) + '\n', encoding='utf-8')
+    meta['look'] = getattr(a, 'look', None) or 'rich'          # new videos: cel shading, paper grain, vignette
+    meta['motion'] = getattr(a, 'motion', None) or 'smooth'    # new videos: 30 fps, drawn every frame
+    pj.parent.mkdir(parents=True, exist_ok=True); pj.write_text(json.dumps(meta) + '\n', encoding='utf-8')
     sync_engine(proj)
     print(f'project ready: {proj}' + (f' (theme: {theme})' if theme != 'classic' else ''))
 
@@ -436,8 +450,9 @@ def cmd_video(a):
     info = node(kit, proj, 'info', capture_output=True, text=True)
     if info.returncode:
         sys.exit(info.stdout)
-    total = json.loads(info.stdout.strip().splitlines()[-1])['frames']
-    print(f'== picture: {total} frames ({total / FPS:.1f}s) on {a.workers} workers')
+    meta = json.loads(info.stdout.strip().splitlines()[-1])
+    total, fps = meta['frames'], meta.get('fps', FPS)
+    print(f'== picture: {total} frames ({total / fps:.1f}s at {fps} fps) on {a.workers} workers')
     extra = []
     seg = proj / 'seg'
     shutil.rmtree(seg, ignore_errors=True)
@@ -462,7 +477,7 @@ def cmd_video(a):
     node(kit, proj, 'cues', proj / 'cues.json', check=True)
     sys.path.insert(0, str(ENGINE / 'tools'))
     import sound
-    n = sound.mix(proj, total / FPS, music_gain=0 if a.no_music else 0.11, fade_out=2.0 if fmt_name(proj) == 'wide' else 1.4)
+    n = sound.mix(proj, total / fps, music_gain=0 if a.no_music else 0.11, fade_out=2.0 if fmt_name(proj) == 'wide' else 1.4)
     print(f'   {n} sound cues')
     name = proj.name
     final = proj / f'{name}.mp4'
@@ -481,7 +496,7 @@ def cmd_video(a):
                                         capture_output=True, text=True, check=True).stdout)
         subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', str(main_part), '-i', str(outro), '-filter_complex',
                         '[0:v][0:a][1:v][1:a]concat=n=2:v=1:a=1[v][a]', '-map', '[v]', '-map', '[a]',
-                        '-c:v', 'libx264', '-preset', 'medium', '-crf', '18', '-pix_fmt', 'yuv420p', '-r', '24',
+                        '-c:v', 'libx264', '-preset', 'medium', '-crf', '18', '-pix_fmt', 'yuv420p', '-r', str(fps),
                         '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-movflags', '+faststart', str(final)], check=True)
         main_part.unlink()
         print('   + channel outro')
@@ -577,7 +592,9 @@ def main():
     sub = ap.add_subparsers(dest='cmd', required=True)
     p = sub.add_parser('new'); p.add_argument('project'); p.add_argument('--example', action='store_true')
     p.add_argument('--wide', action='store_true', help='a long video: 16:9, 1920x1080')
-    p.add_argument('--theme', choices=THEME_NAMES, default='classic', help='the colour theme and mood: classic (bright), noir (dark), sepia (old), soft (gentle), hype (loud). A dark topic wants noir')
+    p.add_argument('--look', choices=('rich', 'flat'), default='rich', help='rich (default): cel shading, paper grain and a vignette; flat: the original flat print')
+    p.add_argument('--motion', choices=('smooth', 'twos'), default='smooth', help='smooth (default): 30 fps, drawn every frame; twos: the original 24 fps on twos')
+    p.add_argument('--theme', choices=THEME_NAMES, default='pop', help='the colour theme and mood: pop (the default: coral, teal, marigold), classic (the old primaries), noir (dark), sepia (old), soft (gentle), hype (loud). A dark topic wants noir')
     p.set_defaults(f=cmd_new)
     p = sub.add_parser('chapters'); p.add_argument('project'); p.set_defaults(f=cmd_chapters)
     p = sub.add_parser('voice'); p.add_argument('project'); p.add_argument('--voice', default='af_heart')

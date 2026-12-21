@@ -19,7 +19,8 @@ and `shots.js`, so everything below is a global.
   `end(phrase, nth)` returns its end time. Matching ignores case and punctuation. If the phrase occurs more than
   once, pass `nth` or more words, or you get the first match and a warning. Example: `at('blue light has')`
   or `at('blue', 3)`.
-- `D` is one drawing (1/12 s). Use it for frame-exact keys: `t0 + 2 * D`.
+- `D` is one acting drawing (1/12 s). Use it for snappy keys: `t0 + 2 * D`. In smooth motion the video runs at 30 fps and every
+  frame is drawn, so eased keys glide between drawings; `ease: 'hold'` keys still snap on their drawing.
 - `NOW` is the current time, which draw functions also receive as `t`. `VO_END()` is the end of the video:
   the voice end + breath + iris close + black: 0.6 + 0.8 + 0.2 s in a Short (no outro follows), 1.0 + 1.0 + 0.3 s in a long
   video. `IRIS_START()` is when the closing iris begins. Run held loops on the last shot to `VO_END()`.
@@ -29,7 +30,8 @@ and `shots.js`, so everything below is a global.
 shot(start, {
   draw(lt, t) { ... },                         // lt = seconds into the shot, t = voiceover seconds
   cam: [{ t: 0, x: 270, y: 480, z: 1 }, { t: 3, z: 1.08 }],   // shot-local keys; also r (radians), shake (px)
-  tr: 'cut' | 'smear' | 'iris',                // how this shot ends; iris only on the last shot
+  tr: 'cut' | 'pop' | 'smear' | 'iris',        // how this shot ends: cut (a small settle), pop (punch into the next shot), smear (whip pan); iris only on the last shot
+  drift: 0.04,                                 // smooth motion: the shot's slow push-in (default 0.04; 0 = none, negative = pull out)
   cap: 690 | 'top' | false,                   // optional: move this shot's captions (default centre band, y 500; 'top' = y 150; never below 720) or hide them
   iris: [x, y],                                // where the iris closes
 });

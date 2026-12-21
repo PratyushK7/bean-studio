@@ -5,15 +5,27 @@ acting, timing and staging.
 
 ## What the engine does for you
 
-- **Palette.** Paper `PAPER` #fffaf0, ink `INK` #1c1c1c, and flat fills `RED` #ff595e, `BLUE` #1982c4 and `YEL` #ffca3a.
-  Use only these (the one exception is a real brand's own colours: see **Mindful details**). The five roles stay fixed but a **theme** (`classic`, `noir`, `sepia`, `soft`, `hype`) swaps their values to fit the genre: always write `RED`, `BLUE`, `YEL`, `PAPER`, `INK`, never a hex, so every theme works (see **Genre** in SKILL.md). Paper doubles as "white" for eyes, gloves, clouds and molecules. Never add gradients, transparency
-  or shading. A shadow is a flat blue blob.
+- **Palette.** Five roles: `PAPER`, `INK`, `RED`, `BLUE`, `YEL`. New videos use the **`pop`** theme (owner's choice, 21 Dec 2026): cream paper
+  #fff1e0, navy ink #1e1838, coral `RED` #ff5d6c, teal `BLUE` #25a99c and marigold `YEL` #ffbe3d. `classic` is the old red, blue and yellow.
+  Use only these (the one exception is a real brand's own colours: see **Mindful details**). The five roles stay fixed, and a **theme**
+  (`pop`, `classic`, `noir`, `sepia`, `soft`, `hype`) swaps their values to fit the genre. Always write `RED`, `BLUE`, `YEL`, `PAPER` and `INK`,
+  never a hex, so every theme works (see **Genre** in SKILL.md). Paper doubles as "white" for eyes, gloves, clouds and molecules.
+  `shadeOf(c, k)` and `lightOf(c, k)` give a darker or lighter tone of a role colour, for a second tone inside one object
+  (the far side of a box, a lit edge). Don't draw your own gradients or transparency.
+- **The rich look** (new videos; project.json `"look": "rich"`). The engine does the shading:
+  - every outlined, filled `shape` gets a cel shadow crescent on its lower right (its colour mixed toward violet, never grey), plus a light rim on its upper left;
+  - the frame gets warm light from the top, cool toward the floor, printed-paper grain and a soft vignette.
+  So draw flat and let it shade: never paint your own shading or highlight onto a shape. A ground shadow is still a flat blob
+  (`fillOnly`), which stays unshaded. Older videos are `"look": "flat"` and re-render as they were.
 - **Line.** Every mark goes through `shape`, `line`, `tube` or `fillOnly`. They give variable-width ink with tapered
   ends, slightly irregular geometry, and fills that sit a hair off the line. Don't call `ctx.arc`,
   `ctx.fillRect` or `ctx.stroke` for anything visible, or the drawing goes back to looking like perfect geometry.
-- **Boil.** Each line has 3 jitter variants, cycled every drawing, so even a held pose is alive.
-- **On twos.** Time is snapped to 12 drawings a second, played at 24 fps. Smooth sub-drawing motion doesn't
-  exist here, so don't fight it.
+- **Boil.** Each line has 3 jitter variants, so even a held pose is alive. In smooth motion they change 8 times a
+  second whatever the frame rate, and a moving shape keeps its wobble while it glides.
+- **Smooth motion** (new videos; project.json `"motion": "smooth"`). 30 fps with a new drawing every frame, so moves, the
+  camera and transitions glide (the owner found 12 drawings a second "clunky", 21 Dec 2026). Keyed moves interpolate with
+  their ease on every frame. Snappy acting still uses `D` (1/12 s) steps with `ease: 'hold'` where a pop is wanted (takes,
+  smears, anticipation), and the actions already do that. Older videos are `"motion": "twos"` (24 fps on twos).
 - **Life on holds.** Characters breathe and blink on their own.
 
 ## Acting
@@ -113,8 +125,27 @@ This file teaches a drawing style, and the same line-boil look applies to anythi
 - Frame for vertical video. Keep faces, eyes and key props between y 110 and 750 and x 40 to 500 in world units
   (540 x 960). The bottom fifth and the top edge get covered by the platforms' buttons.
 - Camera keys move slowly. Use a push-in (z 1 to 1.08) for curiosity, a pull-back for a reveal, and
-  `shake: 4` for a moment on impact.
-- Sets are flat colour bands (`band`) and a ground line. Keep backgrounds simple and few: 2 or 3 elements.
+  `shake: 4` for a moment on impact. In smooth motion every shot also drifts (a slow 4% push-in, `drift`), so no frame sits
+  dead still; set `drift: 0` on a shot that already has its own camera move.
+- **Fill the frame (owner, 21 Dec 2026: the old shots felt "boring").** The subject fills 40 to 70% of the frame. Never leave a
+  big flat wall or empty sky as the main thing in a shot, and never crop the subject awkwardly at the frame edge. Build depth
+  in three layers:
+  - a background with 2 or 3 simple shapes (a horizon, a window, a far object), one tone darker or lighter than the subject;
+  - the subject in the middle;
+  - often a foreground element overlapping the frame edge (a table edge, a leaf, a hand, a prop) that moves a little faster
+    than the rest when the camera moves.
+  A close-up should feel close: crop into the object, not around it.
+- **Polish: every move eases, overlaps and settles.**
+  - No linear moves (the default ease is `io`; use `out` for arrivals and `back` for a pop that overshoots).
+  - Things arrive with a small overshoot and settle (`back`), and they leave with anticipation.
+  - Secondary parts follow a beat late: a tail, an antenna, a hanging label, a cable, steam. Key them 2 to 3 drawings after the body.
+  - Idle subjects breathe or bob gently (`Math.sin(t * 2) * 3`); nothing important is frozen for more than about 1 s.
+  - Labels and numbers pop in with `back` (scale 0 to 1 over about 0.25 s), never just appear.
+- **Transitions** (smooth motion):
+  - `tr: 'cut'` lands the next shot with a tiny settle;
+  - `tr: 'pop'` punches into the next shot from 12% closer: for reveals and for the re-hook;
+  - `tr: 'smear'` is a real whip pan with streaks and a whoosh: for energy jumps and scene changes.
+  Mix them: about half cuts, a few pops, a few smears, and `iris` on the last shot.
 
 ## Captions, and otherwise almost no text
 

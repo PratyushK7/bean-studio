@@ -1,6 +1,6 @@
 ---
 name: line-boil
-description: Makes a narrated, funny explainer video in a hand-drawn cartoon style with line boil, where the topic's own things (animals, places, objects, body parts, machines, people) are drawn as themselves and act, with beans only where they help (the channel is The Bean With Bad Ideas). Any subject that helps people learn something works, concrete or abstract: science, health, money, tech, history, psychology, how things work, everyday life. Output is an MP4 (Shorts are 9:16, 1080x1920, 30 to 60 s) with word-timed captions, a YouTube .srt, a free local voiceover, synthesised cartoon sound effects and a thumbnail. Variable-width ink lines, flat red, blue and yellow fills on off-white paper, 24 fps animation on twos, anticipation and smear frames, faces that act. Use this whenever the user asks for a video, reel, short, TikTok or animated explainer in the line-boil or hand-drawn cartoon style, says "make a video about X" after seeing this style, asks for a "Pip and the Star" style animation, or wants any topic explained as a cartoon, even if they don't name the style.
+description: Makes a narrated, funny explainer video in a hand-drawn cartoon style with line boil, where the topic's own things (animals, places, objects, body parts, machines, people) are drawn as themselves and act, with beans only where they help (the channel is The Bean With Bad Ideas). Any subject that helps people learn something works, concrete or abstract: science, health, money, tech, history, psychology, how things work, everyday life. Output is an MP4 (Shorts are 9:16, 1080x1920, 30 to 60 s) with word-timed captions, a YouTube .srt, a free local voiceover, synthesised cartoon sound effects and a thumbnail. Variable-width ink lines, cel-shaded coral, teal and marigold fills on cream paper with grain and light, smooth 30 fps motion with line boil, anticipation, whip pans and smear frames, faces that act. Use this whenever the user asks for a video, reel, short, TikTok or animated explainer in the line-boil or hand-drawn cartoon style, says "make a video about X" after seeing this style, asks for a "Pip and the Star" style animation, or wants any topic explained as a cartoon, even if they don't name the style.
 ---
 
 # line-boil
@@ -49,6 +49,21 @@ directory, from any working directory. Don't put projects anywhere else unless t
 The API is in `references/api.md`. Read it before writing cast or shots. The style rules, which are what makes
 this look hand-animated and not just "drawn in code", are in `references/style.md`. Read that too.
 
+## Look and motion (owner's rule, 21 Dec 2026)
+The owner found the old videos "clunky" (12 drawings a second) and "somewhat boring" (flat primaries, big empty walls, small or
+cropped subjects). Every new project is now created with:
+- **smooth motion**: 30 fps, drawn every frame, eased camera drift, whip-pan and pop transitions;
+- the **rich look**: cel shading, warm light, paper grain and a vignette;
+- the **`pop`** palette: coral, teal, marigold, cream and navy ink.
+
+`build.py new` writes these into `project.json`. Older projects keep `flat` + `twos` and re-render unchanged.
+The engine does the shading and the smoothness; the shots do the rest:
+- the subject fills 40 to 70% of the frame, in three depth layers;
+- every move eases and settles, and secondary parts follow late;
+- the transitions are mixed.
+
+See **Staging** in `references/style.md`. The animation review checks all of these.
+
 ## Genre: the mood of the topic decides the look
 The style adapts. Before the script, name the topic's **genre** (one word: playful, curious, dark, eerie, nostalgic, calm, hype), because the genre
 picks the theme, the sets, the music, the acting and the jokes. A topic like "What if we killed all the mosquitoes?" is *dark*: it must not look like
@@ -56,19 +71,19 @@ the bright default, with a sunny yellow room and a grinning bean. The voice, ink
 
 | Genre (examples) | Theme | Sets and props | Music (`musicMood`) | Acting and jokes |
 |---|---|---|---|---|
-| **playful / curious** (most how-things-work, everyday life) | `classic` | `sunny`, `room`, `street`, `stage` | `curious`, `playful`, `upbeat` | big takes, bounce, a joke every 8 to 10 s |
+| **playful / curious** (most how-things-work, everyday life) | `pop` (the default) | `sunny`, `room`, `street`, `stage` | `curious`, `playful`, `upbeat` | big takes, bounce, a joke every 8 to 10 s |
 | **dark / dread** (extinction, "what if we killed all X", crime, disasters, "the thing nobody warns you about") | `noir` | `night`, `space`, or a deep wall; empty ground; one lit object; a lot of INK background | `tense`, `mystery`, `serious`, and `silent` before the reveal | slow push-ins, `scared`/`worried`/`deadpan` faces, long holds, **dry** jokes (deadpan and understatement, never slapstick bounce), fewer bounces and sparkle sounds |
 | **history / how it used to be** | `sepia` | `room`, `street`, `stage` with muted colours | `calm`, `mystery` | storyteller bean, wry |
 | **calm / sleep / kindness** | `soft` | `sunny`, `room`, empty space | `calm` | slow, warm, gentle jokes |
 | **money / hustle / contests / hype** | `hype` | `stage`, `desk`, `street` | `upbeat`, `playful`, `triumphant` | fast cuts, bold reactions |
 
 How to apply it:
-- **Pick one theme per video** and pass it at the start: `python ~/.claude/skills/line-boil/engine/build.py new <project> --theme noir` (themes: `classic`, `noir`, `sepia`, `soft`, `hype`).
+- **Pick one theme per video** and pass it at the start: `python ~/.claude/skills/line-boil/engine/build.py new <project> --theme noir` (themes: `pop`, the default, then `classic`, `noir`, `sepia`, `soft`, `hype`; `classic` is the old primaries).
   The theme swaps the five channel colours together and the sets use a deep background on a dark theme, so everything you draw keeps working: use `RED`, `BLUE`, `YEL`, `PAPER`, `INK` as always and never type a colour in.
   The thumbnail renders in the same theme, so it matches the video. To change the theme later, set `"theme"` in `project.json` and re-render.
 - **A theme is a tone, not a licence to be grim or graphic.** A dark topic still teaches, stays honest, keeps the hook and the jokes, and does not show gore, violence on people or anything a young viewer should not see. Dark here means **dread and dry humour**: the quiet room, the one lit window, the bean who slowly understands.
 - **Mixed topics:** use the theme of the *opening promise*. The mood can swing inside a video by changing the set, the music and the faces; the theme stays.
-- **When unsure,** use `classic`: a wrong dark video is worse than a plain one.
+- **When unsure,** use `pop`: a wrong dark video is worse than a plain one.
 
 ## Steps
 
@@ -212,6 +227,7 @@ and one just before the iris closes (the last picture). Read no other images. Sc
 - the topic's subject, not a stand-in bean, is the focus in most shots, and the shots vary (wide, close-up, map, cutaway, reaction)
 - the faces act, fit the line, and are funny
 - there is enough movement and variety: no two shots alike in a row, and something changes about every 2 s
+- it looks polished and full: the subject fills the frame with depth (no big empty walls, no awkward crops), moves ease and settle, and the transitions are mixed
 - it is in sync: actions land on their words. Judge this from the `at()` anchors and `check`; stills cannot show sound, so say so rather than guess.
 - the first frame grabs: mid-action, a face or the topic object, readable at feed size
 - the last picture pays off: the hero's face on the payback line
@@ -221,7 +237,7 @@ Fix only the shots that are visibly weak, in at most one fix round and one re-re
 **5. Final score.** In `<project>-review.md` and the hand-over, give:
 - the original script score
 - the revised script score
-- the animation score (the mean of the seven)
+- the animation score (the mean of the eight)
 - the final overall score (the mean of the revised script score and the animation score)
 - the remaining issues, if any
 

@@ -1,6 +1,11 @@
 // main.js: the clock, shots, camera, transitions and sound cues. Loaded last.
-// 24 fps, animated on twos: every drawing is held for 2 frames and every line boils through 3 variants.
-const FPS = 24;
+// Motion (project.json "motion", build.py writes window.MOTION):
+//  'smooth' (new videos): 30 fps, a new drawing every frame, so moves, camera and transitions glide; the line boil changes 8 times a second
+//    (calmer than every frame) and is independent of the motion, so a moving shape keeps its wobble.
+//  'twos' (older videos): 24 fps on twos: every drawing is held for 2 frames and every line boils through 3 variants.
+const SMOOTH = typeof window !== 'undefined' && window.MOTION === 'smooth';
+const FPS = SMOOTH ? 30 : 24, STEP = SMOOTH ? 1 : 2, BOIL_HZ = 8;
+window.FPS_OUT = FPS; window.STEP = STEP;
 let NOW = 0, DRAWING = 0;
 const SHOTS = [];
 const CUES = [];
@@ -117,10 +122,17 @@ function cue(t, kind, gain = 1) { CUES.push({ t: Math.round(t * 1000) / 1000, ki
 function shot(start, def) { def.start = start; SHOTS.push(def); return def; }
 
 const CAM0 = { x: W / 2, y: H / 2, z: 1, r: 0, shake: 0 };
+// In smooth motion a shot never sits dead still: on top of its own cam it drifts, a slow eased push-in of about 4% across the shot
+// (drift: a number sets the amount, drift: 0 or false turns it off, a negative number pulls out).
 function applyCam(s, lt) {
-  const c = s.cam ? track(s.cam, lt, CAM0) : CAM0;
+  const c = Object.assign({}, s.cam ? track(s.cam, lt, CAM0) : CAM0);
+  if (SMOOTH && s.drift !== false && s.drift !== 0) {
+    const d = typeof s.drift === 'number' ? s.drift : 0.04, len = Math.max(0.5, (s.end || s.start + 3) - s.start);
+    c.z *= 1 + d * EASE.io(clamp(lt / len, 0, 1));
+  }
   let ox = 0, oy = 0;
-  if (c.shake) { ox = (hash(DRAWING, 1, 5) - .5) * 2 * c.shake; oy = (hash(DRAWING, 2, 5) - .5) * 2 * c.shake; }
+  const sk = SMOOTH ? Math.floor(NOW * 24) : DRAWING;   // shake changes 24 times a second, not every frame
+  if (c.shake) { ox = (hash(sk, 1, 5) - .5) * 2 * c.shake; oy = (hash(sk, 2, 5) - .5) * 2 * c.shake; }
   ctx.translate(W / 2 + ox, H / 2 + oy);
   ctx.scale(c.z, c.z);
   ctx.rotate(c.r);
@@ -146,39 +158,97 @@ function prepareShots() {
   SHOTS.sort((a, b) => a.start - b.start);
   SHOTS.forEach((s, i) => {
     s.end = i + 1 < SHOTS.length ? SHOTS[i + 1].start : VO_END();
-    if (s.tr === 'smear') cue(s.end - D, 'whoosh', 0.8);
+    if (s.tr === 'smear') cue(s.end - (SMOOTH ? WHIP : D), 'whoosh', 0.8);
   });
   const last = SHOTS[SHOTS.length - 1];
   if (last && last.tr === 'iris') cue(IRIS_START() + 0.1, 'slide_down', 0.6);
   _sorted = true;
 }
 
+// smooth motion's transitions: a smear is a real whip pan (WHIP s out, WHIP s in, eased, with speed streaks); a 'pop' punches into the
+// new shot from 12% closer; a plain cut lands with a tiny 2% settle so it feels placed, not switched.
+const WHIP = 0.2, POP = 0.28, SETTLE = 0.18;
+
+// the rich look's finish over the picture: printed-paper grain (3 tiles that boil with the line) and a soft vignette
+const _grain = [];
+function grainTile(v) {
+  if (_grain[v]) return _grain[v];
+  const g = document.createElement('canvas');
+  g.width = g.height = 256;
+  const gx = g.getContext('2d'), img = gx.createImageData(256, 256);
+  for (let i = 0; i < 256 * 256; i++) {
+    const n = 128 + (hash(i, v, 77) - .5) * 120 + (hash(i >> 3, v, 78) - .5) * 40;
+    img.data[i * 4] = img.data[i * 4 + 1] = img.data[i * 4 + 2] = n; img.data[i * 4 + 3] = 255;
+  }
+  gx.putImageData(img, 0, 0);
+  return (_grain[v] = ctx.createPattern(g, 'repeat'));
+}
+function finish() {
+  if (!RICH) return;
+  ctx.save();
+  ctx.setTransform(1, 0, 0, 1, 0, 0);
+  // light: warm from the top, cool toward the floor, so flat walls and skies read as lit space, not a filled box
+  ctx.globalCompositeOperation = 'soft-light';
+  const lg = ctx.createLinearGradient(0, 0, CW * 0.25, CH);
+  lg.addColorStop(0, 'rgba(255,236,200,0.55)');
+  lg.addColorStop(0.55, 'rgba(128,128,128,0)');
+  lg.addColorStop(1, 'rgba(40,24,90,0.5)');
+  ctx.fillStyle = lg;
+  ctx.fillRect(0, 0, CW, CH);
+  ctx.globalCompositeOperation = 'overlay';
+  ctx.globalAlpha = THEME_NAME === 'noir' ? 0.1 : 0.13;
+  ctx.fillStyle = grainTile(V);
+  ctx.fillRect(0, 0, CW, CH);
+  ctx.globalAlpha = 1;
+  ctx.globalCompositeOperation = 'multiply';
+  const g = ctx.createRadialGradient(CW / 2, CH * 0.45, Math.min(CW, CH) * 0.35, CW / 2, CH / 2, Math.hypot(CW, CH) * 0.58);
+  g.addColorStop(0, 'rgba(255,255,255,0)');
+  g.addColorStop(1, THEME_NAME === 'noir' ? 'rgba(20,16,40,0.55)' : 'rgba(60,40,90,0.22)');
+  ctx.fillStyle = g;
+  ctx.fillRect(0, 0, CW, CH);
+  ctx.restore();
+}
+
 function renderFrame(f) {
   prepareShots();
-  const n = Math.floor(f / 2);
+  const n = SMOOTH ? f : Math.floor(f / 2);
   DRAWING = n;
-  V = n % 3;
-  NOW = n * 2 / FPS;
+  NOW = SMOOTH ? f / FPS : n * 2 / FPS;
+  V = SMOOTH ? Math.floor(NOW * BOIL_HZ) % 3 : n % 3;
   const t = NOW;
   let i = SHOTS.findIndex((s, k) => t >= s.start && (k === SHOTS.length - 1 || t < SHOTS[k + 1].start));
   if (i < 0) i = 0;
   const s = SHOTS[i] || { start: 0, end: VO_END(), draw() {} }, lt = t - s.start;
+  const prevTr = i > 0 ? SHOTS[i - 1].tr || 'cut' : null;
   ctx.setTransform(CW / W, 0, 0, CH / H, 0, 0);
   ctx.fillStyle = PAPER;
   ctx.fillRect(0, 0, W, H);
   ctx.save();
-  // smear transition: the last drawing of the shot slides out, the first of the next slides in
-  let whip = 0;
-  if (s.tr === 'smear' && t >= s.end - D - 1e-6) whip = -1;
-  if (i > 0 && SHOTS[i - 1].tr === 'smear' && lt < D - 1e-6) whip = 1;
-  if (whip) ctx.translate(whip * -70 * (W / 540), 0);
+  // smear transition: on twos, the last drawing of the shot slides out and the first of the next slides in; smooth, a whip pan
+  let whip = 0, speed = 0;
+  if (SMOOTH) {
+    if (s.tr === 'smear' && t >= s.end - WHIP - 1e-6) { const u = clamp((t - (s.end - WHIP)) / WHIP, 0, 1); whip = -EASE.in(u) * W * 0.6; speed = u; }
+    else if (prevTr === 'smear' && lt < WHIP) { const u = clamp(lt / WHIP, 0, 1); whip = (1 - EASE.out(u)) * W * 0.6; speed = 1 - u; }
+    if (whip) ctx.translate(whip, 0);
+    let z = 1;
+    if (prevTr === 'pop' && lt < POP) z = 1 + 0.12 * (1 - EASE.out(lt / POP));
+    else if (prevTr === 'cut' && lt < SETTLE) z = 1 + 0.02 * (1 - EASE.out(lt / SETTLE));
+    if (z !== 1) { ctx.translate(W / 2, H / 2); ctx.scale(z, z); ctx.translate(-W / 2, -H / 2); }
+  } else {
+    if (s.tr === 'smear' && t >= s.end - D - 1e-6) whip = -1;
+    if (i > 0 && SHOTS[i - 1].tr === 'smear' && lt < D - 1e-6) whip = 1;
+    if (whip) ctx.translate(whip * -70 * (W / 540), 0);
+    speed = whip ? 1 : 0;
+  }
   applyCam(s, lt);
   if (s) s.draw(lt, t, s);
   ctx.restore();
-  if (whip) for (let k = 0; k < 9; k++) {
-    const y = (60 + k * 105 + rnd(n, k) * 40) * (H / 960), x = rnd(n, k + 20) * W;
-    line([[x - 160, y], [x + 160, y + (rnd(n, k + 40) - .5) * 10]], 4 + rnd(n, k + 60) * 5, 970 + k, k % 3 === 0 ? INK : [RED, BLUE, YEL][k % 3], 2);
+  const sn = SMOOTH ? Math.floor(NOW * 24) : n;
+  if (speed > 0.15) for (let k = 0; k < 9; k++) {
+    const y = (60 + k * 105 + rnd(sn, k) * 40) * (H / 960), x = rnd(sn, k + 20) * W, len = 160 * (SMOOTH ? 0.4 + speed : 1);
+    line([[x - len, y], [x + len, y + (rnd(sn, k + 40) - .5) * 10]], 4 + rnd(sn, k + 60) * 5, 970 + k, k % 3 === 0 ? INK : [RED, BLUE, YEL][k % 3], 2);
   }
+  finish();
   drawCaptions(t, s);
   if (s.tr === 'iris' && i === SHOTS.length - 1) {
     // close from fully open (past the farthest corner) down to black, slow at both ends
@@ -194,7 +264,7 @@ function renderFrame(f) {
 function setup() {
   const cvs = document.getElementById('c');
   ctx = cvs.getContext('2d');
-  window.TOTAL_FRAMES = Math.ceil(VO_END() * FPS / 2) * 2;
+  window.TOTAL_FRAMES = Math.ceil(VO_END() * FPS / STEP) * STEP;
   prepareShots();
   window.renderFrame = renderFrame;
   window.grab = (q = 0.92, scale = 1) => {

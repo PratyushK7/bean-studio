@@ -1,6 +1,6 @@
 // node render.js <project> info
 // node render.js <project> stills <t1,t2,...> [scale]     -> <project>/stills/s_<t>.jpg
-// node render.js <project> frames <f0> <f1> <out.mp4>     -> frames f0..f1-1 at 24 fps (each drawing rendered once, held 2 frames)
+// node render.js <project> frames <f0> <f1> <out.mp4>     -> frames f0..f1-1 at the project's fps (smooth: 30, every frame drawn; twos: 24, each drawing held 2 frames)
 // node render.js <project> cues <out.json>
 // node render.js <project> thumb <out.png>                -> web/thumb.html, frame 0, full 1080x1920 PNG
 // Playwright comes from the animation kit (build.py sets NODE_PATH).
@@ -27,6 +27,7 @@ const path = require('path');
     process.exit(2);
   }
   const total = await page.evaluate(() => window.TOTAL_FRAMES);
+  const fps = await page.evaluate(() => window.FPS_OUT || 24), step = await page.evaluate(() => window.STEP || 2);
   const frame = async (f, q, scale) => {
     const d = await page.evaluate(([f, q, s]) => { renderFrame(f); return grab(q, s); }, [f, q, scale]);
     if (errors.length) { console.log('render error at frame', f, ':', errors[0]); process.exit(3); }
@@ -35,26 +36,26 @@ const path = require('path');
 
   if (mode === 'info') {
     const shots = await page.evaluate(() => SHOTS.map(s => [+s.start.toFixed(2), +s.end.toFixed(2), s.tr || 'cut']));
-    console.log(JSON.stringify({ frames: total, seconds: total / 24, shots }));
+    console.log(JSON.stringify({ frames: total, fps, seconds: total / fps, shots }));
   } else if (mode === 'stills') {
     const dir = path.join(proj, 'stills');
     fs.mkdirSync(dir, { recursive: true });
     const scale = parseFloat(b || '0.5');
     for (const t of a.split(',').map(Number)) {
-      const f = Math.min(total - 1, Math.round(t * 24));
+      const f = Math.min(total - 1, Math.round(t * fps));
       const out = path.join(dir, `s_${t.toFixed(2)}.jpg`);
       fs.writeFileSync(out, await frame(f, 0.85, scale));
       console.log(out);
     }
   } else if (mode === 'frames') {
     const f0 = +a, f1 = Math.min(+b, total), out = c;
-    const ff = spawn('ffmpeg', ['-y', '-v', 'error', '-f', 'image2pipe', '-framerate', '24', '-c:v', 'mjpeg', '-i', '-',
-      '-c:v', 'libx264', '-preset', 'medium', '-crf', '18', '-pix_fmt', 'yuv420p', '-r', '24', out], { stdio: ['pipe', 'inherit', 'inherit'] });
+    const ff = spawn('ffmpeg', ['-y', '-v', 'error', '-f', 'image2pipe', '-framerate', String(fps), '-c:v', 'mjpeg', '-i', '-',
+      '-c:v', 'libx264', '-preset', 'medium', '-crf', '18', '-pix_fmt', 'yuv420p', '-r', String(fps), out], { stdio: ['pipe', 'inherit', 'inherit'] });
     const write = async buf => { if (!ff.stdin.write(buf)) await new Promise(r => ff.stdin.once('drain', r)); };
-    for (let f = f0; f < f1; f += 2) {
+    for (let f = f0; f < f1; f += step) {
       const buf = await frame(f, 0.94, 1);
       await write(buf);
-      if (f + 1 < f1) await write(buf);   // on twos: the same drawing for two frames
+      if (step === 2 && f + 1 < f1) await write(buf);   // on twos: the same drawing for two frames
     }
     ff.stdin.end();
     const code = await new Promise(r => ff.on('close', r));

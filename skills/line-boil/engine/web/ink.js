@@ -16,10 +16,33 @@ const THEMES = {
   sepia:   { INK: '#2b211a', PAPER: '#f1e4c8', RED: '#b8452f', BLUE: '#4f7a86', YEL: '#d49a3a' },   // old and warm: history, nostalgia, how it used to be
   soft:    { INK: '#2a2a33', PAPER: '#fff6ee', RED: '#f28b94', BLUE: '#7fb8d8', YEL: '#ffd98a' },   // gentle and pastel: sleep, kids, kindness, calm
   hype:    { INK: '#14101c', PAPER: '#fffdf2', RED: '#ff3b4a', BLUE: '#2563ff', YEL: '#ffe11a' },   // loud and saturated: money, hustle, contests, hype
+  pop:     { INK: '#1e1838', PAPER: '#fff1e0', RED: '#ff5d6c', BLUE: '#25a99c', YEL: '#ffbe3d' },   // modern and warm: coral, teal and marigold on cream, navy ink
 };
 const THEME_NAME = (typeof window !== 'undefined' && THEMES[window.THEME]) ? window.THEME : 'classic';
 const { INK, PAPER, RED, BLUE, YEL } = THEMES[THEME_NAME];
 const DEEP = THEMES[THEME_NAME].DEEP || null;   // a dark theme's room, sky and wall colour: sets use it instead of their bright default (see _dk in sets.js)
+// The look (project.json "look", build.py writes window.LOOK): 'rich' (new videos) gives every filled shape a cel shadow on its lower right,
+// a light rim on its upper left, and lays paper grain and a soft vignette over the frame; 'flat' (older videos) is the original flat print.
+const RICH = typeof window !== 'undefined' && window.LOOK === 'rich';
+// The shadow colour: fills darken toward a cool violet (not grey or black), the way cel painters shade, so shadows stay colourful.
+const SHADE_TO = THEME_NAME === 'noir' ? [8, 10, 26] : THEME_NAME === 'sepia' ? [60, 32, 24] : [46, 30, 84];
+const _shades = {};
+function _rgb(c) {
+  if (typeof c !== 'string' || c[0] !== '#' || (c.length !== 7 && c.length !== 4)) return null;
+  const h = c.length === 4 ? c.slice(1).split('').map(x => x + x).join('') : c.slice(1);
+  return [0, 2, 4].map(i => parseInt(h.slice(i, i + 2), 16));
+}
+// shadeOf(color, k): the colour mixed k of the way to the shadow colour; lightOf(color, k): toward white. null for colours that are not hex.
+function shadeOf(c, k = 0.3) {
+  const key = c + k;
+  if (key in _shades) return _shades[key];
+  const v = _rgb(c);
+  return (_shades[key] = v && `rgb(${v.map((x, i) => Math.round(x + (SHADE_TO[i] - x) * k)).join(',')})`);
+}
+function lightOf(c, k = 0.35) {
+  const v = _rgb(c);
+  return v && `rgb(${v.map(x => Math.round(x + (255 - x) * k)).join(',')})`;
+}
 const TAU = Math.PI * 2;
 let ctx = null;
 let V = 0;
@@ -122,8 +145,44 @@ function shape(pts, fill, w = 3.6, seed = 1, amp = 1.6, sub = 6) {
   if (fill) {
     const dx = (hash(seed, 1, V + 50) - .5) * 2.6, dy = (hash(seed, 2, V + 50) - .5) * 2.2;
     fillDense(p, fill, dx, dy);
+    if (RICH && w > 0 && fill !== INK) celShade(p, fill, dx, dy);
   }
   if (w > 0) ribbon(p, true, w, seed, false, INK);
+}
+// the rich look's cel shading: a shadow crescent on the lower right and a thin light rim on the upper left, both clipped to the shape.
+// The size follows the shape (about an eighth of its smaller side, capped), so a bean and a planet both read as round.
+function celShade(p, fill, dx, dy) {
+  const sh = shadeOf(fill, 0.3);
+  if (!sh) return;
+  let x0 = 1e9, y0 = 1e9, x1 = -1e9, y1 = -1e9;
+  for (const q of p) { if (q[0] < x0) x0 = q[0]; if (q[0] > x1) x1 = q[0]; if (q[1] < y0) y0 = q[1]; if (q[1] > y1) y1 = q[1]; }
+  const m = Math.min(x1 - x0, y1 - y0);
+  if (m < 14) return;   // pupils, dots and thin bars stay flat
+  const k = Math.min(26, m * 0.13);
+  ctx.save();
+  ctx.beginPath();
+  ctx.moveTo(p[0][0] + dx, p[0][1] + dy);
+  for (let i = 1; i < p.length; i++) ctx.lineTo(p[i][0] + dx, p[i][1] + dy);
+  ctx.closePath();
+  ctx.clip();
+  // shadow: fill everything in the shade, then lay the fill back over a copy shifted up and left, leaving the crescent
+  fillDense(p, sh, dx, dy);
+  fillDense(p, fill, dx - k * 0.75, dy - k);
+  // rim: a light sliver along the top left, the shape minus a copy shifted down and right
+  const li = lightOf(fill, 0.32);
+  if (li && m > 40) {
+    ctx.fillStyle = li;
+    ctx.beginPath();
+    ctx.moveTo(p[0][0] + dx, p[0][1] + dy);
+    for (let i = 1; i < p.length; i++) ctx.lineTo(p[i][0] + dx, p[i][1] + dy);
+    ctx.closePath();
+    const r = Math.min(7, m * 0.04);
+    ctx.moveTo(p[0][0] + dx + r, p[0][1] + dy + r * 1.1);
+    for (let i = p.length - 1; i >= 0; i--) ctx.lineTo(p[i][0] + dx + r, p[i][1] + dy + r * 1.1);
+    ctx.closePath();
+    ctx.fill('evenodd');
+  }
+  ctx.restore();
 }
 // fillOnly: a flat shape with no outline (pupils, shadows, cheeks)
 function fillOnly(pts, color, seed = 1, amp = 1.3) {
