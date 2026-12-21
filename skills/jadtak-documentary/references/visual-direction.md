@@ -82,7 +82,39 @@ twentieth century, late afternoon sun slanting through the doorway, eye-level 35
 no signage
 ```
 
-## Card catalogue (Remotion, `src/Cards.tsx` and `src/MapCard.tsx`)
+## The card look: Cinema (`src/Cinema.tsx`; the owner's pick, 21 Dec 2026)
+
+The owner rejected the first cards as "boring, not clean, nothing special". Their faults were:
+- light rays on almost every card;
+- gold-gradient serif type;
+- a blurred, muddy picture behind;
+- awkward wraps ("100 ladkiyan, har / saal");
+- teal on one card, gold on the next, red stamps on another;
+- tiny labels in the middle of a dark frame.
+
+The owner chose Cinema from three samples, and Root.tsx gives it to every video from pahad-ki-shaadi on. The other two
+samples were a paper-and-ink "gazetteer" and a Kumaoni Aipan look; they're in `src/Lab.tsx`, reels in `videos/_style-lab/`.
+
+- **The picture stays sharp.** The card's own scene picture slowly zooms behind it and darkens only on the left, where the
+  words sit. Cards spread across the frame (split, list, flow) dim it more.
+- **Type:**
+  - Khand Bold, the thumbnails' font, for heads and numbers, in white with one marigold accent (`#FFB627`);
+  - Mukta for small text;
+  - small uppercase letter-spaced tags in marigold for kickers, labels and sources.
+- **Layout:** everything sits left-aligned 150 px in. Sizes are fitted so the longest line fits: a long question takes two
+  big lines, never one small line.
+- **One way of moving:**
+  - expo ease-out;
+  - lines rise out of a mask;
+  - words arrive as they're read;
+  - rules and arrows draw on;
+  - numbers count in fixed digit cells, so nothing slides.
+- **Never:** blur, rays, glow or dust. The words fade out at the end, but the picture stays, so the next shot dissolves in
+  over the scene.
+- **Classic cards:** `books`, `layers`, `columns`, `melt`, `halflife` and `map` have no Cinema design yet. They fall back to
+  the classic card, so give one a Cinema design before a new video uses it. The first three videos stay classic.
+
+## Card catalogue (Remotion, `src/Cinema.tsx`; classic in `src/Cards.tsx`; maps in `src/MapCard.tsx`)
 
 | `card.type` | Use for | `props` |
 |---|---|---|
