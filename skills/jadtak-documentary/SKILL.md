@@ -244,7 +244,20 @@ A few lines, then stop:
       `<question>? | <hook phrase> | <search words>`.
     - Claim only what the ledger supports. "बर्फ़ में खोया" was dropped because nobody knows where the machine is.
     - Call things what they are. A generator is "मशीन", never "न्यूक्लियर डिवाइस", which reads as a bomb.
-    - The thumbnail answers the title with a picture and 2 to 4 words; it doesn't repeat the title.
+    - **The thumbnail says what the video is about at a glance**, then hooks. The owner rejected thumbnails whose words
+      were only a hook ("नाम नहीं, सिर्फ़ क़ीमत"): "it's not clear what the video is about" (21 Dec 2026). So it has three
+      layers, the same top two on every variant:
+      - when, in a red box ("100 साल पहले");
+      - what, in white ("पहाड़ी शादी");
+      - the variant's own hook, the biggest words, in yellow ("दुल्हन की क़ीमत!", "दहेज नहीं, क़ीमत!", "दूल्हा कंधों पर!").
+    - **Make it punchy:**
+      - The words are huge: about 140–215 px on 1280×720, in Khand Bold, with a thick black outline and a hard shadow.
+      - Keep space between lines so the vowel marks below a line never touch the next one.
+      - Push the art's colour: saturation 1.35–1.4, contrast 1.15, a warm glow on the subject and a vignette. Darken only
+        the strip behind the words.
+      - Ring the object the hook names, such as the coin.
+      - Check the three side by side at phone size, about 250 px wide, before showing them. The worked example is
+        `pahad-ki-shaadi-100-saal-pehle/thumbnail/thumb.html`.
   - the description, and the YouTube chapters printed by the video's `chapters.py` from the current timeline, so they stay
     right after a re-voice;
   - one credit line for every music track used (each Kevin MacLeod track, and any Audio Library line it asks for);
