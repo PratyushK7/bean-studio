@@ -115,6 +115,21 @@ essence, one "somebody wanted, but, so, then" for the whole video, and the endin
   - Every key number gets a rewind card (`fraction`, `race`, `wipe`, `melt`, `halflife`): a picture of the fact that people
     replay, not a number read aloud.
   - Nanda Devi v5 (`v5-line-map.json`, the eval's v5 section) is the worked example: the reorder and four cuts it made.
+- **Map every earlier video's curve onto its subtitles** (owner, 23 Dec 2026: "study and learn from the previous videos'
+  analytics"). Use the Analytics API with Jad Tak's sign-in (`audienceWatchRatio` by `elapsedVideoTimeRatio`; it lags
+  about 3 days), or Studio's SVG path scaled to its average view. Then list the line playing at each steep drop and each
+  bump. The study is `channels/jadtak/research/retention-2026-12-23.md`. What it found, all of it now a rule:
+  - **The first sentence is the shock, landed in under 5 seconds.** Shaadi lost 30% in 10 s on "Kalpana kijiye, sau saal
+    pehle…". Sardi lost 32% by 0:24 on scene-setting fragments, and Neem Karoli Baba lost 21% on an early negation.
+  - **At most two promise lines, then the first story.** Method lines ("yeh sab record mein hai"), restated questions and
+    statistics at 0:30–2:00 each cost about 9% per 10 s.
+  - **No explanation run longer than three lines.** Shaadi lost 18% of those left on its bride-service economics.
+  - **What brings viewers back:**
+    - a twist line;
+    - an "aaj bhi" link to today (where the object is kept, what still survives), every few minutes;
+    - a vivid specific scene;
+    - one honest promise of the end in the middle third ("video ke aakhir mein…", shaadi +9 points at 4:40).
+  - **Keep the close short:** every curve dips at the like and subscribe line.
 
 Pick the central question, its honest answer and the takeaway. Choose the cold open, the best story's slot, the seed and
 its payoff, the emotional low, and the callback. Lay the chapters on the band's template
