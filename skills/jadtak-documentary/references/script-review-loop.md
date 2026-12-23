@@ -34,6 +34,11 @@ The script must hook and keep viewers to the end, using psychology. The worked e
    await p.waitForTime(1500); await p.click(await find(/button "Send"(?! \[disabled)/));
    ```
    - Attaching the file keeps 14k characters out of the tool call.
+   - If the file picker hangs the tab (23 Dec 2026: every later action on ChatGPT timed out), paste the prompt as text
+     instead. A small Python script reads the prompt file, puts it into the `run` code as a JSON string
+     (`page.insertText(<json>)`, then click "Send") and calls neo through `tools/neo.py`, passing the MCP session id as
+     `session` so it can use your tab. That keeps the text out of the tool call too. Use unique placeholders such as
+     `@@TEXT@@`, because the prompt itself contains words like TEXT.
    - Then wait until the "Stop" button is gone (poll a snapshot every ~9 s, under 60 s per run).
    - Read the reply with `p.read()`, sliced from "ChatGPT said". Pull out the lines that match `/\d(\.\d)?\s*\/\s*10/`
      plus the "weakest" and "structural" sections, so the reply doesn't flood the context.
