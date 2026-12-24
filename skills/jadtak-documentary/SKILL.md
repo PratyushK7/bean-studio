@@ -130,6 +130,19 @@ essence, one "somebody wanted, but, so, then" for the whole video, and the endin
     - a vivid specific scene;
     - one honest promise of the end in the middle third ("video ke aakhir mein…", shaadi +9 points at 4:40).
   - **Keep the close short:** every curve dips at the like and subscribe line.
+- **Moving video between the pictures, made in code** (owner, 24 Dec 2026: "i don't want only photos, i want some
+  videos in between too which can be made using the code itself"). Plan about one motion scene a minute: roughly 15–20
+  in a 20-minute video, mostly in the explanation stretches. They cover what a still can't show: a route drawing itself,
+  a spread (ash, people), a time ribbon sliding to each date, a tree that forks or goes dark, a count filling, a cross-section
+  stacking, two lines meeting.
+  - Build them in `remotion/src/Motion.tsx`: d3-geo with world-atlas `land-50m` for maps, `@remotion/paths` (evolvePath)
+    for lines, SVG and `@remotion/noise` for particles, `@remotion/three` only if 3D is needed.
+  - **Maps draw coastlines only, never country borders**, so no contested border (India's above all) is ever drawn.
+  - Schematic, never fake footage. Every mark comes from a ledger fact; routes and regions are drawn as approximate.
+  - On screen: names and numbers only, in the Cinema look. Time the scene's beats to the spoken words using the scratch
+    narration's line timings.
+  - List the scenes in the plan (insaan-kaise-bana's plan, section 10, is the worked example; its "four humans" map is the
+    first one built) and build them after the owner approves the script.
 
 Pick the central question, its honest answer and the takeaway. Choose the cold open, the best story's slot, the seed and
 its payoff, the emotional low, and the callback. Lay the chapters on the band's template
