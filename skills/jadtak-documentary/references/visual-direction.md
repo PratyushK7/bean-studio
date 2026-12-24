@@ -7,7 +7,7 @@ built in Remotion (`channels/jadtak/remotion/`), so the fields below feed it dir
 
 | Field | Required | What it holds |
 |---|---|---|
-| `kind` | yes | `still` (an illustration or photo), `archive` (real photograph, document or footage), `card` (a code-built graphic), `map` |
+| `kind` | yes | `still` (an illustration or photo), `archive` (real photograph, document or footage), `card` (a code-built graphic), `map`, `motion` (a code-made moving scene, see below) |
 | `visual` | yes | One plain English sentence of what is on screen: subject, place, action, camera move. Written for an editor. |
 | `prompt` | for AI stills | The image-generation prompt: the **visible composition only** (see "Prompts" below). |
 | `frame` | when the picture exists | Path under the video's `art/` folder without extension, e.g. `frames/L012-barber-shop` (for `still` and `archive`). |
@@ -147,6 +147,19 @@ samples were a paper-and-ink "gazetteer" and a Kumaoni Aipan look; they're in `s
 
 Card text is short (2 to 8 words), comes from the narration or the ledger, and never introduces a fact the narration does
 not say. Card text never carries a source tag, a status word or a disclaimer. Keep map crops inside regions whose borders are not disputed.
+
+**Motion scenes** (`kind: motion`, `src/Motion.tsx`, the owner's ask of 24 Dec 2026). In the hinglish source, ASSET holds
+`{"type": <scene>, "props": {...}}`. The scene plays full screen for the line's length, and its beats land on the line's own
+words (`useWord`: a word's place in the text times the shot's length), so they stay right with any voice take. The scenes
+built so far (insaan-kaise-bana), in `MOTION_TYPES`:
+`fourHumans` (`part` 1|2), `route` (`part`: a key of `ROUTES`), `tobaAsh`, `piltdown` (`part` together|apart), `treeSplit`,
+`lucy40`, `footprints`, `layers`, `braid`, `dennyLines`, `altitude`, `dna`, `endingTree`.
+- A new video adds its own scenes to `MOTION_TYPES` in the same style: dark ground, Khand labels, white and marigold, grain
+  and a vignette from `Frame`.
+- Maps draw coastlines only (`land-50m`), never borders.
+- Check every scene in the `motion-lab-<video>` composition (`public/<slug>/motion-lab.json`, written from script.json and
+  the scratch timings) before the timeline. Render a still of each at about 78% of its length, and fix labels that go off
+  screen or wait for the line's last word.
 
 ## Shots and editing rhythm by beat
 
