@@ -17,7 +17,7 @@ BANDS = {  # words, re-hook gap (s), a reveal must land by (s), most sections (s
     "standard": {"words": (2900, 3500), "gap": 90, "reveal_by": 180, "chapters": 5},
     "long": {"words": (5600, 6400), "gap": 120, "reveal_by": 240, "chapters": 7},
 }
-KINDS = {"still", "archive", "card", "map"}
+KINDS = {"still", "archive", "card", "map", "motion"}   # motion: a code-made scene (remotion/src/Motion.tsx)
 PULLS = {"hook", "rehook", "reveal", "question", "handoff", "promise", "stamp"}
 QUOTE_OK = {"established", "reported", "account", "verified"}
 NOT_EVENTS = {"dramatized", "unsupported"}
@@ -199,7 +199,7 @@ def main():
         if re.search(r"[A-Za-z]", t): warn.append(f"L{n}: Latin letters in narration (the voice reads Devanagari)")
         if re.search(r"[/%&()\[\]]|डॉ\.|किमी", t): warn.append(f"L{n}: symbol or abbreviation in narration")
         if l.get("kind") == "still" and not (l.get("frame") or l.get("prompt")): warn.append(f"L{n}: still with no frame and no prompt")
-        if l.get("kind") in ("card", "map") and not l.get("card"): warn.append(f"L{n}: {l['kind']} with no card spec")
+        if l.get("kind") in ("card", "map", "motion") and not l.get("card"): warn.append(f"L{n}: {l['kind']} with no card spec")
     if sum(said(l).count("दोस्तों") for l in lines) > 1: warn.append("'दोस्तों' more than once")
     qpm = sum(said(l).count("?") for l in lines) / max(total / 60, 1)
     if qpm > 2: warn.append(f"{qpm:.1f} questions a minute (aim for 2 or fewer)")

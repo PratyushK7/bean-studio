@@ -180,8 +180,11 @@ video 3 on, the music carries the emotion as a second narrator.
 - **An emotion map before any track.** For every beat of the script, name the feeling the viewer should have: curiosity,
   dread, wonder, tension, grief, relief, pride or warmth. The music changes when the feeling changes, not when a chapter
   starts.
-- **Many cues.** Plan a new cue at every turn of the story: about one every 60 to 90 s, so 8 to 12 cues in a 10 to 12 minute
-  video. In `audio-cues.json`, every `chapters` entry after the first gets a `from` anchor (`{"line", "text", "at"}`), and
+- **Music all along, many cues** (the owner, 24 Dec 2026: "add musics and sfxs all along"). The bed runs under the whole
+  video and drops out only for a planned silence. Plan a new cue at every turn of the story: about one every 40 to 60 s, so
+  25 or more cues in 17 minutes (insaan-kaise-bana's `make_cues.py` is the worked example: 27 cues, 16 effect cues, 15
+  ambience beds). Place each effect on its spoken word with `W(line, word)`: its place in the line by characters, times
+  the line's length in the scratch narration. In `audio-cues.json`, every `chapters` entry after the first gets a `from` anchor (`{"line", "text", "at"}`), and
   `make_music.py` changes the track there. A track may come back later; the motif should.
 - **A motif.** One recurring tune for the main person or place (a bansuri phrase, a sitar figure, a santoor line). It plays
   in the cold open, returns at the emotional low, and resolves at the callback.
