@@ -276,14 +276,47 @@ A few lines, then stop:
   that still fail are listed in `voice/voice-check.md`; reword them and re-run. `make_timeline.py` refuses a take that
   hasn't passed. Never use `--chunks`: reading many lines per request dropped words and put pauses mid-sentence (the
   Neem Karoli Baba take, 2026-11-19).
-  - **Pace (from the retention data):** the narration runs about 8% faster than pace 0.92, with pauses about 20% shorter.
-    Takes are cached by a hash of the text and the settings, so changing `pace` in `voice.json` re-records (and pays for)
-    every line. To speed up takes you already have, run `voice/speed_up.py <slug>` (atempo 1.08; it rescales the line
-    times and the srt). Then run the music holds from the sped-up folder, so the held srt matches.
+  - **The narrator** (25 Dec 2026): Sarvam `bulbul:v4-flash`, the documentary persona `ratan_hi_documentary`, pace 1.0,
+    temperature 0.7. The owner found the old voice (v3 `aditya`) boring and chose this one by ear.
+    - To choose or re-check a voice, audition first: `voice/audition.py <slug> --dry` prints the cost, then
+      `voice/audition.py <slug>` has each candidate read the hook, a twist and an emotional beat with the real take's
+      pauses. 7 voices on 10 lines cost about Rs 8.
+    - v4-flash's personas are `name_language_style` (documentary, narration, latenight, news, character…), and v4-flash
+      costs Rs 2 per 1,000 characters against v3's Rs 3.
+  - **Pace (from the retention data):** pace 1.0 on v4-flash reads at about the speed that the old pace 0.92 plus an 8%
+    speed-up gave, with pauses about 20% shorter. Don't run `voice/speed_up.py` on v4 takes; it is only for v3 takes
+    already paid for.
+    - Takes are cached by a hash of the text and the settings, so changing `pace` in `voice.json` re-records (and pays for)
+      every line.
+    - The beat paces in `voice.json` were rescaled for the new base (the old values ÷ 0.92), so a reveal still reads a
+      little slower than the rest.
+  - **Numbers in the Whisper check:** Whisper writes spoken numbers as digits ("चालीस हज़ार" → "40,000") and DNA in Latin
+    letters. The check counts each number it hears as covering up to two words, so these lines aren't re-read (and paid
+    for) for nothing.
 - **Music and sound** (`references/visual-direction.md`, "Music and sound"): an emotion map, then 8 to 12 line-anchored
   music cues with one motif, Indian instruments for the heart, music moments of 3 to 6 s, stings, risers and ambience.
   `channels/jadtak/remotion/make_music.py <slug> preview` makes the listening mix. The owner hears it and approves the
   music before the render.
+  - **Sound check** (25 Dec 2026; the owner asked for music and effects "at every point required to keep the viewers
+    engaged"): after every preview, run `python remotion/check_sound.py <slug>`. It must report 0 before the owner hears
+    the mix, and again on the paid voice before the render. It flags:
+    - dead air: the whole mix near-silent for more than 1.2 s;
+    - music dropouts over 2 s outside the planned silences. These come from tracks with silent intros or quiet
+      passages: start the cue past them with its `offset`;
+    - flat stretches: more than 35 s with no new sound event (a music change, an effect, ambience, a music moment, a
+      silence);
+    - tunes that play longer than 100 s;
+    - bare beats: twist, turn, payoff, hook, rehook and callback lines, and chapter starts, with nothing within 1.5 s;
+    - buried effects: an effect under 3 dB above the music, or an ambience bed more than 10 dB under it;
+    - effects that peak over the voice, and a mix within 1 dB of full scale;
+    - masked words: any 10 s where the music sits under 14 dB below the voice in 1–4 kHz. The approved Nanda Devi and
+      shaadi mixes never went under 14.8.
+  - Set `"min_margin_db": 18` in the plan's mix. It pulls the bed down only where a busy track comes too close to the
+    words.
+  - Effects tied to a word use `W(line, word)` in `make_cues.py`. It places the effect where Whisper hears that word in the
+    narration: the paid take when there is one, otherwise the scratch voice. So run `make_cues.py` again after the paid
+    voice, before the holds.
+  - Insaan's first plan failed 80 checks. Its ambience beds were 11–20 dB under the music, which means nobody hears them.
 - Subtitles are never burned in.
 - **Master:** `master.py` to −14 LUFS; `check_glitches.py` must report 0 before the owner sees a cut.
 - **Render safety** (shaadi v6, 21 Dec 2026):
