@@ -325,6 +325,9 @@ A few lines, then stop:
 - Subtitles are never burned in.
 - **Master:** `master.py` to −14 LUFS; `check_glitches.py` must report 0 before the owner sees a cut.
 - **Render safety** (shaadi v6, 21 Dec 2026):
+  - Render with `sh remotion/render_parts.sh <slug> <vN>` (25 Dec 2026). It renders four muted parts, the sound once, and
+    joins them into `cut/final-<vN>.mp4`. Insaan's first single render was killed at frame 4,115 by a T3 restart. A finished
+    part is kept, so a rerun resumes. Check the joins with `check_glitches.py`, as for any cut.
   - Run a render in the background with the 2-hour limit; the default 30 minutes kills it.
   - Stopping the background task does not stop Remotion's Node process: kill its process tree (`taskkill /PID <npx pid>
     /T /F`), or two renders end up writing the same file.
