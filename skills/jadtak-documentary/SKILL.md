@@ -289,6 +289,20 @@ A few lines, then stop:
   - **Picture rhythm:** the hits change picture every 4–9 s. Ours was every 10 s, with 7 changes in the first minute.
     - Aim for a new picture or scene every 6 s or so in the first two minutes.
     - Give lines over 12 s a second picture (`frame2`).
+    - In `build.py`, `FRAMES` gives a later sentence of a held picture its own picture, and `FRAME2` cuts a long line
+      halfway to a second one. Both are keyed by the start of the Hinglish line, like LABELS. A reused key is a callback,
+      such as the viewer picture on "inside you" and again on the last line.
+    - `art/make_index.py` gives frame2 pictures slots too.
+    - insaan v7 (26 Dec 2026): 17 new pictures took the first two minutes from 15 picture changes to 19 (about one every
+      6 s), and no picture is now held over 12 s.
+    - Only the pictures change, so the sound stays byte-identical (check with md5). Copy `audio.m4a` and `audio.done`
+      into the new `parts-vN` so `render_parts.sh` skips the sound render.
+  - **ChatGPT pictures** (`tools/chatgpt_runner.py`): since 26 Dec 2026, BrowserOS neo offers only its `run` tool
+    (Playwright).
+    - The runner drives one task tab through it. The chat box is `.ProseMirror`; the send button's name starts with
+      "Send".
+    - It takes about 35 s a picture, one fresh chat each.
+    - Attaching character sheets isn't ported, so paste the look lines into the prompt.
   - **Devices worth reusing** (Motion.tsx):
     - an unknown face as a backlit silhouette with a "?" (`silhouette`);
     - species fading out one by one on a time ribbon, an unknown end drawn dashed with "?" (`extinctions`);
