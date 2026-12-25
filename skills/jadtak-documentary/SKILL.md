@@ -290,9 +290,14 @@ A few lines, then stop:
       every line.
     - The beat paces in `voice.json` were rescaled for the new base (the old values ÷ 0.92), so a reveal still reads a
       little slower than the rest.
-  - **Numbers in the Whisper check:** Whisper writes spoken numbers as digits ("चालीस हज़ार" → "40,000") and DNA in Latin
-    letters. The check counts each number it hears as covering up to two words, so these lines aren't re-read (and paid
-    for) for nothing.
+  - **Whisper's spellings in the check:** these must never cost a re-read (insaan's first take paid for 15 needless ones).
+    - Whisper writes spoken numbers as digits ("अठारह सौ तिरसठ" → "1863", "तीन लाख पंद्रह हज़ार" → "3,15,000"). When
+      it heard digits, the script's number words are left out of the comparison.
+    - Whisper writes English words in Latin letters ("Oxford", "DNA"), and these count as heard.
+    - Whisper drops or adds aspiration (डेढ़ → डेड़, लाख → लाक, सात → साथ), so the check compares consonants with
+      aspiration removed.
+    - A line that still fails after that: read what Whisper heard in `voice/voice-check.md` before rewording. If the
+      voice was right, fix the check, not the line.
 - **Music and sound** (`references/visual-direction.md`, "Music and sound"): an emotion map, then 8 to 12 line-anchored
   music cues with one motif, Indian instruments for the heart, music moments of 3 to 6 s, stings, risers and ambience.
   `channels/jadtak/remotion/make_music.py <slug> preview` makes the listening mix. The owner hears it and approves the
