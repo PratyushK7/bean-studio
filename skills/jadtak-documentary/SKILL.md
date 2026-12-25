@@ -73,6 +73,21 @@ One paragraph in `<slug>-plan.md`: who or what, the period, why people search fo
   ```
   Study 3 to 5 of them (owner-supplied ones first) the way `transcript-analysis.md` studies the base three: beat map with
   timestamps, devices used, where they drag, what they get wrong. Write the table into the plan ("Reference videos studied").
+- **Also study the 3 or 4 most-viewed English videos on the topic** (25 Dec 2026, the owner: learn how they keep viewers
+  hooked, and their edit style, not only their script). The angle that won in English is often not yet done in Hindi.
+  - Find them with `yt-dlp --flat-playlist --print "%(view_count)s|%(channel)s|%(title)s|%(id)s" "ytsearch15:<query>"`.
+  - Download each at 360p with its subtitles and `--write-info-json`, into the gitignored
+    `research/reference-transcripts/_raw/`. Other people's text and video never go on GitHub.
+  - For each one, record:
+    - the hook and the promise;
+    - the everyday picture, the myth knocked down, the teases;
+    - the personal-relevance payoff and the ending line;
+    - words a minute and picture changes a minute (ffmpeg `scene>0.3`);
+    - the "most replayed" peaks from `heatmap` in the info json;
+    - two 4×4 contact sheets (the first minute and the whole video) for the edit style.
+  - Borrow angles, structure and devices, never wording. A translated script is still someone else's script, and YouTube's
+    reused-content rules can stop its monetisation.
+  - Insaan's study is the worked example: `research/english-hits-insaan-2026-12-25.md`.
 - If YouTube asks for a sign-in or a bot check, stop and report; never bypass it.
 
 ### 3. Build the research inventory: `<slug>-ledger.md`
