@@ -88,6 +88,13 @@ One paragraph in `<slug>-plan.md`: who or what, the period, why people search fo
   - Borrow angles, structure and devices, never wording. A translated script is still someone else's script, and YouTube's
     reused-content rules can stop its monetisation.
   - Insaan's study is the worked example: `research/english-hits-insaan-2026-12-25.md`.
+  - What the four hits shared, now in every script where the facts allow:
+    - an everyday picture the viewer can see themselves in (a Neanderthal on a New York subway);
+    - a named myth knocked down ("Homo stupidus");
+    - what the subject does in the viewer's own body or life today: the biggest relevance payoff, made Indian where the
+      data allows (half of South Asians carry the Neanderthal Covid-risk stretch);
+    - a light moment every so often;
+    - a last line that pays off the title.
 - If YouTube asks for a sign-in or a bot check, stop and report; never bypass it.
 
 ### 3. Build the research inventory: `<slug>-ledger.md`
@@ -271,6 +278,22 @@ A few lines, then stop:
   and `chapter` from `script.json`; `npx remotion render`).
   - **Pictures:** each one only zooms, in or out by turns, at one steady speed. The owner rejected punch-in cuts and
     multi-point glides as abrupt.
+  - **No chapter names on screen** (25 Dec 2026: the owner found "Shuruaat" and "Adhyay n" unprofessional). Chapters live
+    only in the YouTube description.
+  - **On-picture overlays** (25 Dec 2026, from the English hits). Script lines carry them; `build.py` sets them in its
+    LABELS and POPS tables:
+    - `"label"`: the place and year of a find, in clean caps bottom left as the line starts ("Taung, Dakshin Africa ·
+      1924"). It names what we see, never a source.
+    - `"pop": {"word", "text", "sub"}`: a key number in marigold as its spoken word is said ("40,000 / saal pehle").
+    - About 10 labels and 7 pops in an 18-minute video.
+  - **Picture rhythm:** the hits change picture every 4–9 s. Ours was every 10 s, with 7 changes in the first minute.
+    - Aim for a new picture or scene every 6 s or so in the first two minutes.
+    - Give lines over 12 s a second picture (`frame2`).
+  - **Devices worth reusing** (Motion.tsx):
+    - an unknown face as a backlit silhouette with a "?" (`silhouette`);
+    - species fading out one by one on a time ribbon, an unknown end drawn dashed with "?" (`extinctions`);
+    - a strand whose stretches light up as they are named (`genes`);
+    - comparison bars that grow on their words (`covidBars`).
   - **Before a render goes to the owner:** run `python check_glitches.py <slug>`.
     - It flags flicker (a card flashing empty for a frame) and jumps inside a shot (text re-wrapping, a count making its
       label wobble).
