@@ -408,6 +408,13 @@ A few lines, then stop:
     narration: the paid take when there is one, otherwise the scratch voice. So run `make_cues.py` again after the paid
     voice, before the holds.
   - Insaan's first plan failed 80 checks. Its ambience beds were 11–20 dB under the music, which means nobody hears them.
+  - Fixes that worked on insaan v7 (27 Dec 2026, 26 found to 0):
+    - A sharp effect laid on a word can clip on the voice's peaks and still sound buried, both at once. Put it in the
+      pause after the line, `A(n, "end", 0.1)`, with a 1–2 s music moment and a short `reduce` under it. If the file ends
+      on a crash, give it a long `fade_out`.
+    - A ticking clock as single hits clips the mix. Lay it as a short ambience bed under each line that names the time.
+    - Before choosing an offset, measure the track's loudness every 2 s. A dip under −40 dB inside the cue's span reads as
+      "no music".
 - Subtitles are never burned in.
 - **Master:** `master.py` to −14 LUFS; `check_glitches.py` must report 0 before the owner sees a cut.
 - **Render safety** (shaadi v6, 21 Dec 2026):
