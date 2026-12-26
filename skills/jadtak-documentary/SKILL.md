@@ -115,13 +115,47 @@ a consequence decades later). Keep the extraordinary anecdotes: their evidence s
 whether.
 
 ### 5. Design the opening and the chapters
-Fill script-base's framework sheet in the plan first: the title, the 4 or 5 questions it raises, the one-sentence
-essence, one "somebody wanted, but, so, then" for the whole video, and the ending emotion. Then:
+**The spine comes first** (owner, 26 Dec 2026: follow the winning structure exactly; script-base §0, from the study of
+56 hits in `script-base/references/winning-scripts-study.md`).
+- Fill the spine sheet in the plan and in `script.json` (`"spine"`). Show it to the owner and get approval before
+  writing a single line. It holds:
+  - the title's question and the contradiction behind it;
+  - the one- or two-sentence answer;
+  - the controlling idea;
+  - the clock;
+  - the protagonist;
+  - a ladder of 4–7 rungs;
+  - the teaching stops, each with an everyday picture;
+  - the plants and their payoffs;
+  - the synthesis line;
+  - the ending.
+- `scriptcheck.py` hard-fails a script with no spine, and warns on:
+  - two clocks;
+  - "Phir" chains;
+  - thin "kyunki/isliye" joins.
+- **Insaan v6 is the counter-example.**
+  - The title asked "insaan kaise bana?", the hook asked "baaki teen kahan gaye?", the frame was "a missing-persons
+    case", and the ending answered a fourth question.
+  - The first three chapters never touched the hook's question.
+  - It swapped between when a fossil was found (1871, 1912, 1924…) and when its owner lived (37 lakh, 18 lakh years
+    ago…) almost every line.
+  - It had 9 lines starting "Phir"; "kyunki" 0.4 and "isliye" 0.0 per 1,000 words, against the Hindi hits' 0.6–3.7 and
+    0.1–1.3. ("Aap" was not the difference: Dhruv Rathee's Titanic uses it about as little.)
+  - The owner found it "stating the facts line by line, jumping here and there, very disconnected".
+- **The Hindi hits to study first:**
+  - Dhruv Rathee's Titanic: "unsinkable" as the thread, a wall clock, doubts answered aloud.
+  - Dhruv Rathee's Apollo 11: the broken switch planted at 0:30 and paid off at 13:09, the top replay.
+  - Nitish Rajput's Mohit Sharma: the cold open's scene told in full at the top replay.
+  - StudyIQ: "chaar kaaran", then "ab in chaaron ko ek saath rakhiye…".
+
+Then fill the rest of script-base's framework sheet in the plan: the title, the 4 or 5 questions it raises, the
+one-sentence essence, one "somebody wanted, but, so, then" for the whole video, and the ending emotion. Then:
 - **Every story must answer one of the title's questions.** Cut a story that doesn't, however famous or surprising.
   (In the Neem Karoli Baba v5 script, Steve Jobs, Zuckerberg, the visitor count and the train-name origin pulled away
   from "was he Hanuman?" and made the video read like a list.)
-- **Order the stories by rising importance toward the answer**, in time order unless a jump earns its place. Don't hop
-  between decades from chapter to chapter.
+- **Order the stories as rungs of the ladder**: each answers the question the last one raised, on the spine's one clock.
+  A discovery story is told at the rung it proves, as a short scene ("how do we know? A bone found in 1924..."), and the
+  story returns to its own clock. Don't hop between decades from chapter to chapter.
 - **Few sections:** Short 3, Standard 4 to 5, Long 6 to 7. No "Adhyay" cards on screen unless the story has real acts;
   the YouTube chapters in the description are enough. A teaser line at the end of every section reads as manufactured:
   use an open loop only where the next part really is bigger.

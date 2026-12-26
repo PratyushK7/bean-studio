@@ -185,6 +185,33 @@ def main():
             elif "कमेंट" in t:
                 (warn if doc.get("band") == "long" else hard).append(f"L{n + 1}: comment prompt before the last 10% ({mmss(times[n][0])})")
 
+    # H10 the spine (owner, 26 Dec 2026; script-base §0 and references/winning-scripts-study.md): one question asked
+    # aloud early and answered at the end, one controlling idea, one clock, a ladder of rungs joined by cause
+    sp = doc.get("spine") or {}
+    for k in ("question", "answer", "idea", "clock", "ladder"):
+        if not sp.get(k): hard.append(f"spine: no '{k}' in script.json's \"spine\" (fill the spine sheet and get the owner's OK first)")
+    if sp.get("question") and not sp["question"].rstrip().endswith("?"): warn.append("spine: the question doesn't end in '?'")
+    if sp.get("ladder") and not 4 <= len(sp["ladder"]) <= 7: warn.append(f"spine: {len(sp['ladder'])} rungs (aim for 4 to 7)")
+    for r in sp.get("ladder") or []:
+        at = (r.get("at") or "").strip()
+        hit = [l for l in lines if at and l.get("text", "").startswith(at)]
+        if at and not hit: warn.append(f"spine: rung '{at[:40]}' is not the start of any line")
+        elif hit and "?" not in hit[0]["text"]: warn.append(f"spine: rung '{at[:40]}' isn't asked aloud as a question")
+    if any(l.get("beat") for l in lines):
+        q_t = next((times[n][0] for n, l in enumerate(lines) if l.get("beat") == "question" or "?" in l.get("text", "")), None)
+        if q_t is None or q_t > 90: warn.append(f"spine: no question aloud in the first 90 s (first at {mmss(q_t) if q_t is not None else 'never'})")
+    spoken = " ".join(said(l) for l in lines)
+    per_k = lambda pat: len(re.findall(pat, spoken)) * 1000 / max(1, words)
+    causal = per_k(r"क्योंकि|इसलिए|इसी वजह|इसी लिए|तभी तो")
+    if causal < 1.0: warn.append(f"joins: 'kyunki/isliye' {causal:.1f} per 1000 words (the Hindi hits 1.0-4.6; facts need causes, not 'phir')")
+    clock = []
+    for l in lines:
+        t = l.get("text", "")
+        cal, deep = bool(re.search(r"\b(1[0-9]{3}|20[0-9]{2})\b", t)), bool(re.search(r"(lakh|hazaar|crore|million)\s+saal", t, re.I))
+        if cal != deep: clock.append("calendar" if cal else "deep")
+    switches = sum(1 for a, b in zip(clock, clock[1:]) if a != b)
+    if switches > 6: warn.append(f"two clocks: {switches} switches between calendar years and deep time (spine clock: {sp.get('clock', '?')}); stay on one, flashbacks announced")
+
     # warnings: length, sentences, words, rhythm
     lo, hi = band["words"]
     if not lo <= words <= hi: warn.append(f"length: {words} words for band '{doc.get('band', 'standard')}' ({lo} to {hi})")
@@ -220,8 +247,10 @@ def main():
     if not any(l.get("beat") == "cta" for l in lines[-4:]): warn.append("no call to action in the last lines")
     opens = Counter(said(l).split()[0].strip(",") for l in lines if said(l).split())
     for w, c in opens.items():
-        if w in ("और", "लेकिन", "फिर") and c > len(lines) / 15:
+        if w in ("और", "लेकिन") and c > len(lines) / 15:
             warn.append(f"{c} lines start with '{w}' (aim for at most {len(lines) // 15}; vary the openings)")
+        if w == "फिर" and c > len(lines) / 30:   # "and then" chains read as a list (insaan v6 had 8)
+            warn.append(f"{c} lines start with 'फिर' (aim for at most {len(lines) // 30}: join by cause or question, not 'and then')")
 
     rep = [f"# scriptcheck: {doc.get('title', sj.name)}", "",
            f"{len(lines)} lines · {words} words · about {mmss(total)} · band {doc.get('band', 'standard')} · ledger ids known: {len(rows)}", "",
