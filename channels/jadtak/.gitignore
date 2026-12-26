@@ -11,6 +11,7 @@
 # per-line paid voice takes and other generated folders
 videos/*/voice/chunks/
 videos/*/voice/fast/
+videos/*/voice/audition/chunks/
 videos/*/cut/
 videos/*/audio-preview*/
 videos/*/scratch/
@@ -19,6 +20,8 @@ remotion/public/
 remotion/_backup-*/
 # full text of articles and raw caption downloads: other people's copyrighted text, not for a public repo
 videos/*/research/sources/
+videos/*/research/wiki/
+videos/*/research/reference-transcripts/
 research/reference-transcripts/_raw/
 *.json3
 *.jsonl

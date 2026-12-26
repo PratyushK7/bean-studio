@@ -39,3 +39,13 @@ the YouTube Audio Library through neo in the owner's browser, check each track's
 - **A Flute's Mourning** and **Lotus Pond**, Aakash Gandhi. YouTube Audio Library licence: free to use on YouTube, and no
   credit line is needed in the description (Studio's licence column says "YouTube Audio Library licence", not Creative
   Commons). They're the Indian motif for Nanda Devi, in place of Ishikari Lore, which is Japanese.
+
+## Added 18 Dec 2026 (picked by feel for Nanda Devi's emotion map)
+
+Downloaded from incompetech.com (Kevin MacLeod, CC BY 4.0, same credit line as above). They were chosen from incompetech's
+own catalogue data (`pieces.json`: the composer's feel tags, instruments and notes), not from their names:
+Drums of the Deep, Impending Boom, Oppressive Gloom, Heart of Nowhere, Constance, The Escalation, Satiate - only strings
+(incompetech file "Satiate Strings"), Plaint, Thunder Dreams, Mirage, Stormfront, Final Count, Bittersweet, Promises to Keep.
+
+What that data says about tracks used before: Danger Storm is "Dark, Mysterious, Humorous, Grooving", Spy Glass is cool jazz
+("useful for ennui or boredom"), Covert Affair is "Bouncy". Check a track's feel in `pieces.json` before using it for a scene.

@@ -368,6 +368,17 @@ def build(slug, voice, rows, plan, tail):
     band = zero_phase(signal.butter(2, [1000 / (SR / 2), 4000 / (SR / 2)], "bandpass", output="sos"), bed)
     dip = (1 - 10 ** (mix["presence_dip_db"] / 20)) * np.interp(t, np.arange(m), g, right=0).astype("float32")
     bed = limit((bed - band * dip[:, None]).astype("float32"), mix["music_ceiling"])   # the bed never peaks into the voice
+    if mix.get("min_margin_db"):
+        # a guard (25 Dec 2026, from check_sound.py): over any 2 s of speech the bed stays min_margin_db under the voice in the
+        # 1-4 kHz band, so a busy stretch of one track is pulled down there and the music keeps its level everywhere else
+        sos = signal.butter(2, [1000 / (SR / 2), 4000 / (SR / 2)], "bandpass", output="sos")
+        ve, be = (10 ** (frames_db(signal.sosfilt(sos, x).astype("float32")) / 10) for x in (voice, bed.mean(1)))   # as measure() and check_sound.py hear it
+        k = min(len(ve), len(speech)); ve, be, sp = ve[:k], be[:k], speech[:k]
+        box = np.ones(int(2.0 / HOP)) / int(2.0 / HOP); dens = np.convolve(sp, box, "same")
+        margin = 10 * np.log10(np.convolve(ve * sp, box, "same") + 1e-12) - 10 * np.log10(np.convolve(be * sp, box, "same") + 1e-12)
+        extra = np.where(dens > 0.2, np.minimum(0.0, margin - mix["min_margin_db"]), 0.0)
+        extra = smoothed(extra, HOP / 0.8, HOP / 0.3)                 # in over 0.3 s, back over 0.8 s
+        bed *= np.interp(np.arange(n) / SR / HOP, np.arange(k), 10 ** (extra / 20), right=1.0).astype("float32")[:, None]
 
     # sound effects: their own stem, never ducked
     fx = np.zeros((n, 2), dtype="float32"); hits_log = []
@@ -388,7 +399,7 @@ def build(slug, voice, rows, plan, tail):
             pan = c.get("pan", 0.0); lr = np.array([np.cos((pan + 1) * np.pi / 4), np.sin((pan + 1) * np.pi / 4)]) * np.sqrt(2)
             a = int(tt * SR); b = min(n, a + len(smp))
             if c.get("fade_out"):
-                fo = int(c["fade_out"] * SR); smp[-fo:] *= np.linspace(1, 0, fo)[:, None]
+                fo = min(len(smp), int(c["fade_out"] * SR)); smp[-fo:] *= np.linspace(1, 0, fo)[:, None]   # a file shorter than its fade fades whole
             fx[a:b] += smp[:b - a] * 10 ** (lev / 20) * lr
             hits_log.append((c["id"], round(tt, 2), round(lev, 1)))
     # ambience: a looped sound under a stretch of the story (wind, snowstorm, fire, a crowd), on the effects stem, dipped under speech
@@ -488,6 +499,9 @@ def cues_main(slug, mode, argv):
         md += ["", "## Effect hits", "", "| Cue | Time | Level (dBFS peak) |", "|---|---|---|"]
         md += [f"| {c} | {int(tt // 60)}:{tt % 60:05.2f} | {lv} |" for c, tt, lv in hits]
         (out / "cues-resolved.md").write_text("\n".join(md) + "\n", encoding="utf-8")
+        (out / "cues-resolved.json").write_text(json.dumps({"cues": [dict(zip(["label", "line", "at", "t", "how"], r)) for r in resolved],
+                                                           "hits": [dict(zip(["id", "t", "level_db"], h)) for h in hits]},
+                                                          ensure_ascii=False, indent=1, default=float), encoding="utf-8")   # for check_sound.py
         # 14-second listening clips around every silence, reduction, effect and chapter change, for the human audition
         clips = out / "clips"; clips.mkdir(exist_ok=True); seen = set()
         for label, line, at, tt, how in resolved:

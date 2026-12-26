@@ -6,7 +6,9 @@ A script line can carry its own production fields (written by the jadtak-documen
   "frame2": "frames/L005-hands-close"   optional second picture: the line's shot splits in half and cuts to it (long lines)
   "credit": "फ़ोटो: ..."                  for kind "archive": the on-screen credit shown instead of the illustration tag
   "card": {"type": "date", "props": {}}  a card from src/Cards.tsx, or {"type": "map", "props": {...}} for src/MapCard.tsx
-  "chapter": "..."                       on a chapter's first line: the on-screen chapter title (in Hindi)
+  "chapter": "..."                       on a chapter's first line: the chapter's name (YouTube chapters; not shown in the Cinema look)
+  "label": "Taung, Dakshin Africa · 1924"  on a still: the place (and year) shown bottom left as the line starts
+  "pop": {"word": "चालीस", "text": "40,000", "sub": "saal"}   on a still: a key number shown as its spoken word is said
 The hand-set tables below (FRAME, CARDS, MAPS, CHAPTER_HI) are only for the first video, which predates those fields.
 Run: python make_timeline.py neem-karoli-baba-hanuman-ansh"""
 import json, re, shutil, sys
@@ -227,13 +229,24 @@ def main():
         # the backdrop for graphics: the nearest illustration before (or after) this line
         prev = [s for s in still_lines if s <= n] or still_lines
         shot["bg"] = frames[prev[-1]] if prev else ""
+        # overlays on a picture (25 Dec 2026): "label" names the place, "pop" = {"word", "text", "sub"} shows a key number as
+        # its (spoken, Devanagari) word is said; frames are absolute, so they survive the merging of shots below
+        if shot["type"] == "still" and (l.get("label") or l.get("pop")):
+            window = round(end * FPS) - shot["from"]; ov = []
+            if l.get("label"): ov.append({"f": shot["from"] + 12, "dur": max(30, min(round(3.5 * FPS), window - 6)), "kind": "label", "text": l["label"]})
+            if l.get("pop"):
+                said = l.get("say", l["text"]); k = said.find(l["pop"]["word"])
+                at = shot["from"] + round((max(0, k) / max(1, len(said))) * (t["end"] - start) * FPS) - 4
+                ov.append({"f": at, "dur": max(30, min(round(2.6 * FPS), shot["from"] + window - at - 4)), "kind": "pop",
+                           "text": l["pop"]["text"], **({"sub": l["pop"]["sub"]} if l["pop"].get("sub") else {})})
+            shot["overlays"] = ov
         shots.append(shot)
         if shot["type"] == "still" and n in frames2 and shot["dur"] >= 2 * FPS:
             # a long line cuts halfway to its second picture; the half-step id keeps Remotion's keys unique
             half = shot["dur"] // 2
             second = dict(shot, i=n + 0.5, props=dict(shot["props"], src=frames2[n], dir=(n + 1) % 4))
             second["from"], second["dur"] = shot["from"] + half, shot["dur"] - half
-            second.pop("chapter", None)
+            second.pop("chapter", None); second.pop("overlays", None)   # the label or pop is placed once, on the first half
             shot["dur"] = half
             shots.append(second)
     # consecutive lines on the same picture are one continuous shot (one camera move, no restart)
@@ -242,6 +255,7 @@ def main():
         prev = merged[-1] if merged else None
         if prev and sh["type"] == "still" and prev["type"] == "still" and sh["props"]["src"] == prev["props"]["src"] and "chapter" not in sh:
             prev["dur"] = sh["from"] + sh["dur"] - prev["from"]
+            if sh.get("overlays"): prev["overlays"] = prev.get("overlays", []) + sh["overlays"]
         else:
             merged.append(sh)
     shots = merged

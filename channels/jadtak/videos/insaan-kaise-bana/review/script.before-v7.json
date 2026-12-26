@@ -1,0 +1,2155 @@
+{
+ "title": "इंसान कैसे बना? | जब धरती पर चार तरह के इंसान थे | पूरी कहानी",
+ "alt_titles": [
+  "Insaan kaise bana?",
+  "इंसान कहाँ से आया? | Human Evolution की पूरी कहानी"
+ ],
+ "channel": "jadtak",
+ "language": "hi-Latn (Hinglish on screen, Devanagari to the voice)",
+ "band": "standard",
+ "target_minutes": 17,
+ "question": "Insaan aakhir bana kaise, kahan se aaya, aur baaki saare insaan kahan chale gaye?",
+ "answer": "Kisi ek din mein nahi, aur bandar se bhi nahi: kareeb saath-sattar lakh saal pehle Africa mein hamara raasta chimpanzee se alag hua; pehle pair badle (37 lakh saal pehle ke kadam), phir haath (33 lakh saal ke auzaar), phir dimaag aur aag; kai tarah ke insaan Africa se nikle aur Bharat tak aaye (15 lakh saal); hamari prajaati 3 lakh saal pehle Africa mein bani, 50-70 hazaar saal pehle Bharat ke raaste duniya mein phaili, doosre insaanon se mili, unke saath bachche hue, aur woh sab mit gaye.",
+ "gain": "Hum dharti ke aakhri bache hue insaan hain, aur Africa ke bahar ke lagbhag har insaan ke andar un insaanon ka hissa hai jo ab nahi rahe; Bharat is safar ka raasta tha.",
+ "ledger": "insaan-kaise-bana-ledger.md",
+ "references": [
+  "V1",
+  "V2",
+  "V3",
+  "V4"
+ ],
+ "end_screen": 20,
+ "status": "v6 (25 Dec 2026): v5 plus what the English hits do (Homo stupidus and the subway, what their DNA does in you, the Covid stretch), labels and number pops; v5 rebuild (24 Dec 2026): the investigation engine, after the owner found v4 too boring, waiting for the owner; where-it-began lane; the end screen recommends the Tibet video (if it is out first)",
+ "sources": [
+  "C. Darwin, The Descent of Man (1871; 2nd ed. 1874 read)",
+  "J. S. Weiner, The Piltdown Forgery, 1955",
+  "Abstracts: Brunet 2002, Berger 2006, Petraglia 2007, Green 2010, Krause 2010, Reich 2010, Pappu 2011, Huerta-Sanchez 2014, Higham 2014, Harmand 2015, Sutikna 2016, Slon 2018",
+  "Wikipedia: Taung Child, Raymond Dart, Piltdown Man, Lucy, Laetoli, Turkana Boy, Dmanisi hominins, Attirampakkam, Narmada Human, Jebel Irhoud, Neanderthal 1, Denisovan, Denny, Homo floresiensis, Youngest Toba eruption, Jwalapuram, EPAS1, Svante Paabo, Recent African origin, Sahelanthropus"
+ ],
+ "lines": [
+  {
+   "text": "Aapke sharir mein ek aise insaan ka DNA hai, jo chaalis hazaar saal pehle is dharti se mit chuka hai.",
+   "kind": "still",
+   "chapter": "Chaar insaan, ek bacha",
+   "frame": "frames/h03",
+   "visual": "A wrist with veins, a DNA model in soft light beyond",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: close shot of the inside of a human wrist and forearm with visible veins, an out-of-focus model of a DNA double helix in soft light behind, warm skin tones",
+   "facts": [
+    "F5",
+    "F1"
+   ],
+   "beat": "hook",
+   "say": "आपके शरीर में एक ऐसे इंसान का डीएनए है, जो चालीस हज़ार साल पहले इस धरती से मिट चुका है।",
+   "pop": {
+    "word": "चालीस",
+    "text": "40,000",
+    "sub": "saal pehle"
+   }
+  },
+  {
+   "text": "Aur woh akela nahi tha.",
+   "kind": "still",
+   "frame": "frames/h01",
+   "visual": "Four kinds of humans in four landscapes, dusk",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a wide panorama split by nature into four landscapes at dusk: a snowy European valley, a Siberian cave mouth, a tropical island forest and a dry African savanna, a small distant human figure standing in each, all looking toward the same setting sun, extreme wide shot",
+   "facts": [
+    "F4"
+   ],
+   "beat": "reveal",
+   "say": "और वो अकेला नहीं था।",
+   "cont": true
+  },
+  {
+   "text": "Saath hazaar saal pehle dharti par ek nahi, kam se kam chaar tarah ke insaan ek saath jee rahe the.",
+   "kind": "still",
+   "frame": "frames/h01",
+   "visual": "Four kinds of humans in four landscapes, dusk",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a wide panorama split by nature into four landscapes at dusk: a snowy European valley, a Siberian cave mouth, a tropical island forest and a dry African savanna, a small distant human figure standing in each, all looking toward the same setting sun, extreme wide shot",
+   "facts": [
+    "F4"
+   ],
+   "beat": "reveal",
+   "say": "साठ हज़ार साल पहले धरती पर एक नहीं, कम से कम चार तरह के इंसान एक साथ जी रहे थे।",
+   "pop": {
+    "word": "साठ",
+    "text": "60,000",
+    "sub": "saal pehle"
+   }
+  },
+  {
+   "text": "Europe ki thand mein Neanderthal, Siberia ki gufaon mein Denisovan, Indonesia ke ek dweep par ek metre ke chhote insaan, aur Africa se nikal kar phailte hue hum.",
+   "kind": "motion",
+   "card": {
+    "type": "fourHumans",
+    "props": {
+     "part": 1
+    }
+   },
+   "visual": "fourHumans card: 1",
+   "facts": [
+    "F1",
+    "F2",
+    "F3",
+    "F51"
+   ],
+   "beat": "reveal",
+   "say": "यूरोप की ठंड में नियंडरथल, साइबेरिया की गुफ़ाओं में डेनिसोवन, इंडोनेशिया के एक द्वीप पर एक मीटर के छोटे इंसान, और अफ़्रीका से निकल कर फैलते हुए हम।"
+  },
+  {
+   "text": "Aaj inmein se sirf ek bacha hai: hum.",
+   "kind": "motion",
+   "card": {
+    "type": "fourHumans",
+    "props": {
+     "part": 2
+    }
+   },
+   "visual": "fourHumans card: 2",
+   "facts": [
+    "F1",
+    "F3",
+    "F68"
+   ],
+   "beat": "reveal",
+   "say": "आज इनमें से सिर्फ़ एक बचा है: हम।"
+  },
+  {
+   "text": "Baaki teen kahan gaye?",
+   "kind": "still",
+   "frame": "frames/h04",
+   "visual": "A fossil skull on dark cloth under a single lamp",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: an ancient fossilised human skull resting on dark cloth under a single warm lamp in a dark room, dust in the beam, close medium shot",
+   "facts": [
+    "F5",
+    "F6"
+   ],
+   "beat": "question",
+   "opens": [
+    "L0"
+   ],
+   "say": "बाक़ी तीन कहाँ गए?",
+   "cont": true
+  },
+  {
+   "text": "Unke baare mein kisi ne kuch nahi likha; bas kuch haddiyaan bachi hain, aur hamare khoon mein unke nishaan.",
+   "kind": "still",
+   "frame": "frames/h04",
+   "visual": "A fossil skull on dark cloth under a single lamp",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: an ancient fossilised human skull resting on dark cloth under a single warm lamp in a dark room, dust in the beam, close medium shot",
+   "facts": [
+    "F5",
+    "F6"
+   ],
+   "beat": "question",
+   "say": "उनके बारे में किसी ने कुछ नहीं लिखा; बस कुछ हड्डियाँ बची हैं, और हमारे ख़ून में उनके निशान।"
+  },
+  {
+   "text": "Ek nakli khopdi, ek bachche ki khopdi par shikaari ke panjon ke nishaan, jwalamukhi ki raakh mein dabe kadam, aur Bharat ki mitti mein chhupa ek raaz.",
+   "kind": "motion",
+   "card": {
+    "type": "clues",
+    "props": {}
+   },
+   "visual": "clues card: ",
+   "facts": [
+    "F15",
+    "F29",
+    "F36",
+    "F47"
+   ],
+   "beat": "promise",
+   "opens": [
+    "L1",
+    "L4",
+    "L2"
+   ],
+   "say": "एक नक़ली खोपड़ी, एक बच्चे की खोपड़ी पर शिकारी के पंजों के निशान, ज्वालामुखी की राख में दबे क़दम, और भारत की मिट्टी में छुपा एक राज़।"
+  },
+  {
+   "text": "Aur Siberia ki ek gufa se nikli bas do centimetre ki ek haddi, jisne ek aisi ladki ki kahani kholi, jiske maa aur pita do alag tarah ke insaan the.",
+   "kind": "still",
+   "frame": "frames/h102",
+   "visual": "A 2 cm bone fragment on a gloved fingertip",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a tiny grey bone fragment about two centimetres long resting on a gloved fingertip under a bright laboratory lamp, face out of frame, extreme close shot",
+   "facts": [
+    "F61",
+    "F62"
+   ],
+   "beat": "promise",
+   "opens": [
+    "L6"
+   ],
+   "say": "और साइबेरिया की एक गुफ़ा से निकली बस दो सेंटीमीटर की एक हड्डी, जिसने एक ऐसी लड़की की कहानी खोली, जिसके माँ और पिता दो अलग तरह के इंसान थे।"
+  },
+  {
+   "text": "Yeh kahani ek gumshudgi ki tafteesh hai, aur iska aakhri saboot aapke apne andar hai.",
+   "kind": "still",
+   "frame": "frames/h97",
+   "visual": "Fossil skulls of different human kinds in a row",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a row of fossil human skulls of different shapes and sizes on a long dark shelf, from small ape-like to modern, soft museum light, medium shot",
+   "facts": [
+    "F5"
+   ],
+   "beat": "rehook",
+   "say": "ये कहानी एक गुमशुदगी की तफ़्तीश है, और इसका आख़िरी सबूत आपके अपने अंदर है।"
+  },
+  {
+   "text": "1871 mein Charles Darwin ne ek andaaza lagaya: insaan ki jad shayad Africa mein hai.",
+   "kind": "still",
+   "chapter": "Pehla saboot: ek jhooth",
+   "frame": "frames/h13",
+   "visual": "A Victorian study, a hand writing with a quill",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a Victorian study in the 1870s, a hand with a quill pen writing in a large open notebook on a desk, a globe, specimen jars and books, the writing blurred and unreadable, window light, close medium shot",
+   "facts": [
+    "F10",
+    "F11"
+   ],
+   "beat": "setup",
+   "say": "अठारह सौ इकहत्तर में चार्ल्स डार्विन ने एक अंदाज़ा लगाया: इंसान की जड़ शायद अफ़्रीका में है।",
+   "cont": true
+  },
+  {
+   "text": "Lekin us waqt Africa se ek bhi puraani insaani haddi nahi mili thi.",
+   "kind": "still",
+   "frame": "frames/h13",
+   "visual": "A Victorian study, a hand writing with a quill",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a Victorian study in the 1870s, a hand with a quill pen writing in a large open notebook on a desk, a globe, specimen jars and books, the writing blurred and unreadable, window light, close medium shot",
+   "facts": [
+    "F10",
+    "F11"
+   ],
+   "beat": "setup",
+   "say": "लेकिन उस वक़्त अफ़्रीका से एक भी पुरानी इंसानी हड्डी नहीं मिली थी।"
+  },
+  {
+   "text": "Aur Europe ke bade scientists ko yeh baat jamti bhi nahi thi; unke hisaab se insaan ki shuruaat Europe ya Asia mein hui thi.",
+   "kind": "still",
+   "frame": "frames/h19",
+   "visual": "A world map on a museum table, a magnifier on Europe",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: an old map of the world spread on a museum table with a magnifying glass resting on Europe, the hands and sleeves of gentlemen in dark coats around it, no readable writing, close shot",
+   "facts": [
+    "F22"
+   ],
+   "beat": "turn",
+   "say": "और यूरोप के बड़े साइंटिस्ट्स को ये बात जमती भी नहीं थी; उनके हिसाब से इंसान की शुरुआत यूरोप या एशिया में हुई थी।"
+  },
+  {
+   "text": "Phir 1912 mein England ke Piltdown mein, bajri ki ek khadaan se, Charles Dawson naam ke ek shauqiya khoji ne woh cheez pesh ki, jiska sabko intezaar tha.",
+   "kind": "still",
+   "frame": "frames/h15",
+   "visual": "A gravel pit beside an English country lane, 1912",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a shallow gravel pit beside a hedged English country lane in Sussex in 1912, wooden sieves, spades and a wheelbarrow, grey summer light, wide shot",
+   "facts": [
+    "F12"
+   ],
+   "beat": "setup",
+   "say": "फिर उन्नीस सौ बारह में इंग्लैंड के पिल्टडाउन में, बजरी की एक खदान से, चार्ल्स डॉसन नाम के एक शौक़िया खोजी ने वो चीज़ पेश की, जिसका सबको इंतज़ार था।"
+  },
+  {
+   "text": "Ek khopdi, jiska dimaag insaan jaisa bada tha aur jabda bandar jaisa: theek waisa, jaisa experts sochte the, ki insaan mein sabse pehle dimaag bada hua hoga.",
+   "kind": "motion",
+   "card": {
+    "type": "piltdown",
+    "props": {
+     "part": "together"
+    }
+   },
+   "visual": "piltdown card: together",
+   "facts": [
+    "F14"
+   ],
+   "beat": "reveal",
+   "say": "एक खोपड़ी, जिसका दिमाग़ इंसान जैसा बड़ा था और जबड़ा बंदर जैसा: ठीक वैसा, जैसा एक्सपर्ट्स सोचते थे, कि इंसान में सबसे पहले दिमाग़ बड़ा हुआ होगा।"
+  },
+  {
+   "text": "British Museum ne use naam diya, insaan ki subah ka aadmi, aur England ko mil gaya duniya ka sabse puraana insaan.",
+   "kind": "card",
+   "card": {
+    "type": "label",
+    "props": {
+     "kicker": "Piltdown, 1912",
+     "text": "Insaan ki subah ka aadmi",
+     "sub": "England ka sabse puraana insaan?"
+    }
+   },
+   "visual": "label card: Insaan ki subah ka aadmi",
+   "facts": [
+    "F12"
+   ],
+   "beat": "reveal",
+   "say": "ब्रिटिश म्यूज़ियम ने उसे नाम दिया, इंसान की सुबह का आदमी, और इंग्लैंड को मिल गया दुनिया का सबसे पुराना इंसान।"
+  },
+  {
+   "text": "Baarah saal baad, South Africa ke Taung mein ek choona-patthar ki khadaan mein dynamite phata, aur malbe mein kuch ajeeb haddiyaan niklin.",
+   "kind": "still",
+   "frame": "frames/h20",
+   "visual": "A dynamite blast in a limestone quarry, 1924",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a dynamite blast throwing up rock and white dust in a limestone quarry in the South African highveld in 1924, workers sheltering behind rocks in the foreground, wide shot",
+   "facts": [
+    "F16"
+   ],
+   "beat": "setup",
+   "say": "बारह साल बाद, साउथ अफ़्रीका के टाउंग में एक चूना-पत्थर की खदान में डायनामाइट फटा, और मलबे में कुछ अजीब हड्डियाँ निकलीं।",
+   "label": "Taung, Dakshin Africa · 1924"
+  },
+  {
+   "text": "Unke bakse Johannesburg ke anatomy professor Raymond Dart ke ghar pahunche, theek us din, jab ghar par ek shaadi thi aur Dart uske liye taiyaar ho rahe the.",
+   "kind": "still",
+   "frame": "frames/h21",
+   "visual": "Two wooden crates of rocks at a house porch",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: two rough wooden crates full of rock lumps standing on the stone porch of a 1920s house in Johannesburg, a delivery cart in the street, afternoon light, medium shot",
+   "facts": [
+    "F16",
+    "F18"
+   ],
+   "beat": "texture",
+   "say": "उनके बक्से जोहानसबर्ग के एनाटॉमी प्रोफ़ेसर रेमंड डार्ट के घर पहुँचे, ठीक उस दिन, जब घर पर एक शादी थी और डार्ट उसके लिए तैयार हो रहे थे।"
+  },
+  {
+   "text": "Taiyaar hote-hote hi unhone ek baksa khola.",
+   "kind": "still",
+   "frame": "frames/h23",
+   "visual": "A fossil brain cast in a man's hands",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: close shot of a man's hands in rolled shirt sleeves holding a pale stone fossil shaped like the cast of a small brain with fine folds on its surface, lamplight",
+   "facts": [
+    "F17",
+    "F18"
+   ],
+   "beat": "reveal",
+   "say": "तैयार होते-होते ही उन्होंने एक बक्सा खोला।",
+   "cont": true
+  },
+  {
+   "text": "Andar ek patthar tha, jo kisi dimaag ka saancha tha.",
+   "kind": "still",
+   "frame": "frames/h23",
+   "visual": "A fossil brain cast in a man's hands",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: close shot of a man's hands in rolled shirt sleeves holding a pale stone fossil shaped like the cast of a small brain with fine folds on its surface, lamplight",
+   "facts": [
+    "F17",
+    "F18"
+   ],
+   "beat": "reveal",
+   "say": "अंदर एक पत्थर था, जो किसी दिमाग़ का साँचा था।"
+  },
+  {
+   "text": "Saath wale patthar mein usi dimaag ka chehra chhupa tha.",
+   "kind": "still",
+   "frame": "frames/h24",
+   "visual": "A knitting needle scraping rock from a fossil face",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: extreme close shot of a sharpened steel knitting needle scraping hard grey rock from a small fossil face emerging from the stone, a man's fingers, a desk lamp, dust",
+   "facts": [
+    "F17",
+    "F19"
+   ],
+   "beat": "texture",
+   "say": "साथ वाले पत्थर में उसी दिमाग़ का चेहरा छुपा था।",
+   "cont": true
+  },
+  {
+   "text": "Dart ne patni ki bunaai wali silaai ko nukeela kiya, aur roz patthar khurachne lage.",
+   "kind": "still",
+   "frame": "frames/h24",
+   "visual": "A knitting needle scraping rock from a fossil face",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: extreme close shot of a sharpened steel knitting needle scraping hard grey rock from a small fossil face emerging from the stone, a man's fingers, a desk lamp, dust",
+   "facts": [
+    "F17",
+    "F19"
+   ],
+   "beat": "texture",
+   "say": "डार्ट ने पत्नी की बुनाई वाली सिलाई को नुकीला किया, और रोज़ पत्थर खुरचने लगे।"
+  },
+  {
+   "text": "23 December 1924 ko patthar ke beech se ek bachche ka chehra unki taraf dekh raha tha.",
+   "kind": "card",
+   "card": {
+    "type": "date",
+    "props": {
+     "big": "23 December 1924",
+     "sub": "Patthar se nikla ek bachche ka chehra"
+    }
+   },
+   "visual": "date card: 23 December 1924",
+   "facts": [
+    "F19"
+   ],
+   "beat": "reveal",
+   "say": "तेईस दिसंबर उन्नीस सौ चौबीस को पत्थर के बीच से एक बच्चे का चेहरा उनकी तरफ़ देख रहा था।"
+  },
+  {
+   "text": "Teen-chaar saal ka bachcha.",
+   "kind": "still",
+   "frame": "frames/h25",
+   "visual": "A small child ancestor walking upright",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a small Australopithecus child of about three or four, covered in short dark hair, ape-like face with round eyes and a short muzzle, walking upright on two legs through dry grass at the edge of a woodland, morning light, medium wide shot",
+   "facts": [
+    "F23"
+   ],
+   "beat": "reveal",
+   "say": "तीन-चार साल का बच्चा।",
+   "cont": true
+  },
+  {
+   "text": "Dimaag chimpanzee jitna chhota, lekin khopdi ki banaavat bata rahi thi ki woh seedha khada hokar chalta tha.",
+   "kind": "still",
+   "frame": "frames/h25",
+   "visual": "A small child ancestor walking upright",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a small Australopithecus child of about three or four, covered in short dark hair, ape-like face with round eyes and a short muzzle, walking upright on two legs through dry grass at the edge of a woodland, morning light, medium wide shot",
+   "facts": [
+    "F23"
+   ],
+   "beat": "reveal",
+   "say": "दिमाग़ चिंपैंज़ी जितना छोटा, लेकिन खोपड़ी की बनावट बता रही थी कि वो सीधा खड़ा होकर चलता था।"
+  },
+  {
+   "text": "Yaani pehle bada dimaag nahi, pehle seedhi chaal.",
+   "kind": "still",
+   "frame": "frames/h27",
+   "visual": "A small fossil skull beside a chimpanzee skull",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a small fossil child skull placed beside a chimpanzee skull on a dusty museum shelf, a hand pointing between them, close shot",
+   "facts": [
+    "F23",
+    "F14"
+   ],
+   "beat": "twist",
+   "say": "यानी पहले बड़ा दिमाग़ नहीं, पहले सीधी चाल।",
+   "cont": true
+  },
+  {
+   "text": "Piltdown ka bilkul ulta.",
+   "kind": "still",
+   "frame": "frames/h27",
+   "visual": "A small fossil skull beside a chimpanzee skull",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a small fossil child skull placed beside a chimpanzee skull on a dusty museum shelf, a hand pointing between them, close shot",
+   "facts": [
+    "F23",
+    "F14"
+   ],
+   "beat": "twist",
+   "say": "पिल्टडाउन का बिल्कुल उल्टा।"
+  },
+  {
+   "text": "Dart ne Nature patrika mein elaan kiya ki yeh insaan ke purvajon ki ek nayi jaati hai.",
+   "kind": "card",
+   "card": {
+    "type": "define",
+    "props": {
+     "head": "Dart ka naam, 1925",
+     "word": "Australopithecus",
+     "meaning": "Dakshini vanar"
+    }
+   },
+   "visual": "define card: Australopithecus",
+   "facts": [
+    "F20"
+   ],
+   "beat": "explainer",
+   "say": "डार्ट ने नेचर पत्रिका में ऐलान किया कि ये इंसान के पूर्वजों की एक नई जाति है।"
+  },
+  {
+   "text": "Agle hi ank mein London ke bade experts ne ise bandar ka bachcha keh kar thukra diya; unmein se teen wahi the, jo Piltdown ke peeche khade the.",
+   "kind": "still",
+   "frame": "frames/h26",
+   "visual": "A journal and three old men's hands at a club table",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a London gentlemen's club table with an open scientific journal, a cup of tea, and the hands of three elderly men in dark suits, the page blurred and unreadable, medium close shot",
+   "facts": [
+    "F21"
+   ],
+   "beat": "twist",
+   "say": "अगले ही अंक में लंदन के बड़े एक्सपर्ट्स ने इसे बंदर का बच्चा कह कर ठुकरा दिया; उनमें से तीन वही थे, जो पिल्टडाउन के पीछे खड़े थे।"
+  },
+  {
+   "text": "Chhota dimaag, seedhi chaal, aur woh bhi Africa se: yeh unki tasveer mein fit hi nahi hota tha.",
+   "kind": "still",
+   "frame": "frames/h28",
+   "visual": "A small fossil skull left in a dusty office corner",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a small fossil skull of a child left on top of a stack of papers in the corner of a dim university office, dust, a slant of afternoon light, medium shot",
+   "facts": [
+    "F22",
+    "F15"
+   ],
+   "beat": "turn",
+   "say": "छोटा दिमाग़, सीधी चाल, और वो भी अफ़्रीका से: ये उनकी तस्वीर में फ़िट ही नहीं होता था।",
+   "cont": true
+  },
+  {
+   "text": "Taung ka bachcha saalon tak kinaare pada raha.",
+   "kind": "still",
+   "frame": "frames/h28",
+   "visual": "A small fossil skull left in a dusty office corner",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a small fossil skull of a child left on top of a stack of papers in the corner of a dim university office, dust, a slant of afternoon light, medium shot",
+   "facts": [
+    "F22",
+    "F15"
+   ],
+   "beat": "turn",
+   "say": "टाउंग का बच्चा सालों तक किनारे पड़ा रहा।"
+  },
+  {
+   "text": "Phir 1953 mein Piltdown par ek naya test chala, jo batata hai ki koi haddi kitne samay zameen mein dabi rahi.",
+   "kind": "still",
+   "frame": "frames/h29",
+   "visual": "Scientists in white coats testing a bone, 1953",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: three scientists in white coats in a 1953 laboratory seen from behind, one drilling a small sample from a brown bone fragment, glass bottles and a microscope, medium shot",
+   "facts": [
+    "F26"
+   ],
+   "beat": "rehook",
+   "say": "फिर उन्नीस सौ तिरपन में पिल्टडाउन पर एक नया टेस्ट चला, जो बताता है कि कोई हड्डी कितने समय ज़मीन में दबी रही।"
+  },
+  {
+   "text": "Sach saamne aa gaya: khopdi madhyakaal ke ek insaan ki thi, jabda paanch sau saal puraane orangutan ka, aur daant chimpanzee ke.",
+   "kind": "motion",
+   "card": {
+    "type": "piltdown",
+    "props": {
+     "part": "apart"
+    }
+   },
+   "visual": "piltdown card: apart",
+   "facts": [
+    "F27"
+   ],
+   "beat": "reveal",
+   "say": "सच सामने आ गया: खोपड़ी मध्यकाल के एक इंसान की थी, जबड़ा पाँच सौ साल पुराने ओरंगउटान का, और दाँत चिंपैंज़ी के।"
+  },
+  {
+   "text": "Daant reti se ghise gaye the, haddiyaan kemikal se rangi gayi thin. Chaalis saal tak duniya ek jaali khopdi ko apna purvaj maanti rahi.",
+   "kind": "card",
+   "card": {
+    "type": "stamp",
+    "props": {
+     "kicker": "Piltdown, 1953",
+     "text": "Jaali"
+    }
+   },
+   "visual": "stamp card: Jaali",
+   "facts": [
+    "F27",
+    "F15"
+   ],
+   "beat": "payoff",
+   "closes": [
+    "L1"
+   ],
+   "say": "दाँत रेती से घिसे गए थे, हड्डियाँ केमिकल से रंगी गई थीं। चालीस साल तक दुनिया एक जाली खोपड़ी को अपना पूर्वज मानती रही।"
+  },
+  {
+   "text": "Yeh jaal bunne wala khud Charles Dawson tha; yeh baat 2016 ki ek badi jaanch ne pakki ki.",
+   "kind": "still",
+   "frame": "frames/h31",
+   "visual": "File marks on a tooth under a magnifier",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: extreme close shot through a magnifying lens of a brown tooth with fine straight file scratches on its flat chewing surface",
+   "facts": [
+    "F28"
+   ],
+   "beat": "payoff",
+   "say": "ये जाल बुनने वाला ख़ुद चार्ल्स डॉसन था; ये बात दो हज़ार सोलह की एक बड़ी जाँच ने पक्की की।"
+  },
+  {
+   "text": "Lekin Taung ke bachche ka asli raaz abhi baaki tha.",
+   "kind": "still",
+   "frame": "frames/h32",
+   "visual": "A magnifier over a small fossil skull's eye sockets",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: close shot of a gloved hand holding a magnifying glass over the eye sockets of a small fossil child's skull on a black cloth, cool light",
+   "beat": "rehook",
+   "say": "लेकिन टाउंग के बच्चे का असली राज़ अभी बाक़ी था।"
+  },
+  {
+   "text": "2006 mein ek scientist ne uski aankhon ke gaddhon mein wahi nishaan dekhe, jo aaj Africa ke bade baaz apne shikaar ki khopdi par panjon se chhodte hain.",
+   "kind": "still",
+   "frame": "frames/h33",
+   "visual": "A crowned eagle on a branch",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: an African crowned eagle perched on a high branch, crest raised, huge talons gripping the bark, fierce eyes, forest background, close medium shot",
+   "facts": [
+    "F29"
+   ],
+   "beat": "reveal",
+   "say": "दो हज़ार छह में एक साइंटिस्ट ने उसकी आँखों के गड्ढों में वही निशान देखे, जो आज अफ़्रीका के बड़े बाज़ अपने शिकार की खोपड़ी पर पंजों से छोड़ते हैं।"
+  },
+  {
+   "text": "Yaani andaaza hai ki kareeb chhabbees lakh saal pehle ek bada shikaari parinda us bachche ko utha le gaya tha.",
+   "kind": "still",
+   "frame": "frames/h34",
+   "visual": "An eagle flying to a cliff nest",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: an African crowned eagle in flight toward a nest of sticks on a rocky cliff above dry woodland, late afternoon, wide shot",
+   "facts": [
+    "F29",
+    "F24"
+   ],
+   "beat": "payoff",
+   "closes": [
+    "L4"
+   ],
+   "say": "यानी अंदाज़ा है कि क़रीब छब्बीस लाख साल पहले एक बड़ा शिकारी परिंदा उस बच्चे को उठा ले गया था।"
+  },
+  {
+   "text": "Woh chhoti si khopdi aaj bhi Johannesburg ki university mein rakhi hai, aur panjon ke woh nishaan aaj bhi dikhte hain.",
+   "kind": "still",
+   "frame": "frames/h99",
+   "visual": "A small fossil child's skull in a museum case",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a small fossil child's skull with round eye sockets on a stand in a quiet university museum case in Johannesburg, soft light, close shot",
+   "facts": [
+    "F73",
+    "F29"
+   ],
+   "beat": "reveal",
+   "say": "वो छोटी सी खोपड़ी आज भी जोहानसबर्ग की यूनिवर्सिटी में रखी है, और पंजों के वो निशान आज भी दिखते हैं।"
+  },
+  {
+   "text": "Pehla saboot yeh bata gaya ki insaan ki jad Africa mein thi, aur sabse bade experts bhi galat ho sakte the.",
+   "kind": "still",
+   "frame": "frames/h35",
+   "visual": "Footprints leading across the savanna at dusk",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: the dry African savanna at dusk with a lone acacia tree, a faint line of footprints in the dust leading toward the horizon, wide shot",
+   "facts": [
+    "F11",
+    "F34"
+   ],
+   "beat": "handoff",
+   "opens": [
+    "L5"
+   ],
+   "say": "पहला सबूत ये बता गया कि इंसान की जड़ अफ़्रीका में थी, और सबसे बड़े एक्सपर्ट्स भी ग़लत हो सकते थे।",
+   "cont": true
+  },
+  {
+   "text": "Lekin sawaal ab bhi khada tha: pehle kya aaya, dimaag ya chaal?",
+   "kind": "still",
+   "frame": "frames/h35",
+   "visual": "Footprints leading across the savanna at dusk",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: the dry African savanna at dusk with a lone acacia tree, a faint line of footprints in the dust leading toward the horizon, wide shot",
+   "facts": [
+    "F11",
+    "F34"
+   ],
+   "beat": "handoff",
+   "say": "लेकिन सवाल अब भी खड़ा था: पहले क्या आया, दिमाग़ या चाल?"
+  },
+  {
+   "text": "Jawab se pehle ek galatfahmi door kar lete hain: insaan bandar se nahi bana.",
+   "kind": "still",
+   "chapter": "Doosra saboot: raakh mein kadam",
+   "frame": "frames/h10",
+   "visual": "A chimpanzee sitting thoughtfully in a forest",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: an adult chimpanzee sitting on a fallen log in a dappled African forest looking thoughtfully into the distance, medium shot",
+   "facts": [
+    "F7"
+   ],
+   "beat": "turn",
+   "say": "जवाब से पहले एक ग़लतफ़हमी दूर कर लेते हैं: इंसान बंदर से नहीं बना।"
+  },
+  {
+   "text": "Chimpanzee hamara purvaj nahi, chachera bhai hai: hum dono ke purvaj kabhi ek the, aur andaaza hai ki kareeb saath-sattar lakh saal pehle hamare raaste alag hue.",
+   "kind": "motion",
+   "card": {
+    "type": "treeSplit",
+    "props": {}
+   },
+   "visual": "treeSplit card: ",
+   "facts": [
+    "F7",
+    "F8"
+   ],
+   "beat": "reveal",
+   "say": "चिंपैंज़ी हमारा पूर्वज नहीं, चचेरा भाई है: हम दोनों के पूर्वज कभी एक थे, और अंदाज़ा है कि क़रीब साठ-सत्तर लाख साल पहले हमारे रास्ते अलग हुए।"
+  },
+  {
+   "text": "Us daur ki ek khopdi Chad mein mili hai, aur wahan ki bhasha mein use naam diya gaya Toumaï, yaani \"jeene ki ummeed\".",
+   "kind": "still",
+   "frame": "frames/h11",
+   "visual": "A fossil skull half buried in Sahara sand",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a dark fossilised ape-like skull half buried in wind-rippled Sahara desert sand in northern Chad, low sun, long shadows, close shot",
+   "facts": [
+    "F8",
+    "F9"
+   ],
+   "beat": "reveal",
+   "opens": [
+    "L3"
+   ],
+   "say": "उस दौर की एक खोपड़ी चाड में मिली है, और वहाँ की भाषा में उसे नाम दिया गया तूमाई, यानी \"जीने की उम्मीद\"।",
+   "label": "Chad, Africa"
+  },
+  {
+   "text": "Yeh naam un bachchon ko diya jaata hai, jo sookhe se theek pehle paida hote hain, jab unke bachne ki ummeed sabse kam hoti hai.",
+   "kind": "still",
+   "frame": "frames/h12",
+   "visual": "A mother holding a newborn in a dry Sahel village",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a mother in a bright wrapped cloth holding a newborn baby at the door of a mud-walled hut in a dry Sahel village, cracked earth, hot white sky, seen from the side, medium shot",
+   "facts": [
+    "F9"
+   ],
+   "beat": "turn",
+   "say": "ये नाम उन बच्चों को दिया जाता है, जो सूखे से ठीक पहले पैदा होते हैं, जब उनके बचने की उम्मीद सबसे कम होती है।"
+  },
+  {
+   "text": "Ab chaliye November 1974, Ethiopia ki ek tapti ghaati mein.",
+   "kind": "still",
+   "frame": "frames/h36",
+   "visual": "A dry hot gully in the Ethiopian badlands",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a dry eroded gully in the badlands of Hadar, Ethiopia, under harsh midday sun, grey and tan slopes, heat haze, wide shot",
+   "facts": [
+    "F30"
+   ],
+   "beat": "setup",
+   "say": "अब चलिए नवंबर उन्नीस सौ चौहत्तर, इथियोपिया की एक तपती घाटी में।",
+   "cont": true,
+   "label": "Hadar, Ethiopia · 1974"
+  },
+  {
+   "text": "Scientist Donald Johanson ko us subah notes likhne the, lekin woh fossil dhundhne nikal pade.",
+   "kind": "still",
+   "frame": "frames/h36",
+   "visual": "A dry hot gully in the Ethiopian badlands",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a dry eroded gully in the badlands of Hadar, Ethiopia, under harsh midday sun, grey and tan slopes, heat haze, wide shot",
+   "facts": [
+    "F30"
+   ],
+   "beat": "setup",
+   "say": "साइंटिस्ट डोनाल्ड जोहानसन को उस सुबह नोट्स लिखने थे, लेकिन वो फ़ॉसिल ढूँढने निकल पड़े।"
+  },
+  {
+   "text": "Lautte waqt dhalaan par haath ki ek chhoti si haddi dikhi.",
+   "kind": "still",
+   "frame": "frames/h38",
+   "visual": "A small fossil arm bone on a dusty slope",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a small brown fossil arm bone lying exposed on a dusty grey slope, pebbles around it, a shadow of a man in a hat falling across the ground, close shot",
+   "facts": [
+    "F30",
+    "F32"
+   ],
+   "beat": "reveal",
+   "say": "लौटते वक़्त ढलान पर हाथ की एक छोटी सी हड्डी दिखी।",
+   "cont": true
+  },
+  {
+   "text": "Phir aur haddiyaan.",
+   "kind": "still",
+   "frame": "frames/h38",
+   "visual": "A small fossil arm bone on a dusty slope",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a small brown fossil arm bone lying exposed on a dusty grey slope, pebbles around it, a shadow of a man in a hat falling across the ground, close shot",
+   "facts": [
+    "F30",
+    "F32"
+   ],
+   "beat": "reveal",
+   "say": "फिर और हड्डियाँ।",
+   "cont": true
+  },
+  {
+   "text": "Teen hafton mein kai sau tukde, sab ek hi jeev ke.",
+   "kind": "still",
+   "frame": "frames/h38",
+   "visual": "A small fossil arm bone on a dusty slope",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a small brown fossil arm bone lying exposed on a dusty grey slope, pebbles around it, a shadow of a man in a hat falling across the ground, close shot",
+   "facts": [
+    "F30",
+    "F32"
+   ],
+   "beat": "reveal",
+   "say": "तीन हफ़्तों में कई सौ टुकड़े, सब एक ही जीव के।"
+  },
+  {
+   "text": "Ek hi kankaal ka chaalis pratishat, battees lakh saal baad.",
+   "kind": "motion",
+   "card": {
+    "type": "lucy40",
+    "props": {}
+   },
+   "visual": "lucy40 card: ",
+   "facts": [
+    "F32"
+   ],
+   "beat": "reveal",
+   "say": "एक ही कंकाल का चालीस प्रतिशत, बत्तीस लाख साल बाद।"
+  },
+  {
+   "text": "Us raat camp mein Beatles ka gaana \"Lucy in the Sky with Diamonds\" baar-baar bajta raha, aur us kankaal ka naam pad gaya: Lucy.",
+   "kind": "still",
+   "frame": "frames/h39",
+   "visual": "A desert camp at night, a tape recorder by a lamp",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a 1970s field camp in the Ethiopian desert at night, canvas tents, a portable cassette tape recorder on a folding table beside a kerosene lamp, people's silhouettes laughing around a fire in the background, medium shot",
+   "facts": [
+    "F31"
+   ],
+   "beat": "texture",
+   "say": "उस रात कैंप में बीटल्स का गाना \"लूसी इन द स्काई विद डायमंड्स\" बार-बार बजता रहा, और उस कंकाल का नाम पड़ गया: लूसी।"
+  },
+  {
+   "text": "Lucy ka dimaag chimpanzee jitna tha, lekin uski kamar aur jaangh batati thin ki woh do pairon par seedhi chalti thi.",
+   "kind": "still",
+   "frame": "frames/h41",
+   "visual": "Lucy walking upright across a grassy plain",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a small upright-walking early human ancestor female, Australopithecus afarensis, about 1.1 metres tall, covered in short dark brown hair, ape-like face with a low forehead and a projecting jaw, long arms, walking on two legs, walking upright across a grassy plain among scattered trees, mid-stride, seen from the side, wide shot",
+   "facts": [
+    "F34"
+   ],
+   "beat": "reveal",
+   "say": "लूसी का दिमाग़ चिंपैंज़ी जितना था, लेकिन उसकी कमर और जाँघ बताती थीं कि वो दो पैरों पर सीधी चलती थी।"
+  },
+  {
+   "text": "Phir 1976 mein Tanzania ke Laetoli mein, ek saathi ke phenke haathi ki leed ke gole se bachne ke liye, scientist Andrew Hill zameen par gire.",
+   "kind": "still",
+   "frame": "frames/h42",
+   "visual": "Scientists walking back to camp at sunset",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a few field scientists in 1970s khaki walking back to a tented camp across the Tanzanian savanna at sunset, one mid-throw of a dry round ball of elephant dung toward another, playful, seen from a distance, wide shot",
+   "facts": [
+    "F35"
+   ],
+   "beat": "setup",
+   "say": "फिर उन्नीस सौ छिहत्तर में तंज़ानिया के लेतोली में, एक साथी के फेंके हाथी की लीद के गोले से बचने के लिए, साइंटिस्ट एंड्रयू हिल ज़मीन पर गिरे।",
+   "label": "Laetoli, Tanzania · 1976"
+  },
+  {
+   "text": "Unka chehra chattan se bas kuch inch door tha, aur us chattan mein jaanwaron ke paon ke nishaan the.",
+   "kind": "still",
+   "frame": "frames/h43",
+   "visual": "A man fallen on grey rock beside animal tracks",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a man in khaki lying sprawled on a flat grey rock surface seen from behind, only his back, shoulder and hands visible, his face hidden, small animal hoof prints pressed into the stone just beyond his hands, evening light, close medium shot",
+   "facts": [
+    "F35"
+   ],
+   "beat": "reveal",
+   "say": "उनका चेहरा चट्टान से बस कुछ इंच दूर था, और उस चट्टान में जानवरों के पाँव के निशान थे।"
+  },
+  {
+   "text": "Woh chattan jwalamukhi ki raakh thi, jis par halki baarish padi thi; usmein baarish ki boondon ke nishaan tak aaj bhi hain.",
+   "kind": "still",
+   "frame": "frames/h44",
+   "visual": "Raindrop pits and tracks in grey volcanic ash",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: extreme close shot of a grey volcanic ash surface pitted with tiny raindrop marks and crossed by small bird and antelope prints, raking light",
+   "facts": [
+    "F36",
+    "F37"
+   ],
+   "beat": "texture",
+   "say": "वो चट्टान ज्वालामुखी की राख थी, जिस पर हल्की बारिश पड़ी थी; उसमें बारिश की बूँदों के निशान तक आज भी हैं।"
+  },
+  {
+   "text": "Aur 1978 tak usi raakh mein ek aur cheez mili: chaubees metre tak chalte hue, insaan jaise kadmon ke nishaan.",
+   "kind": "motion",
+   "card": {
+    "type": "footprints",
+    "props": {}
+   },
+   "visual": "footprints card: ",
+   "facts": [
+    "F36"
+   ],
+   "beat": "reveal",
+   "say": "और उन्नीस सौ अठहत्तर तक उसी राख में एक और चीज़ मिली: चौबीस मीटर तक चलते हुए, इंसान जैसे क़दमों के निशान।"
+  },
+  {
+   "text": "Saintees lakh saal pehle kuch jeev geeli raakh par do pairon par chal kar guzre the, aur unke kadam aaj tak waise ke waise hain.",
+   "kind": "still",
+   "frame": "frames/h45",
+   "visual": "A trail of ancient footprints at an excavation",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a long trail of ancient human-like footprints pressed into a flat grey volcanic stone surface at an excavation, measuring tapes and brushes beside them, raking evening light, wide shot",
+   "facts": [
+    "F36"
+   ],
+   "beat": "reveal",
+   "say": "सैंतीस लाख साल पहले कुछ जीव गीली राख पर दो पैरों पर चल कर गुज़रे थे, और उनके क़दम आज तक वैसे के वैसे हैं।",
+   "pop": {
+    "word": "सैंतीस",
+    "text": "37 lakh",
+    "sub": "saal purane kadam"
+   }
+  },
+  {
+   "text": "Toh doosre saboot ne jawab de diya, aur yeh Piltdown wale experts ki soch ka bilkul ulta tha.",
+   "kind": "still",
+   "frame": "frames/h101",
+   "visual": "The Piltdown bust beside a small upright skeleton cast",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a museum table with a plaster bust of a big-skulled, ape-jawed 'dawn man' reconstruction beside the small partial skeleton cast of a tiny upright hominin, the two in sharp contrast, soft museum light, medium shot",
+   "facts": [
+    "F34",
+    "F14"
+   ],
+   "beat": "payoff",
+   "closes": [
+    "L5"
+   ],
+   "say": "तो दूसरे सबूत ने जवाब दे दिया, और ये पिल्टडाउन वाले एक्सपर्ट्स की सोच का बिल्कुल उल्टा था।"
+  },
+  {
+   "text": "Insaan pehle pairon se bana, dimaag se nahi: seedha chalna lakhon saal pehle aaya, aur bada dimaag bahut baad mein.",
+   "kind": "card",
+   "card": {
+    "type": "flow",
+    "props": {
+     "items": [
+      "Do pairon par chalna",
+      "Haath aur auzaar",
+      "Bada dimaag"
+     ]
+    }
+   },
+   "visual": "flow card: Do pairon par chalna · Haath aur auzaar · Bada dimaag",
+   "facts": [
+    "F34",
+    "F36",
+    "F38"
+   ],
+   "beat": "reveal",
+   "say": "इंसान पहले पैरों से बना, दिमाग़ से नहीं: सीधा चलना लाखों साल पहले आया, और बड़ा दिमाग़ बहुत बाद में।"
+  },
+  {
+   "text": "Pair zameen par aaye toh haath khaali hue, aur Kenya mein taintees lakh saal puraane patthar ke auzaar mile hain.",
+   "kind": "still",
+   "frame": "frames/h46",
+   "visual": "Rough stone tools on red earth",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a few rough fist-sized stone cores and flakes lying on red earth in Kenya, a fossil hand bone beside them, close shot",
+   "facts": [
+    "F38"
+   ],
+   "beat": "reveal",
+   "say": "पैर ज़मीन पर आए तो हाथ ख़ाली हुए, और केन्या में तैंतीस लाख साल पुराने पत्थर के औज़ार मिले हैं।"
+  },
+  {
+   "text": "Phir aaya Homo erectus, seedha khada insaan, jiska sharir lagbhag hamare jaisa tha. Ab tak ke saboot kehte hain ki Africa chhodne wala pehla insaan yahi tha.",
+   "kind": "motion",
+   "card": {
+    "type": "route",
+    "props": {
+     "part": "erectus"
+    }
+   },
+   "visual": "route card: erectus",
+   "facts": [
+    "F40",
+    "F41"
+   ],
+   "beat": "reveal",
+   "say": "फिर आया होमो इरेक्टस, सीधा खड़ा इंसान, जिसका शरीर लगभग हमारे जैसा था। अब तक के सबूत कहते हैं कि अफ़्रीका छोड़ने वाला पहला इंसान यही था।"
+  },
+  {
+   "text": "Georgia ke Dmanisi mein iske atthaarah lakh saal puraane fossil mile, aur wahan ki ek khopdi ne sabko chaunka diya.",
+   "kind": "still",
+   "frame": "frames/h50",
+   "visual": "An excavation below a medieval ruin in Georgia",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: an excavation site below the ruins of a medieval stone town on a green hill in Dmanisi, Georgia, white tents and grid lines in the earth, wide shot",
+   "facts": [
+    "F41"
+   ],
+   "beat": "setup",
+   "say": "जॉर्जिया के दमानिसी में इसके अठारह लाख साल पुराने फ़ॉसिल मिले, और वहाँ की एक खोपड़ी ने सबको चौंका दिया।",
+   "label": "Dmanisi, Georgia"
+  },
+  {
+   "text": "Woh ek boodhe ki khopdi thi, jiske munh mein bas ek daant bacha tha, aur baaki daanton ke gaddhe haddi se bhar chuke the.",
+   "kind": "still",
+   "frame": "frames/h51",
+   "visual": "A toothless fossil skull and jaw",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a fossil skull and jaw of an old individual with all but one tooth missing and the tooth sockets smoothed over, on a black cloth, close shot",
+   "facts": [
+    "F42"
+   ],
+   "beat": "reveal",
+   "say": "वो एक बूढ़े की खोपड़ी थी, जिसके मुँह में बस एक दाँत बचा था, और बाक़ी दाँतों के गड्ढे हड्डी से भर चुके थे।"
+  },
+  {
+   "text": "Yaani daant girne ke baad bhi woh saalon tak jiya.",
+   "kind": "still",
+   "frame": "frames/h52",
+   "visual": "An old Homo erectus man hunched in cold wind",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a tall lean Homo erectus man with dark skin, a heavy brow ridge, a low sloping forehead, a wide nose, long legs, wearing nothing but a hide wrap at the waist, but old and thin with white stubble, sitting hunched against rocks in a cold windy valley, wrapped in a hide, medium shot",
+   "facts": [
+    "F42"
+   ],
+   "beat": "question",
+   "say": "यानी दाँत गिरने के बाद भी वो सालों तक जिया।",
+   "cont": true
+  },
+  {
+   "text": "Bina daanton ke, us zamaane mein, kaise?",
+   "kind": "still",
+   "frame": "frames/h52",
+   "visual": "An old Homo erectus man hunched in cold wind",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a tall lean Homo erectus man with dark skin, a heavy brow ridge, a low sloping forehead, a wide nose, long legs, wearing nothing but a hide wrap at the waist, but old and thin with white stubble, sitting hunched against rocks in a cold windy valley, wrapped in a hide, medium shot",
+   "facts": [
+    "F42"
+   ],
+   "beat": "question",
+   "say": "बिना दाँतों के, उस ज़माने में, कैसे?"
+  },
+  {
+   "text": "Scientists ka andaaza hai ki uske apne log use khaana dete rahe.",
+   "kind": "still",
+   "frame": "frames/h53",
+   "visual": "A young Homo erectus handing soft food to an old one",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a tall lean Homo erectus man with dark skin, a heavy brow ridge, a low sloping forehead, a wide nose, long legs, wearing nothing but a hide wrap at the waist, young and strong, kneeling to hand pounded soft food on a flat stone to a thin old man of his group wrapped in a hide, cold grey light, medium close shot",
+   "facts": [
+    "F42"
+   ],
+   "beat": "reveal",
+   "say": "साइंटिस्ट्स का अंदाज़ा है कि उसके अपने लोग उसे खाना देते रहे।"
+  },
+  {
+   "text": "Atthaarah lakh saal pehle bhi kisi ne kisi boodhe ka khayal rakha tha.",
+   "kind": "still",
+   "frame": "frames/h53",
+   "visual": "A young Homo erectus handing soft food to an old one",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a tall lean Homo erectus man with dark skin, a heavy brow ridge, a low sloping forehead, a wide nose, long legs, wearing nothing but a hide wrap at the waist, young and strong, kneeling to hand pounded soft food on a flat stone to a thin old man of his group wrapped in a hide, cold grey light, medium close shot",
+   "facts": [
+    "F42"
+   ],
+   "beat": "reveal",
+   "say": "अठारह लाख साल पहले भी किसी ने किसी बूढ़े का ख़याल रखा था।"
+  },
+  {
+   "text": "Inhi insaanon ke kadam aage Bharat tak pahunche.",
+   "kind": "still",
+   "frame": "frames/h54",
+   "visual": "Early humans looking down into a green Indian valley",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a tall lean Homo erectus man with dark skin, a heavy brow ridge, a low sloping forehead, a wide nose, long legs, wearing nothing but a hide wrap at the waist, with a small group standing on a ridge looking down into a lush green river valley of the Indian subcontinent, monsoon clouds, extreme wide shot",
+   "facts": [
+    "F43",
+    "F47"
+   ],
+   "beat": "handoff",
+   "say": "इन्हीं इंसानों के क़दम आगे भारत तक पहुँचे।",
+   "cont": true
+  },
+  {
+   "text": "Aur Bharat ki mitti mein ek aisa raaz dafan hai, jiska jawab aaj tak kisi ke paas nahi.",
+   "kind": "still",
+   "frame": "frames/h54",
+   "visual": "Early humans looking down into a green Indian valley",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a tall lean Homo erectus man with dark skin, a heavy brow ridge, a low sloping forehead, a wide nose, long legs, wearing nothing but a hide wrap at the waist, with a small group standing on a ridge looking down into a lush green river valley of the Indian subcontinent, monsoon clouds, extreme wide shot",
+   "facts": [
+    "F43",
+    "F47"
+   ],
+   "beat": "handoff",
+   "say": "और भारत की मिट्टी में एक ऐसा राज़ दफ़न है, जिसका जवाब आज तक किसी के पास नहीं।"
+  },
+  {
+   "text": "Bharat ki mitti khodne se pehle bas ek baat: Jad Tak par hum har kahani ko uski jad tak le jaate hain, toh agar yeh tafteesh achhi lag rahi hai, channel subscribe kar lijiye.",
+   "kind": "card",
+   "chapter": "Teesra saboot: Bharat ki mitti",
+   "card": {
+    "type": "title",
+    "props": {
+     "kicker": "Jad Tak",
+     "title": "Subscribe kijiye",
+     "sub": "Har kahani, uski jad tak"
+    }
+   },
+   "visual": "title card: Subscribe kijiye",
+   "beat": "midroll",
+   "say": "भारत की मिट्टी खोदने से पहले बस एक बात: जड़ तक पर हम हर कहानी को उसकी जड़ तक ले जाते हैं, तो अगर ये तफ़्तीश अच्छी लग रही है, चैनल सब्सक्राइब कर लीजिए।"
+  },
+  {
+   "text": "Saal 1863, Madras ke paas Attirampakkam gaanv.",
+   "kind": "still",
+   "frame": "frames/h55",
+   "visual": "A Victorian geologist digging near Chennai, 1863",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a Victorian British geologist in a white sun helmet seen from behind digging with Tamil labourers in a laterite gravel bed beside a village field near Chennai in 1863, palm trees, wide shot",
+   "facts": [
+    "F43"
+   ],
+   "beat": "setup",
+   "say": "साल अठारह सौ तिरसठ, मद्रास के पास अतिरमपक्कम गाँव।",
+   "cont": true,
+   "label": "Attirampakkam, Tamil Nadu · 1863"
+  },
+  {
+   "text": "Ek angrez geologist, Robert Bruce Foote, ko zameen mein patthar ki tarashi hui kulhaadiyaan milin.",
+   "kind": "still",
+   "frame": "frames/h55",
+   "visual": "A Victorian geologist digging near Chennai, 1863",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a Victorian British geologist in a white sun helmet seen from behind digging with Tamil labourers in a laterite gravel bed beside a village field near Chennai in 1863, palm trees, wide shot",
+   "facts": [
+    "F43"
+   ],
+   "beat": "setup",
+   "say": "एक अंग्रेज़ जियोलॉजिस्ट, रॉबर्ट ब्रूस फ़ूट, को ज़मीन में पत्थर की तराशी हुई कुल्हाड़ियाँ मिलीं।"
+  },
+  {
+   "text": "Dedh sau saal tak koi nahi bata paaya ki yeh kitni puraani hain. Phir 2011 mein Shanti Pappu ki team ne naapa: kareeb pandrah lakh saal.",
+   "kind": "card",
+   "card": {
+    "type": "figure",
+    "props": {
+     "num": 15,
+     "unit": "lakh saal",
+     "sub": "Chennai ke paas, patthar ki kulhaadiyaan"
+    }
+   },
+   "visual": "figure card: 15 lakh saal (Chennai ke paas, patthar ki kulhaadiyaan)",
+   "facts": [
+    "F44"
+   ],
+   "beat": "reveal",
+   "say": "डेढ़ सौ साल तक कोई नहीं बता पाया कि ये कितनी पुरानी हैं। फिर दो हज़ार ग्यारह में शांति पप्पू की टीम ने नापा: क़रीब पंद्रह लाख साल।"
+  },
+  {
+   "text": "Yaani pandrah lakh saal pehle hamare Tamil Nadu ki zameen par baith kar koi patthar ki kulhaadiyaan bana raha tha.",
+   "kind": "still",
+   "frame": "frames/h57",
+   "visual": "Early humans shaping hand axes by a South Indian river",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a tall lean Homo erectus man with dark skin, a heavy brow ridge, a low sloping forehead, a wide nose, long legs, wearing nothing but a hide wrap at the waist, sitting by a shallow river in South India striking a quartzite hand axe into shape with a round hammer stone, flakes on the ground, palm trees, medium shot",
+   "facts": [
+    "F44"
+   ],
+   "beat": "reveal",
+   "say": "यानी पंद्रह लाख साल पहले हमारे तमिलनाडु की ज़मीन पर बैठ कर कोई पत्थर की कुल्हाड़ियाँ बना रहा था।"
+  },
+  {
+   "text": "Lekin kaun?",
+   "kind": "still",
+   "frame": "frames/h58",
+   "visual": "An empty Narmada riverbank at dusk",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: an empty sandy riverbank of the Narmada at dusk, stones and pebbles scattered, footprints of cattle, wide shot",
+   "facts": [
+    "F46"
+   ],
+   "beat": "question",
+   "say": "लेकिन कौन?",
+   "cont": true
+  },
+  {
+   "text": "Auzaar mile, banaane wale nahi.",
+   "kind": "still",
+   "frame": "frames/h58",
+   "visual": "An empty Narmada riverbank at dusk",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: an empty sandy riverbank of the Narmada at dusk, stones and pebbles scattered, footprints of cattle, wide shot",
+   "facts": [
+    "F46"
+   ],
+   "beat": "question",
+   "say": "औज़ार मिले, बनाने वाले नहीं।",
+   "cont": true
+  },
+  {
+   "text": "Narmada ghaati mein sau saal se zyada talaash hui, aur ek bhi insaani haddi nahi mili.",
+   "kind": "still",
+   "frame": "frames/h58",
+   "visual": "An empty Narmada riverbank at dusk",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: an empty sandy riverbank of the Narmada at dusk, stones and pebbles scattered, footprints of cattle, wide shot",
+   "facts": [
+    "F46"
+   ],
+   "beat": "question",
+   "say": "नर्मदा घाटी में सौ साल से ज़्यादा तलाश हुई, और एक भी इंसानी हड्डी नहीं मिली।"
+  },
+  {
+   "text": "Phir aaya 5 December 1982. Geological Survey of India ke Arun Sonakia Narmada ke kinaare, Hathnora gaanv ke paas, survey kar rahe the.",
+   "kind": "card",
+   "card": {
+    "type": "date",
+    "props": {
+     "big": "5 December 1982",
+     "sub": "Hathnora, Narmada ka kinaara"
+    }
+   },
+   "visual": "date card: 5 December 1982",
+   "facts": [
+    "F45"
+   ],
+   "beat": "setup",
+   "say": "फिर आया पाँच दिसंबर उन्नीस सौ बयासी। जियोलॉजिकल सर्वे ऑफ़ इंडिया के अरुण सोनकिया नर्मदा के किनारे, हथनोरा गाँव के पास, सर्वे कर रहे थे।"
+  },
+  {
+   "text": "Nadi ki mitti par, ghode aur ek vilupt haathi ke fossils ke beech, unhe ek khopdi ka ooper wala hissa pada mila.",
+   "kind": "still",
+   "frame": "frames/h59",
+   "visual": "A fossil skull cap on river silt among fossil bones",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a brown fossil human skull cap lying on the surface of river silt among fossil animal bones on the bank of the Narmada, a geologist's hammer and notebook beside it, close shot",
+   "facts": [
+    "F45"
+   ],
+   "beat": "reveal",
+   "say": "नदी की मिट्टी पर, घोड़े और एक विलुप्त हाथी के फ़ॉसिल्स के बीच, उन्हें एक खोपड़ी का ऊपर वाला हिस्सा पड़ा मिला।"
+  },
+  {
+   "text": "Bharat mein mili sabse puraani insaani khopdi.",
+   "kind": "still",
+   "frame": "frames/h60",
+   "visual": "A fossil skull cap in an Indian museum case",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a brown fossil human skull cap on a simple stand in a quiet Indian museum case, soft light, close shot",
+   "facts": [
+    "F47",
+    "F48"
+   ],
+   "beat": "reveal",
+   "say": "भारत में मिली सबसे पुरानी इंसानी खोपड़ी।",
+   "cont": true
+  },
+  {
+   "text": "Iska dimaag kareeb baarah sau cc ka tha, hamare dimaag ke kaafi kareeb.",
+   "kind": "still",
+   "frame": "frames/h60",
+   "visual": "A fossil skull cap in an Indian museum case",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a brown fossil human skull cap on a simple stand in a quiet Indian museum case, soft light, close shot",
+   "facts": [
+    "F47",
+    "F48"
+   ],
+   "beat": "reveal",
+   "say": "इसका दिमाग़ क़रीब बारह सौ सीसी का था, हमारे दिमाग़ के काफ़ी क़रीब।",
+   "pop": {
+    "word": "बारह",
+    "text": "1,200 cc",
+    "sub": "dimaag"
+   }
+  },
+  {
+   "text": "Toh yeh insaan tha kaun, aur kitna puraana?",
+   "kind": "still",
+   "frame": "frames/h61",
+   "visual": "Callipers against a skull cap",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: two hands holding steel callipers against a brown fossil human skull cap on a laboratory bench, close shot",
+   "facts": [
+    "F47"
+   ],
+   "beat": "turn",
+   "say": "तो ये इंसान था कौन, और कितना पुराना?",
+   "cont": true
+  },
+  {
+   "text": "Scientists aaj bhi ek raay nahi hain; andaaze dedh lakh se saadhe saat lakh saal tak ke hain.",
+   "kind": "still",
+   "frame": "frames/h61",
+   "visual": "Callipers against a skull cap",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: two hands holding steel callipers against a brown fossil human skull cap on a laboratory bench, close shot",
+   "facts": [
+    "F47"
+   ],
+   "beat": "turn",
+   "say": "साइंटिस्ट्स आज भी एक राय नहीं हैं; अंदाज़े, डेढ़ लाख साल से, साढ़े सात लाख साल तक के हैं।"
+  },
+  {
+   "text": "Yeh khopdi aaj Nagpur mein rakhi hai, aur uska raaz abhi tak khula nahi.",
+   "kind": "still",
+   "frame": "frames/h106",
+   "visual": "A fossil skull cap in a museum storage drawer",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a brown fossil human skull cap resting on foam in an open wooden museum storage drawer, dim cool light, a plain tag with no readable writing, close shot",
+   "facts": [
+    "F74"
+   ],
+   "beat": "reveal",
+   "say": "ये खोपड़ी आज नागपुर में रखी है, और उसका राज़ अभी तक खुला नहीं।"
+  },
+  {
+   "text": "Bharat ki mitti mein ek aur parat chhupi hai, raakh ki, aur woh ek tabaahi ki gawaah hai.",
+   "kind": "still",
+   "frame": "frames/h104",
+   "visual": "A pale ash band in Indian riverbank earth",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: no people: a high eroded riverbank in central India showing a thin pale grey band of ancient volcanic ash running between thick brown earth layers, soft morning light, medium shot",
+   "facts": [
+    "F53"
+   ],
+   "beat": "rehook",
+   "say": "भारत की मिट्टी में एक और परत छुपी है, राख की, और वो एक तबाही की गवाह है।"
+  },
+  {
+   "text": "Kareeb chauhattar hazaar saal pehle Indonesia ke Sumatra mein Toba jwalamukhi phata: pichhle pachchees lakh saal ka sabse bada visphot.",
+   "kind": "still",
+   "frame": "frames/h66",
+   "visual": "A colossal volcanic eruption over a tropical island",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a colossal volcanic eruption seen from far away over a tropical island, a vast column of ash rising into the stratosphere, lightning in the cloud, the sea in the foreground, extreme wide shot",
+   "facts": [
+    "F52"
+   ],
+   "beat": "reveal",
+   "say": "क़रीब चौहत्तर हज़ार साल पहले इंडोनेशिया के सुमात्रा में तोबा ज्वालामुखी फटा: पिछले पच्चीस लाख साल का सबसे बड़ा विस्फोट।",
+   "label": "Toba, Sumatra"
+  },
+  {
+   "text": "Uski raakh hazaaron kilometre udi, aur poore Bharat par kareeb paanch centimetre moti parat bankar baith gayi.",
+   "kind": "motion",
+   "card": {
+    "type": "tobaAsh",
+    "props": {}
+   },
+   "visual": "tobaAsh card: ",
+   "facts": [
+    "F53"
+   ],
+   "beat": "reveal",
+   "say": "उसकी राख हज़ारों किलोमीटर उड़ी, और पूरे भारत पर क़रीब पाँच सेंटीमीटर मोटी परत बनकर बैठ गई।"
+  },
+  {
+   "text": "Kuch scientists ka kehna tha ki is tabaahi ne insaanon ko lagbhag mita hi diya hoga.",
+   "kind": "still",
+   "frame": "frames/h68",
+   "visual": "A grey ash-covered landscape, a dead tree",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a landscape blanketed in grey volcanic ash, a dead tree, a pale sun, silence, wide shot",
+   "facts": [
+    "F54"
+   ],
+   "beat": "question",
+   "say": "कुछ साइंटिस्ट्स का कहना था कि इस तबाही ने इंसानों को लगभग मिटा ही दिया होगा।",
+   "cont": true
+  },
+  {
+   "text": "Toh kya raakh mein dabe Bharat mein koi bacha?",
+   "kind": "still",
+   "frame": "frames/h68",
+   "visual": "A grey ash-covered landscape, a dead tree",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a landscape blanketed in grey volcanic ash, a dead tree, a pale sun, silence, wide shot",
+   "facts": [
+    "F54"
+   ],
+   "beat": "question",
+   "say": "तो क्या राख में दबे भारत में कोई बचा?"
+  },
+  {
+   "text": "Andhra Pradesh ke Jwalapuram mein jawab mila: raakh ki parat ke neeche bhi patthar ke auzaar the, aur raakh ke upar bhi.",
+   "kind": "motion",
+   "card": {
+    "type": "layers",
+    "props": {}
+   },
+   "visual": "layers card: ",
+   "facts": [
+    "F55"
+   ],
+   "beat": "reveal",
+   "say": "आंध्र प्रदेश के ज्वालापुरम में जवाब मिला: राख की परत के नीचे भी पत्थर के औज़ार थे, और राख के ऊपर भी।"
+  },
+  {
+   "text": "Yaani is tabaahi ke baad bhi yahan koi auzaar banaata raha.",
+   "kind": "still",
+   "frame": "frames/h69",
+   "visual": "An excavation wall with a white ash layer and tools",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: no people, nobody in frame: an archaeological excavation wall in Andhra Pradesh showing a thick white volcanic ash layer between brown soil layers, small stone tools marked with plain tags above and below it, raking light, medium shot",
+   "facts": [
+    "F55"
+   ],
+   "beat": "payoff",
+   "say": "यानी इस तबाही के बाद भी यहाँ कोई औज़ार बनाता रहा।",
+   "cont": true
+  },
+  {
+   "text": "Kaun?",
+   "kind": "still",
+   "frame": "frames/h69",
+   "visual": "An excavation wall with a white ash layer and tools",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: no people, nobody in frame: an archaeological excavation wall in Andhra Pradesh showing a thick white volcanic ash layer between brown soil layers, small stone tools marked with plain tags above and below it, raking light, medium shot",
+   "facts": [
+    "F55"
+   ],
+   "beat": "payoff",
+   "say": "कौन?",
+   "cont": true
+  },
+  {
+   "text": "Yeh abhi koi nahi jaanta, kyunki wahan ek bhi haddi nahi mili.",
+   "kind": "still",
+   "frame": "frames/h69",
+   "visual": "An excavation wall with a white ash layer and tools",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: no people, nobody in frame: an archaeological excavation wall in Andhra Pradesh showing a thick white volcanic ash layer between brown soil layers, small stone tools marked with plain tags above and below it, raking light, medium shot",
+   "facts": [
+    "F55"
+   ],
+   "beat": "payoff",
+   "closes": [
+    "L2"
+   ],
+   "say": "ये अभी कोई नहीं जानता, क्योंकि वहाँ एक भी हड्डी नहीं मिली।"
+  },
+  {
+   "text": "Teesra saboot ek naya sawaal chhod gaya.",
+   "kind": "still",
+   "frame": "frames/h70",
+   "visual": "Early humans meeting Neanderthals at a forest edge",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a small band of early modern humans with dark skin, slim builds, short tightly curled hair, carrying spears, infants and bundles, meeting a group of stocky fur-clad Neanderthals at the edge of a pine forest at dusk, both groups wary, seen from a distance, wide shot",
+   "facts": [
+    "F58"
+   ],
+   "beat": "handoff",
+   "say": "तीसरा सबूत एक नया सवाल छोड़ गया।",
+   "cont": true
+  },
+  {
+   "text": "Aur iska jawab haddiyon mein nahi, kahin aur chhupa tha: hamare khoon mein.",
+   "kind": "still",
+   "frame": "frames/h70",
+   "visual": "Early humans meeting Neanderthals at a forest edge",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a small band of early modern humans with dark skin, slim builds, short tightly curled hair, carrying spears, infants and bundles, meeting a group of stocky fur-clad Neanderthals at the edge of a pine forest at dusk, both groups wary, seen from a distance, wide shot",
+   "facts": [
+    "F58"
+   ],
+   "beat": "handoff",
+   "say": "और इसका जवाब हड्डियों में नहीं, कहीं और छुपा था: हमारे ख़ून में।"
+  },
+  {
+   "text": "Pehle yeh jaan lijiye ki hum, Homo sapiens, khud kab bane.",
+   "kind": "still",
+   "chapter": "Chautha saboot: hamara khoon",
+   "frame": "frames/h63",
+   "visual": "A museum diorama of early humans by an East African lake",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a museum diorama of early modern humans by a lake in East Africa behind glass, visitors' reflections faint in the glass, medium shot",
+   "facts": [
+    "F50"
+   ],
+   "beat": "question",
+   "say": "पहले ये जान लीजिए कि हम, होमो सेपियंस, ख़ुद कब बने।",
+   "cont": true
+  },
+  {
+   "text": "2017 tak kitaabon mein jawab tha: kareeb do lakh saal pehle.",
+   "kind": "still",
+   "frame": "frames/h63",
+   "visual": "A museum diorama of early humans by an East African lake",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a museum diorama of early modern humans by a lake in East Africa behind glass, visitors' reflections faint in the glass, medium shot",
+   "facts": [
+    "F50"
+   ],
+   "beat": "question",
+   "say": "दो हज़ार सत्रह तक किताबों में जवाब था: क़रीब दो लाख साल पहले।",
+   "pop": {
+    "word": "लाख",
+    "text": "2 lakh",
+    "sub": "saal: purana jawab"
+   }
+  },
+  {
+   "text": "Phir Morocco ki Jebel Irhoud gufa ke fossils dobara jaanche gaye; wahan ki ek khopdi kabhi ek mazdoor ko deewar mein mili thi, aur ek engineer use yaadgaar bana kar rakhe raha.",
+   "kind": "still",
+   "frame": "frames/h64",
+   "visual": "A miner holding a skull from a cave wall, Morocco 1961",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a Moroccan miner in 1961 work clothes holding a fossil skull just pulled from the wall of a cave in a barite mine, lamplight, another man in a jacket watching, medium shot",
+   "facts": [
+    "F49"
+   ],
+   "beat": "texture",
+   "say": "फिर मोरक्को की जेबेल इरहूद गुफ़ा के फ़ॉसिल्स दोबारा जाँचे गए; वहाँ की एक खोपड़ी कभी एक मज़दूर को दीवार में मिली थी, और एक इंजीनियर उसे यादगार बना कर रखे रहा।"
+  },
+  {
+   "text": "Nateeja aaya teen lakh pandrah hazaar saal: hum jitna sochte the, usse ek lakh saal zyada puraane.",
+   "kind": "card",
+   "card": {
+    "type": "label",
+    "props": {
+     "kicker": "Jebel Irhoud, 2017",
+     "text": "Homo sapiens: 3 lakh saal puraane",
+     "sub": "Soche gaye se ek lakh saal pehle"
+    }
+   },
+   "visual": "label card: Homo sapiens: 3 lakh saal puraane",
+   "facts": [
+    "F50"
+   ],
+   "beat": "reveal",
+   "say": "नतीजा आया तीन लाख पंद्रह हज़ार साल: हम जितना सोचते थे, उससे एक लाख साल ज़्यादा पुराने।"
+  },
+  {
+   "text": "Phir kareeb sattar se pachaas hazaar saal pehle, hamare purvajon ki ek toli Africa se nikli, ek aisi duniya mein, jahan Neanderthal aur Denisovan pehle se rehte the.",
+   "kind": "motion",
+   "card": {
+    "type": "route",
+    "props": {
+     "part": "sapiens"
+    }
+   },
+   "visual": "route card: sapiens",
+   "facts": [
+    "F51",
+    "F1",
+    "F2"
+   ],
+   "beat": "explainer",
+   "say": "फिर क़रीब सत्तर से पचास हज़ार साल पहले, हमारे पूर्वजों की एक टोली अफ़्रीका से निकली, एक ऐसी दुनिया में, जहाँ नियंडरथल और डेनिसोवन पहले से रहते थे।"
+  },
+  {
+   "text": "Samundar ke kinaare-kinaare yeh toli Bharat se hokar Australia tak pahunchi. Aaj Africa ke bahar ka lagbhag har insaan, aap bhi, isi toli ka vanshaj hai.",
+   "kind": "motion",
+   "card": {
+    "type": "route",
+    "props": {
+     "part": "sapiens2"
+    }
+   },
+   "visual": "route card: sapiens2",
+   "facts": [
+    "F51"
+   ],
+   "beat": "reveal",
+   "say": "समुंदर के किनारे-किनारे ये टोली भारत से होकर ऑस्ट्रेलिया तक पहुँची। आज अफ़्रीका के बाहर का लगभग हर इंसान, आप भी, इसी टोली का वंशज है।"
+  },
+  {
+   "text": "Neanderthal ki haddiyaan duniya ne pehli baar 1856 mein Germany ki ek khadaan mein dekhi thin; mazdooron ne unhe bhalu ki haddiyaan samajh kar malbe mein phenk diya tha.",
+   "kind": "still",
+   "frame": "frames/h72",
+   "visual": "Workers shovelling mud and bones down a slope",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: two 19th-century labourers shovelling mud and loose bones out of a cave mouth and down a steep slope into the valley, medium shot",
+   "facts": [
+    "F56",
+    "F57"
+   ],
+   "beat": "texture",
+   "say": "नियंडरथल की हड्डियाँ दुनिया ने पहली बार अठारह सौ छप्पन में जर्मनी की एक खदान में देखी थीं; मज़दूरों ने उन्हें भालू की हड्डियाँ समझ कर मलबे में फेंक दिया था।",
+   "label": "Germany · 1856"
+  },
+  {
+   "text": "Solah tukde bach gaye, aur ek akhbaar ne toh chhaap diya ki yeh America ki kisi chapte sar wali jaati ka kankaal hai.",
+   "kind": "still",
+   "frame": "frames/h74",
+   "visual": "An 1856 newspaper on a desk",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: an 1856 German newspaper folded on a wooden desk beside a candle and spectacles, the printing blurred and unreadable, close shot",
+   "facts": [
+    "F57",
+    "F71",
+    "F75"
+   ],
+   "beat": "texture",
+   "say": "सोलह टुकड़े बच गए, और एक अख़बार ने तो छाप दिया कि ये अमेरिका की किसी चपटे सर वाली जाति का कंकाल है।",
+   "cont": true
+  },
+  {
+   "text": "Ek German scientist ne toh unke liye naam bhi sujhaaya: Homo stupidus, yaani buddhu insaan.",
+   "kind": "still",
+   "frame": "frames/h74",
+   "visual": "An 1856 newspaper on a desk",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: an 1856 German newspaper folded on a wooden desk beside a candle and spectacles, the printing blurred and unreadable, close shot",
+   "facts": [
+    "F57",
+    "F71",
+    "F75"
+   ],
+   "beat": "texture",
+   "say": "एक जर्मन साइंटिस्ट ने तो उनके लिए नाम भी सुझाया: होमो स्टूपिडस, यानी बुद्धू इंसान।"
+  },
+  {
+   "text": "Raaste mein kya hua, yeh kisi ne nahi likha.",
+   "kind": "still",
+   "frame": "frames/h70",
+   "visual": "Early humans meeting Neanderthals at a forest edge",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a small band of early modern humans with dark skin, slim builds, short tightly curled hair, carrying spears, infants and bundles, meeting a group of stocky fur-clad Neanderthals at the edge of a pine forest at dusk, both groups wary, seen from a distance, wide shot",
+   "facts": [
+    "F58"
+   ],
+   "beat": "rehook",
+   "say": "रास्ते में क्या हुआ, ये किसी ने नहीं लिखा।",
+   "cont": true
+  },
+  {
+   "text": "Lekin 2010 mein iska saboot mil gaya.",
+   "kind": "still",
+   "frame": "frames/h70",
+   "visual": "Early humans meeting Neanderthals at a forest edge",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a small band of early modern humans with dark skin, slim builds, short tightly curled hair, carrying spears, infants and bundles, meeting a group of stocky fur-clad Neanderthals at the edge of a pine forest at dusk, both groups wary, seen from a distance, wide shot",
+   "facts": [
+    "F58"
+   ],
+   "beat": "rehook",
+   "say": "लेकिन दो हज़ार दस में इसका सबूत मिल गया।"
+  },
+  {
+   "text": "Sweden ke scientist Svante Pääbo ki team ne Neanderthal haddiyon se unka DNA padh liya, aur use aaj ke insaanon se milaaya.",
+   "kind": "still",
+   "frame": "frames/h76",
+   "visual": "Gloved hands with a tiny bone in a DNA lab",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: close shot of gloved hands in a modern clean-room ancient-DNA laboratory with white suits, face masks and hoods, blue-white light holding a small ancient bone fragment over a sterile tray with a tiny drill",
+   "facts": [
+    "F58"
+   ],
+   "beat": "setup",
+   "say": "स्वीडन के साइंटिस्ट स्वांते पेबो की टीम ने नियंडरथल हड्डियों से उनका डीएनए पढ़ लिया, और उसे आज के इंसानों से मिलाया।"
+  },
+  {
+   "text": "Africa ke bahar ke logon mein Neanderthal ka DNA nikla. Yaani hamare purvaj Neanderthals se mile, aur unke saath bachche bhi hue.",
+   "kind": "motion",
+   "card": {
+    "type": "braid",
+    "props": {}
+   },
+   "visual": "braid card: ",
+   "facts": [
+    "F5",
+    "F58"
+   ],
+   "beat": "reveal",
+   "say": "अफ़्रीका के बाहर के लोगों में नियंडरथल का डीएनए निकला। यानी हमारे पूर्वज नियंडरथल्स से मिले, और उनके साथ बच्चे भी हुए।"
+  },
+  {
+   "text": "Isi khoj ke liye Pääbo ko 2022 mein Nobel Puraskaar mila.",
+   "kind": "still",
+   "frame": "frames/h105",
+   "visual": "A gold medal beside lab notebooks",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a plain round gold medal in an open dark velvet case beside stacked laboratory notebooks and DNA sequencing printouts with unreadable marks, cool light, close shot",
+   "facts": [
+    "F66"
+   ],
+   "beat": "reveal",
+   "say": "इसी खोज के लिए पेबो को दो हज़ार बाईस में नोबेल पुरस्कार मिला।",
+   "pop": {
+    "word": "नोबेल",
+    "text": "Nobel",
+    "sub": "2022"
+   }
+  },
+  {
+   "text": "Phir Siberia ki Denisova gufa se mili ek bachchi ki ungli ki chhoti si haddi.",
+   "kind": "still",
+   "frame": "frames/h78",
+   "visual": "Denisova Cave in the Altai mountains",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: the mouth of Denisova Cave in a limestone cliff above a river valley in the Altai mountains of Siberia, birch trees, autumn, wide shot",
+   "facts": [
+    "F59"
+   ],
+   "beat": "reveal",
+   "say": "फिर साइबेरिया की डेनिसोवा गुफ़ा से मिली एक बच्ची की उँगली की छोटी सी हड्डी।",
+   "cont": true,
+   "label": "Denisova gufa, Siberia"
+  },
+  {
+   "text": "Uska DNA na hamare jaisa tha, na Neanderthal jaisa.",
+   "kind": "still",
+   "frame": "frames/h78",
+   "visual": "Denisova Cave in the Altai mountains",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: the mouth of Denisova Cave in a limestone cliff above a river valley in the Altai mountains of Siberia, birch trees, autumn, wide shot",
+   "facts": [
+    "F59"
+   ],
+   "beat": "reveal",
+   "say": "उसका डीएनए न हमारे जैसा था, न नियंडरथल जैसा।"
+  },
+  {
+   "text": "Woh ek aise insaan ka tha, jiska duniya ko naam tak nahi pata tha: ek poori nayi jaati, jo sirf DNA se pehchaani gayi.",
+   "kind": "motion",
+   "card": {
+    "type": "silhouette",
+    "props": {}
+   },
+   "visual": "silhouette card: ",
+   "facts": [
+    "F59",
+    "F60"
+   ],
+   "beat": "reveal",
+   "say": "वो एक ऐसे इंसान का था, जिसका दुनिया को नाम तक नहीं पता था: एक पूरी नई जाति, जो सिर्फ़ डीएनए से पहचानी गई।"
+  },
+  {
+   "text": "Ab lautte hain us do centimetre ki haddi par.",
+   "kind": "still",
+   "frame": "frames/h80",
+   "visual": "A girl's silhouette at a cave mouth in snow",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a thirteen-year-old prehistoric girl in fur and hide clothing, long dark tangled hair, seen from behind or in profile in shadow, face not clearly visible, standing at a cave mouth looking out at a snowy Siberian valley, wide shot",
+   "beat": "rehook",
+   "say": "अब लौटते हैं उस दो सेंटीमीटर की हड्डी पर।"
+  },
+  {
+   "text": "Woh 2012 mein usi gufa se nikli thi, do hazaar se zyada aise tukdon ke beech, jinhe koi pehchaan nahi paaya tha.",
+   "kind": "still",
+   "frame": "frames/h81",
+   "visual": "Thousands of bone fragments spilled from sample bags",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: thousands of small grey bone fragments spilled from plastic sample bags onto a laboratory table, close shot",
+   "facts": [
+    "F61"
+   ],
+   "beat": "setup",
+   "say": "वो दो हज़ार बारह में उसी गुफ़ा से निकली थी, दो हज़ार से ज़्यादा ऐसे टुकड़ों के बीच, जिन्हें कोई पहचान नहीं पाया था।"
+  },
+  {
+   "text": "2015 mein Oxford ki ek student ne un tukdon ko ek-ek kar ke jaancha, aur yahi chhota sa tukda insaan ka nikla.",
+   "kind": "still",
+   "frame": "frames/h82",
+   "visual": "A student's gloved hands sorting fragments",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a young woman's hands in gloves sorting tiny bone fragments one by one into a numbered tray at a laboratory bench, a laptop glow, face out of frame, close shot",
+   "facts": [
+    "F61"
+   ],
+   "beat": "reveal",
+   "say": "दो हज़ार पंद्रह में ऑक्सफ़ोर्ड की एक स्टूडेंट ने उन टुकड़ों को एक-एक कर के जाँचा, और यही छोटा सा टुकड़ा इंसान का निकला।"
+  },
+  {
+   "text": "2018 mein uska DNA padha gaya.",
+   "kind": "still",
+   "frame": "frames/h100",
+   "visual": "Denny alone by a cave fire, from behind",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a thirteen-year-old prehistoric girl in fur and hide clothing, long dark tangled hair, seen from behind or in profile in shadow, face not clearly visible, sitting alone by a small fire deep in a cave, seen from behind, warm firelight on the rock walls, medium shot",
+   "facts": [
+    "F62"
+   ],
+   "beat": "reveal",
+   "say": "दो हज़ार अठारह में उसका डीएनए पढ़ा गया।",
+   "cont": true
+  },
+  {
+   "text": "Woh kareeb nabbe hazaar saal pehle jeeti ek terah saal ki ladki thi.",
+   "kind": "still",
+   "frame": "frames/h100",
+   "visual": "Denny alone by a cave fire, from behind",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a thirteen-year-old prehistoric girl in fur and hide clothing, long dark tangled hair, seen from behind or in profile in shadow, face not clearly visible, sitting alone by a small fire deep in a cave, seen from behind, warm firelight on the rock walls, medium shot",
+   "facts": [
+    "F62"
+   ],
+   "beat": "reveal",
+   "say": "वो क़रीब नब्बे हज़ार साल पहले जीती एक तेरह साल की लड़की थी।"
+  },
+  {
+   "text": "Uski maa Neanderthal thi.",
+   "kind": "still",
+   "frame": "frames/h83",
+   "visual": "Denny between two adults by a fire, from behind",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a thirteen-year-old prehistoric girl in fur and hide clothing, long dark tangled hair, seen from behind or in profile in shadow, face not clearly visible, sitting between a stocky fur-clad woman and a tall man by a fire in a cave, all three seen from behind, warm firelight, medium shot",
+   "facts": [
+    "F62"
+   ],
+   "beat": "reveal",
+   "say": "उसकी माँ नियंडरथल थी।"
+  },
+  {
+   "text": "Aur pita, Denisovan.",
+   "kind": "motion",
+   "card": {
+    "type": "dennyLines",
+    "props": {}
+   },
+   "visual": "dennyLines card: ",
+   "facts": [
+    "F62"
+   ],
+   "beat": "reveal",
+   "say": "और पिता, डेनिसोवन।"
+  },
+  {
+   "text": "Do alag tarah ke insaanon ki beti.",
+   "kind": "still",
+   "frame": "frames/h103",
+   "visual": "A tiny bone fragment in a labelled glass vial",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a tiny grey bone fragment inside a small labelled glass vial standing alone on a dark laboratory shelf, a single soft light, close shot",
+   "facts": [
+    "F62"
+   ],
+   "beat": "reveal",
+   "say": "दो अलग तरह के इंसानों की बेटी।",
+   "cont": true
+  },
+  {
+   "text": "Scientists ne use naam diya Denny, aur aaj tak aisa doosra koi nahi mila.",
+   "kind": "still",
+   "frame": "frames/h103",
+   "visual": "A tiny bone fragment in a labelled glass vial",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a tiny grey bone fragment inside a small labelled glass vial standing alone on a dark laboratory shelf, a single soft light, close shot",
+   "facts": [
+    "F62"
+   ],
+   "beat": "reveal",
+   "closes": [
+    "L6"
+   ],
+   "say": "साइंटिस्ट्स ने उसे नाम दिया डेनी, और आज तक ऐसा दूसरा कोई नहीं मिला।"
+  },
+  {
+   "text": "Aur uski maa ka DNA Siberia ke Neanderthals se nahi, hazaaron kilometre door Croatia ke Neanderthals se zyada milta tha.",
+   "kind": "still",
+   "frame": "frames/h84",
+   "visual": "A vast view across Eurasian mountains",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a vast view across Eurasian mountains from snowy peaks to distant blue ranges, a single river winding toward the horizon, extreme wide shot",
+   "facts": [
+    "F63"
+   ],
+   "beat": "reveal",
+   "say": "और उसकी माँ का डीएनए साइबेरिया के नियंडरथल्स से नहीं, हज़ारों किलोमीटर दूर क्रोएशिया के नियंडरथल्स से ज़्यादा मिलता था।"
+  },
+  {
+   "text": "Denisovans ki ek nishaani aaj bhi saans le rahi hai. Tibet ke log chaar hazaar metre par, kareeb chaalis pratishat kam oxygen mein, aaraam se jeete hain.",
+   "kind": "motion",
+   "card": {
+    "type": "altitude",
+    "props": {}
+   },
+   "visual": "altitude card: ",
+   "facts": [
+    "F64",
+    "F65"
+   ],
+   "beat": "reveal",
+   "say": "डेनिसोवन्स की एक निशानी आज भी साँस ले रही है। तिब्बत के लोग चार हज़ार मीटर पर, क़रीब चालीस प्रतिशत कम ऑक्सीजन में, आराम से जीते हैं।"
+  },
+  {
+   "text": "Iski wajah ek gene hai, jo unhe Denisovans se mila.",
+   "kind": "still",
+   "frame": "frames/h86",
+   "visual": "A Sherpa climber on a Himalayan ridge, from behind",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a Sherpa climber with a load on a snowy Himalayan ridge seen from behind, prayer flags, deep blue sky, wide shot",
+   "facts": [
+    "F64",
+    "F6"
+   ],
+   "beat": "reveal",
+   "say": "इसकी वजह एक जीन है, जो उन्हें डेनिसोवन्स से मिला।",
+   "cont": true
+  },
+  {
+   "text": "Hum Bharatiyon samet Dakshin Asia ke kai logon mein bhi Denisovan DNA ke halke nishaan mile hain.",
+   "kind": "still",
+   "frame": "frames/h86",
+   "visual": "A Sherpa climber on a Himalayan ridge, from behind",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a Sherpa climber with a load on a snowy Himalayan ridge seen from behind, prayer flags, deep blue sky, wide shot",
+   "facts": [
+    "F64",
+    "F6"
+   ],
+   "beat": "reveal",
+   "say": "हम भारतीयों समेत दक्षिण एशिया के कई लोगों में भी डेनिसोवन डीएनए के हल्के निशान मिले हैं।"
+  },
+  {
+   "text": "Toh ab aakhri sawaal: baaki teen insaan gaye kahan?",
+   "kind": "still",
+   "frame": "frames/h88",
+   "visual": "A limestone cave in a tropical valley on Flores",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: the wide mouth of the Liang Bua limestone cave in a green tropical valley on the island of Flores, Indonesia, excavators' ladders inside, wide shot",
+   "beat": "question",
+   "say": "तो अब आख़िरी सवाल: बाक़ी तीन इंसान गए कहाँ?"
+  },
+  {
+   "text": "Flores ke ek metre ke insaan 2003 mein us team ko mile, jo dhoondh rahi thi ki insaan Australia kaise pahuncha; duniya ne unhe naam diya, Hobbit.",
+   "kind": "still",
+   "frame": "frames/h88",
+   "visual": "A limestone cave in a tropical valley on Flores",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: the wide mouth of the Liang Bua limestone cave in a green tropical valley on the island of Flores, Indonesia, excavators' ladders inside, wide shot",
+   "facts": [
+    "F3",
+    "F67"
+   ],
+   "beat": "reveal",
+   "say": "फ़्लोरेस के एक मीटर के इंसान दो हज़ार तीन में उस टीम को मिले, जो ढूँढ रही थी कि इंसान ऑस्ट्रेलिया कैसे पहुँचा; दुनिया ने उन्हें नाम दिया, हॉबिट।",
+   "label": "Flores, Indonesia · 2003"
+  },
+  {
+   "text": "Kareeb pachaas hazaar saal pehle ke baad woh kahin nahi dikhte.",
+   "kind": "motion",
+   "card": {
+    "type": "extinctions",
+    "props": {
+     "part": 1
+    }
+   },
+   "visual": "extinctions card: 1",
+   "facts": [
+    "F3"
+   ],
+   "beat": "reveal",
+   "say": "क़रीब पचास हज़ार साल पहले के बाद वो कहीं नहीं दिखते।"
+  },
+  {
+   "text": "Wahi buddhu insaan?",
+   "kind": "still",
+   "frame": "frames/h89",
+   "visual": "An empty rock shelter, cold hearth, snow",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: an empty rock shelter in an ice age valley with a cold ring of hearth stones and scattered stone tools, snow falling, wide shot",
+   "facts": [
+    "F75",
+    "F76"
+   ],
+   "beat": "twist",
+   "say": "वही बुद्धू इंसान?",
+   "cont": true
+  },
+  {
+   "text": "1957 mein do scientists ne likha: Neanderthal ko nehla-dhula kar, aaj ke kapde pehna kar New York ki metro mein bitha do, toh shayad koi mud kar bhi na dekhe.",
+   "kind": "still",
+   "frame": "frames/h89",
+   "visual": "An empty rock shelter, cold hearth, snow",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: an empty rock shelter in an ice age valley with a cold ring of hearth stones and scattered stone tools, snow falling, wide shot",
+   "facts": [
+    "F75",
+    "F76"
+   ],
+   "beat": "twist",
+   "say": "उन्नीस सौ सत्तावन में दो साइंटिस्ट्स ने लिखा: नियंडरथल को नहला-धुला कर, आज के कपड़े पहना कर न्यूयॉर्क की मेट्रो में बिठा दो, तो शायद कोई मुड़ कर भी न देखे।"
+  },
+  {
+   "text": "Yahi Neanderthal, jinka dimaag hamare jitna bada tha, jo aag jalaate the aur auzaar banaate the, kareeb chaalis hazaar saal pehle Europe se gayab ho gaye.",
+   "kind": "motion",
+   "card": {
+    "type": "extinctions",
+    "props": {
+     "part": 2
+    }
+   },
+   "visual": "extinctions card: 2",
+   "facts": [
+    "F69",
+    "F1"
+   ],
+   "beat": "reveal",
+   "say": "यही नियंडरथल, जिनका दिमाग़ हमारे जितना बड़ा था, जो आग जलाते थे और औज़ार बनाते थे, क़रीब चालीस हज़ार साल पहले यूरोप से ग़ायब हो गए।"
+  },
+  {
+   "text": "Theek us daur mein, jab hamare purvaj Europe mein phail rahe the.",
+   "kind": "still",
+   "frame": "frames/h89",
+   "visual": "An empty rock shelter, cold hearth, snow",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: an empty rock shelter in an ice age valley with a cold ring of hearth stones and scattered stone tools, snow falling, wide shot",
+   "facts": [
+    "F68"
+   ],
+   "beat": "turn",
+   "say": "ठीक उस दौर में, जब हमारे पूर्वज यूरोप में फैल रहे थे।"
+  },
+  {
+   "text": "Toh kya hamne unhe mita diya?",
+   "kind": "still",
+   "frame": "frames/h90",
+   "visual": "A Neanderthal alone on a snowy ridge, from behind",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a stocky Neanderthal man with a heavy brow ridge, a large broad nose, a long low skull, a thick reddish-brown beard, wearing fur hides, standing alone on a snowy ridge seen from behind, looking at distant smoke of another camp, wide shot",
+   "facts": [
+    "F68"
+   ],
+   "beat": "question",
+   "say": "तो क्या हमने उन्हें मिटा दिया?",
+   "cont": true
+  },
+  {
+   "text": "Mausam badla, beemaariyaan aayin, muqaabla hua, ya woh hum mein hi ghul-mil gaye?",
+   "kind": "still",
+   "frame": "frames/h90",
+   "visual": "A Neanderthal alone on a snowy ridge, from behind",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a stocky Neanderthal man with a heavy brow ridge, a large broad nose, a long low skull, a thick reddish-brown beard, wearing fur hides, standing alone on a snowy ridge seen from behind, looking at distant smoke of another camp, wide shot",
+   "facts": [
+    "F68"
+   ],
+   "beat": "question",
+   "say": "मौसम बदला, बीमारियाँ आईं, मुक़ाबला हुआ, या वो हम में ही घुल-मिल गए?",
+   "cont": true
+  },
+  {
+   "text": "Scientists aaj bhi pakka nahi jaante.",
+   "kind": "still",
+   "frame": "frames/h90",
+   "visual": "A Neanderthal alone on a snowy ridge, from behind",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a stocky Neanderthal man with a heavy brow ridge, a large broad nose, a long low skull, a thick reddish-brown beard, wearing fur hides, standing alone on a snowy ridge seen from behind, looking at distant smoke of another camp, wide shot",
+   "facts": [
+    "F68"
+   ],
+   "beat": "question",
+   "say": "साइंटिस्ट्स आज भी पक्का नहीं जानते।"
+  },
+  {
+   "text": "Par chautha saboot ek baat saaf bata gaya: woh poori tarah gaye hi nahi.",
+   "kind": "still",
+   "frame": "frames/h93",
+   "visual": "A lone thread of hearth smoke in a wide valley",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a single thread of hearth smoke rising from a small camp in a wide empty valley at dusk, extreme wide shot",
+   "facts": [
+    "F5",
+    "F62"
+   ],
+   "beat": "twist",
+   "say": "पर चौथा सबूत एक बात साफ़ बता गया: वो पूरी तरह गए ही नहीं।"
+  },
+  {
+   "text": "Africa ke bahar ke lagbhag har insaan ke andar unka ek hissa aaj bhi zinda hai. Is waqt, aapke andar bhi.",
+   "kind": "motion",
+   "card": {
+    "type": "dna",
+    "props": {}
+   },
+   "visual": "dna card: ",
+   "facts": [
+    "F5",
+    "F6"
+   ],
+   "beat": "reveal",
+   "closes": [
+    "L0"
+   ],
+   "say": "अफ़्रीका के बाहर के लगभग हर इंसान के अंदर उनका एक हिस्सा आज भी ज़िंदा है। इस वक़्त, आपके अंदर भी।"
+  },
+  {
+   "text": "Aur woh hissa chup nahi baitha: hamari immunity ke kuch gene, jo bacteria aur fungus se pehli ladaai ladte hain, unhi se aaye hain; tvacha aur baalon ke kuch gene bhi.",
+   "kind": "motion",
+   "card": {
+    "type": "genes",
+    "props": {}
+   },
+   "visual": "genes card: ",
+   "facts": [
+    "F77",
+    "F78"
+   ],
+   "beat": "reveal",
+   "say": "और वो हिस्सा चुप नहीं बैठा: हमारी इम्युनिटी के कुछ जीन, जो बैक्टीरिया और फ़ंगस से पहली लड़ाई लड़ते हैं, उन्हीं से आए हैं; त्वचा और बालों के कुछ जीन भी।"
+  },
+  {
+   "text": "2020 mein Pääbo aur unke ek saathi ne paaya ki Covid mein gambhir beemar padne ka sabse bada genetic khatra bhi Neanderthals se aaya tha.",
+   "kind": "motion",
+   "card": {
+    "type": "covidBars",
+    "props": {
+     "part": 1
+    }
+   },
+   "visual": "covidBars card: 1",
+   "facts": [
+    "F79"
+   ],
+   "beat": "reveal",
+   "say": "दो हज़ार बीस में पेबो और उनके एक साथी ने पाया कि कोविड में गंभीर बीमार पड़ने का सबसे बड़ा जेनेटिक ख़तरा भी नियंडरथल्स से आया था।"
+  },
+  {
+   "text": "Yeh tukda Europe mein sau mein se solah logon mein hai, lekin Dakshin Asia mein lagbhag aadhe logon mein, aur Bangladesh mein sau mein tirsath.",
+   "kind": "motion",
+   "card": {
+    "type": "covidBars",
+    "props": {
+     "part": 2
+    }
+   },
+   "visual": "covidBars card: 2",
+   "facts": [
+    "F80"
+   ],
+   "beat": "reveal",
+   "say": "ये टुकड़ा यूरोप में सौ में से सोलह लोगों में है, लेकिन दक्षिण एशिया में लगभग आधे लोगों में, और बांग्लादेश में सौ में तिरसठ।"
+  },
+  {
+   "text": "Toh insaan bana kaise?",
+   "kind": "still",
+   "frame": "frames/h91",
+   "visual": "A chimpanzee's hand and a human hand almost touching",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: close shot of a chimpanzee's hand and a human hand reaching toward each other, almost touching, soft forest light",
+   "facts": [
+    "F7"
+   ],
+   "beat": "payoff",
+   "say": "तो इंसान बना कैसे?",
+   "cont": true
+  },
+  {
+   "text": "Kisi ek din mein nahi, aur bandar se bhi nahi.",
+   "kind": "still",
+   "frame": "frames/h91",
+   "visual": "A chimpanzee's hand and a human hand almost touching",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: close shot of a chimpanzee's hand and a human hand reaching toward each other, almost touching, soft forest light",
+   "facts": [
+    "F7"
+   ],
+   "beat": "payoff",
+   "say": "किसी एक दिन में नहीं, और बंदर से भी नहीं।"
+  },
+  {
+   "text": "Saath-sattar lakh saal pehle Africa mein ek raasta alag hua. Pehle pair badle, phir haath, aur bahut baad mein dimaag.",
+   "kind": "card",
+   "card": {
+    "type": "flow",
+    "props": {
+     "items": [
+      "Alag raasta",
+      "Do pair",
+      "Auzaar",
+      "Bada dimaag",
+      "Hum"
+     ]
+    }
+   },
+   "visual": "flow card: Alag raasta · Do pair · Auzaar · Bada dimaag · Hum",
+   "facts": [
+    "F7",
+    "F36",
+    "F38"
+   ],
+   "beat": "payoff",
+   "say": "साठ-सत्तर लाख साल पहले अफ़्रीका में एक रास्ता अलग हुआ। पहले पैर बदले, फिर हाथ, और बहुत बाद में दिमाग़।"
+  },
+  {
+   "text": "Kai tarah ke insaan bane, Africa se nikle, Bharat tak aaye. Phir hum aaye, doosron se mile, unke saath hamare bachche hue, aur dheere-dheere baaki sab mit gaye.",
+   "kind": "motion",
+   "card": {
+    "type": "endingTree",
+    "props": {}
+   },
+   "visual": "endingTree card: ",
+   "facts": [
+    "F41",
+    "F44",
+    "F50",
+    "F51",
+    "F62",
+    "F68"
+   ],
+   "beat": "payoff",
+   "say": "कई तरह के इंसान बने, अफ़्रीका से निकले, भारत तक आए। फिर हम आए, दूसरों से मिले, उनके साथ हमारे बच्चे हुए, और धीरे-धीरे बाक़ी सब मिट गए।"
+  },
+  {
+   "text": "Chad ki us khopdi ko yaad kijiye, Toumaï, jeene ki ummeed: woh naam, jo un bachchon ko diya jaata hai, jinke bachne ki ummeed sabse kam hoti hai.",
+   "kind": "still",
+   "frame": "frames/h95",
+   "visual": "The fossil skull in Sahara sand at dawn",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a dark fossilised ape-like skull half buried in wind-rippled Sahara desert sand at dawn, the first light touching it, close shot",
+   "facts": [
+    "F9"
+   ],
+   "beat": "callback",
+   "closes": [
+    "L3"
+   ],
+   "say": "चाड की उस खोपड़ी को याद कीजिए, तूमाई, जीने की उम्मीद: वो नाम, जो उन बच्चों को दिया जाता है, जिनके बचने की उम्मीद सबसे कम होती है।"
+  },
+  {
+   "text": "Sattar lakh saal, jwalamukhi, barf aur shikaari parindon ke baad bhi, us kamzor shaakha ka ek hissa bach gaya.",
+   "kind": "still",
+   "frame": "frames/h96",
+   "visual": "A child running across a sunlit field",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a child running freely across a sunlit green field toward the horizon at golden hour, seen from behind, wide shot",
+   "beat": "reveal",
+   "say": "सत्तर लाख साल, ज्वालामुखी, बर्फ़ और शिकारी परिंदों के बाद भी, उस कमज़ोर शाखा का एक हिस्सा बच गया।",
+   "cont": true,
+   "pop": {
+    "word": "सत्तर",
+    "text": "70 lakh",
+    "sub": "saal"
+   }
+  },
+  {
+   "text": "Aur woh hissa is waqt yeh kahani sun raha hai.",
+   "kind": "still",
+   "frame": "frames/h96",
+   "visual": "A child running across a sunlit field",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a child running freely across a sunlit green field toward the horizon at golden hour, seen from behind, wide shot",
+   "beat": "reveal",
+   "say": "और वो हिस्सा इस वक़्त ये कहानी सुन रहा है।"
+  },
+  {
+   "text": "Aapko kya lagta hai, Neanderthal kyun mit gaye, aur hum kyun bach gaye?",
+   "kind": "still",
+   "frame": "frames/h97",
+   "visual": "Fossil skulls of different human kinds in a row",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a row of fossil human skulls of different shapes and sizes on a long dark shelf, from small ape-like to modern, soft museum light, medium shot",
+   "beat": "cta",
+   "say": "आपको क्या लगता है, नियंडरथल क्यों मिट गए, और हम क्यों बच गए?",
+   "cont": true
+  },
+  {
+   "text": "Apna jawab comment mein zaroor likhiye.",
+   "kind": "still",
+   "frame": "frames/h97",
+   "visual": "Fossil skulls of different human kinds in a row",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a row of fossil human skulls of different shapes and sizes on a long dark shelf, from small ape-like to modern, soft museum light, medium shot",
+   "beat": "cta",
+   "say": "अपना जवाब कमेंट में ज़रूर लिखिए।"
+  },
+  {
+   "text": "Tibet ke log usi Denisovan gene ke sahaare duniya ki chhat par bas gaye; lekin unka apna desh naqshe se kaise mit gaya, woh kahani agle video mein.",
+   "kind": "still",
+   "frame": "frames/h98",
+   "visual": "The Potala Palace at dusk",
+   "prompt": "Create an image. 16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: the Potala Palace, a vast white and red fortress-palace on a rocky hill above the Lhasa valley, at dusk under a cold sky, extreme wide shot",
+   "beat": "cta",
+   "say": "तिब्बत के लोग उसी डेनिसोवन जीन के सहारे दुनिया की छत पर बस गए; लेकिन उनका अपना देश नक्शे से कैसे मिट गया, वो कहानी अगले वीडियो में।"
+  },
+  {
+   "text": "Video achha laga ho toh like kijiye, Jad Tak ko subscribe kijiye, aur agli kahani mein phir milenge.",
+   "kind": "card",
+   "card": {
+    "type": "title",
+    "props": {
+     "title": "Jad Tak",
+     "sub": "Agli kahani mein phir milenge"
+    }
+   },
+   "visual": "title card: Jad Tak",
+   "beat": "signoff",
+   "say": "वीडियो अच्छा लगा हो तो लाइक कीजिए, जड़ तक को सब्सक्राइब कीजिए, और अगली कहानी में फिर मिलेंगे।"
+  }
+ ]
+}

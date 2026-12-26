@@ -18,3 +18,21 @@ no attribution needed. Re-run `python make_sfx.py` to rebuild them byte-for-byte
 | `swell-soft.wav` | a soft airy 2.5 s swell, for a date stamp or a chapter turn | sting, not yet auditioned |
 
 If a placeholder is replaced by a recording, add its source and licence here and in the video description when the licence asks for it.
+
+## Recorded effects (18 Dec 2026): `get_recorded.py`
+
+`rec-*.wav` are real recordings from Mixkit (mixkit.co), under the Mixkit Sound Effects Free License: free for commercial and
+non-commercial use, and no credit is needed. `get_recorded.py` lists each file's Mixkit id and title. Beds are levelled to
+-20 LUFS and one-off hits to -14 LUFS, so a cue's `level_db` means the same for every file. `*-short.wav` are the same
+recordings cut to the moment they're needed (2.8 to 9 s, faded out). `geiger.wav` is generated: random clicks, which is what
+a Geiger counter is, because no library had a clean one. Use these in place of the synthesised placeholders above.
+
+## Added 21 Dec 2026 (pahad-ki-shaadi), Mixkit free licence, no credit needed
+rec-birds-morning (2472), rec-hearth (1330), rec-fair-crowd (368), rec-coins (1939), rec-coins-clink (1993),
+rec-drums-procession (2780), rec-brass-horn (2289): https://mixkit.co/free-sound-effects/
+
+## Added 24 Dec 2026 (insaan-kaise-bana)
+
+Mixkit, free licence (commercial use, no credit needed), fetched and levelled by `get_recorded.py`: rec-savanna (39),
+rec-crickets-night (1787), rec-rain-light (2393), rec-wind-deep (1177), rec-footsteps-stones (1270), rec-eagle (70),
+rec-stone-scratch (3195).

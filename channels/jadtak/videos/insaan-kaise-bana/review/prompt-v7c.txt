@@ -1,0 +1,188 @@
+You are a ruthless, independent YouTube script editor who has studied what keeps Hindi viewers watching documentary channels (Dhruv Rathee, Nitish Rajput, RAAAZ by Kunal, Rishi Docs, "100 saal pehle" history channels). You did not write this script and have no reason to be kind. Score it as a viewer on a phone who will leave the moment they're bored.
+
+The channel: Jad Tak, Hindi documentaries told as stories, every fact from cited records (period documents, papers, books, museum records). Narration is in Hinglish (shown here in Latin script); the final video is about 20 minutes, one AI still or a code-made card per line. The title will be: "इंसान कैसे बना? | जब धरती पर चार तरह के इंसान थे | पूरी कहानी". The audience: Hindi viewers who click big 'insaan kahan se aaya / human evolution' documentaries (Dhruv Rathee, CURIO, LimitLess) and '100 saal pehle' history videos. The channel's videos have lost about 31% of viewers by 0:17 and half by 0:50, so the first 30 seconds matter most.
+
+The channel's fixed rules, which you must score within (don't mark the script down for obeying them; judge how well it tells a story inside them): it never invents a name, a line of dialogue, an event or a scene. A person it follows may be an openly composite figure built from the records, so they cannot be given a name, words or private decisions the records don't contain. Every fact must come from the records. A mid-video subscribe ask and a short closing (comment question, next video, like and subscribe) are required by the channel.
+
+Score each of these from 0 to 10 (decimals allowed), with the line numbers that justify the score:
+1. Hook (the first 30 seconds): does the first line stop the scroll in 5 seconds, and do the next lines prove the click and make leaving feel like a loss?
+2. Curiosity architecture: open loops, delayed reveals, promises paid off late; is there always an unanswered question pulling the viewer forward?
+3. Escalation: does each section feel bigger than the last, with no flat stretch longer than about 45 seconds?
+4. Retention psychology: stakes, contrast, pattern interrupts, specific numbers, "you" framing, emotional peaks and valleys, payoff timing.
+5. Story: is there a somebody who wants something against an obstacle, or does it read like a list?
+6. Spoken language: simple, natural Hinglish a 12-year-old follows, said the way people talk, with no bookish or awkward lines?
+7. Emotion: does it make the viewer feel (surprise, unease, sadness, warmth), with a real emotional low and a landing at the end?
+8. Ending: does the final answer land, does the callback satisfy, and are the comment question, subscribe asks and next-video pitch natural?
+9. Title delivery and focus: does every section answer the title, with no detours?
+10. Rewatch and share value: moments people screenshot, quote or send to family.
+
+Then give:
+- OVERALL: one number out of 10 (not an average if one weakness drags the video down).
+- The 8 weakest lines or stretches, by line number, each with what's wrong and a concrete rewrite in the same Hinglish style. Don't invent facts: rewrites may only reorder, sharpen or cut what the script already says.
+- The single biggest structural change that would raise retention.
+Be specific and harsh; a 10 means it would beat the best-performing competitor video on this topic. Plain text, no tables.
+
+SCRIPT:
+[SECTION: Saintees lakh saal puraane kadam]
+1. Yeh kadam saintees lakh saal puraane hain.
+2. Aur jinhone yeh kadam chhode, woh na bandar the, na insaan.
+3. Us din jwalamukhi ki geeli raakh par teen jeev chal rahe the, seedhe khade hokar, do pairon par, bilkul aapki tarah.
+4. Ek toh theek aage wale ke kadmon mein kadam rakh raha tha, jaise bachche keechad mein karte hain.
+5. Lekin bachpan se hum sab ne toh yahi suna hai ki insaan bandar se bana.
+6. Aur duniya ke kai bade scientists ko yakeen tha ki insaan pehle dimaag se bana; itna yakeen, ki ek nakli khopdi kareeb chaalis saal tak hamari purvaj bani baithi rahi.
+7. Dono baatein galat nikli, aur sach in kadmon mein chhupa tha.
+8. Toh bandar jaisa ek jeev insaan bana kaise? Pehle kya badla, aur us ek badlaav ne aage kya-kya badal diya?  [on screen: question card: text=Bandar jaisa jeev, insaan bana kaise?]
+9. Insaan saat kadmon mein bana, aur har kadam ne agla kadam mumkin kiya.
+10. Saatvaan kadam toh is waqt aapke andar hai. Kabhi dharti par chaar tarah ke insaan the, aur unmein se ek, jo kab ka mit chuka hai, uska hissa aaj bhi aapke sharir mein zinda hai.
+
+[SECTION: Pehla kadam: alag raasta]
+11. Sabse pehle wahi baat, jo sabne suni hai: kya insaan sach mein bandar se bana?
+12. Jawab hai nahi: hamare sabse kareebi rishtedaar chimpanzee hain, lekin woh bhi hamare purvaj nahi, chachere bhai hain.
+13. Aap aur aapke chachere bhai ek hi dada ki aulaad hain, lekin aap apne chachere bhai se toh paida nahi hue.
+14. Theek waise hi, hamare aur chimpanzee ke purvaj kabhi ek the, aur kareeb saath-sattar lakh saal pehle Africa mein unka raasta do hisson mein bant gaya.
+15. Isliye jab koi puchhe ki insaan bandar se bana, toh bandar aaj bhi kyun hain, jawab seedha hai: aapke paida hone se aapka chachera bhai gayab nahi ho gaya.
+16. Jis mod par yeh raaste alag hue, usi daur ki ek khopdi Africa ke registaan mein mili bhi hai: kareeb sattar lakh saal puraani.
+17. Sattar lakh saal sochna mushkil hai, toh ise ek din ki ghadi maan lijiye: raat baarah baje raasta alag hua, aur agli raat baarah baje, yaani abhi, aap yeh video dekh rahe hain.
+18. Is poore din mein hum, yaani Homo sapiens, sirf aakhri ek ghante mein aate hain; usse pehle ke teis ghante aapke purvajon ke hain.  [on screen: fraction card: kicker=70 lakh saal = ek din; whole=Poora din: 24 ghante; part=Homo sapiens: aakhri 1 ghanta; frac=0.043; sub=Raat ke 11 baje]
+19. Yeh tha pehla kadam: ek alag raasta.  [on screen: steps card: items=['Alag raasta', 'Do pair', 'Khaali haath', 'Mehnga dimaag', 'Safar', 'Milan', 'Sangam']; show=1]
+20. Lekin raasta alag hone se koi insaan nahi ban jaata; is raaste par aapke purvajon ko zinda rehna tha, aur uske liye kuch badalna zaroori tha.
+
+[SECTION: Doosra kadam: pair]
+21. Toh sabse pehle badla kya: dimaag, ya pair?  [on screen: question card: text=Pehle dimaag, ya pair?]
+22. Sau saal pehle England ke bade scientists se puchhte, toh jawab turant milta: dimaag, kyunki insaan ki sabse khaas cheez toh wahi hai.
+23. Isi yakeen mein woh phans gaye. 1912 mein England ke Piltdown gaanv se wahi nakli khopdi pesh ki gayi, jiski baat shuru mein hui thi, aur woh theek unki ummeed jaisi thi.
+24. Dimaag insaan jaisa bada aur jabda bandar jaisa, isliye zyadatar scientists ne use apna purvaj maan liya.
+25. Nateeja yeh hua ki jab ek asli khopdi saamne aayi, toh unhone use pehchana hi nahi.
+26. 1924 mein Johannesburg ke professor Raymond Dart ne patni ki bunaai wali silaai se ek patthar khurach-khurach kar, uske andar se ek bachche ka chehra nikaala.
+27. Dimaag chimpanzee jitna chhota, lekin khopdi ki banaavat bata rahi thi ki woh bachcha seedha khada hokar chalta tha.
+28. London ke experts ne use bandar ka bachcha keh kar thukra diya, kyunki purvaj toh unke paas pehle se tha: Piltdown.
+29. Piltdown ka sach khulne mein chaalis saal lag gaye: khopdi insaan ki thi, jabda orangutan ka, aur uske daant reti se ghis kar insaan jaise banaaye gaye the.
+30. Dart ko thukrane wale ek bade expert ne aakhir maana ki Dart sahi the, aur woh khud galat.
+31. Agar pehle dimaag nahi badla, toh phir kya badla?
+32. Iska saaf jawab Ethiopia mein mila ek kankaal deta hai, jise duniya Lucy kehti hai: dimaag chimpanzee jitna, lekin kamar aur taangein lagbhag hamare jaisi.
+33. Lucy se bhi puraana saboot toh aap dekh chuke hain: wahi kadam, jinse yeh video shuru hua tha.
+34. Yeh hum jaante kaise hain? 1976 mein Tanzania ke Laetoli mein, ek shaam camp lautte hue, ek saathi ne scientist Andrew Hill par haathi ki leed ka gola phenka.
+35. Bachne ke chakkar mein woh gire, aur chehre se kuch hi inch door, jami hui raakh mein, jaanwaron ke paon ke nishaan the.
+36. Do saal ke andar usi raakh se nikli chaubees metre lambi ek kataar: do pairon ke kadam.
+37. Lekin sirf nishaan dekh kar kaise pata chala ki chalne wala seedha khada tha? Zara apne pair ko dekhiye.
+38. Aapke pair ka angootha baaki ungliyon ke saath seedha aage dekhta hai; chimpanzee ka angootha haath ki tarah bagal mein nikla hota hai, kyunki use daaliyaan pakadni hoti hain.
+39. Kabhi nahaakar geele pair farsh par rakhiye: edi, panja, aur beech mein ek khaali jagah; Laetoli ki raakh mein bhi yahi nishaan hai.
+40. Yaani saintees lakh saal pehle aapke purvajon ke pair lagbhag aap jaise ho chuke the, jabki dimaag abhi bhi chimpanzee jitna hi tha.
+41. Hamari ghadi mein tab subah ke gyaarah baje the: yaani aapke pair, aap se kareeb baarah ghante pehle ban chuke the.
+42. Doosra kadam sach mein kadam hi tha: do pairon par.  [on screen: steps card: items=['Alag raasta', 'Do pair', 'Khaali haath', 'Mehnga dimaag', 'Safar', 'Milan', 'Sangam']; show=2]
+43. Lekin iski keemat bhi thi, kyunki do pairon par daudna, chaar pairon se dheema hota hai.
+44. Us par woh duniya shikaariyon ki thi: Dart ke usi bachche ki aankhon ke gaddhon mein, ek bade shikaari parinde ke panjon ke nishaan aaj bhi dikhte hain.
+
+[SECTION: Teesra kadam: khaali haath]
+45. Itna khatra uthaakar, seedha khade hone se aakhir mila kya?
+46. Woh khade kyun hue, iska pakka jawab kisi ke paas nahi, bas darjan bhar andaaze hain; lekin isse mila kya, yeh hum naap sakte hain.  [on screen: label card: kicker=Woh khade kyun hue?; text=Darjan bhar andaaze; sub=Pakka jawab ek bhi nahi]
+47. Chimpanzee ko mask pehna kar treadmill par chalaya gaya, aur pata chala ki utni hi door chalne mein insaan uske muqaable sirf ek-chauthaai urja kharch karta hai.
+48. Yaani petrol utna hi, mileage chaar guna.  [on screen: figure card: num=4; unit=guna mileage; sub=Do pairon par, utni hi urja mein]
+49. Lekin asli inaam pairon ko nahi, haathon ko mila: woh khaali ho gaye.
+50. Jo haath ab tak chalne aur daaliyaan pakadne mein lage the, woh ab kuch uthaa sakte the, kuch bana sakte the.
+51. Aur banaaya bhi: taintees lakh saal pehle, Kenya mein koi patthar ko patthar par maar kar auzaar bana raha tha.
+52. Aap sochenge, patthar todne se koi insaan kaise ban jaata hai?
+53. Kyunki us patthar ne thaali badal di: pachchees lakh saal pehle aapke purvaj usse maans kaat rahe the, aur haddiyaan todkar andar ka gooda nikaal rahe the.
+54. Yeh itni badi baat kyun thi, iske liye dimaag ka bijli ka bill dekhna hoga.
+55. Sochiye, aapke ghar ke bijli bill ka paanchvaan hissa sirf ek cheez akeli kha jaaye.
+56. Aapka dimaag wahi cheez hai: wazan mein sharir ka do pratishat, lekin kharch mein kareeb bees pratishat.  [on screen: race card: labels=['Wazan mein hissa', 'Kharch mein hissa']; hours=[2, 20]; unit=%]
+57. Isliye bada dimaag tab tak mumkin hi nahi tha, jab tak thaali mein zyada taaqat na aaye.
+58. Yahi tha teesra kadam, haath: haathon se auzaar, aur auzaaron se naya khaana.  [on screen: steps card: items=['Alag raasta', 'Do pair', 'Khaali haath', 'Mehnga dimaag', 'Safar', 'Milan', 'Sangam']; show=3]
+59. Ab pehli baar, aapke purvaj ek mehnga dimaag paal sakte the.
+
+[SECTION: Chautha kadam: mehnga dimaag]
+60. Toh kya zyada khaane se hi dimaag bada ho gaya?
+61. Khaane ne ise mumkin banaya; lekin dimaag badha kyun, is par scientists aaj bhi bahas kar rahe hain.
+62. Kitna badha, yeh paani ki bottle se samajhiye: Lucy ka dimaag aadhe litre ki ek bottle mein aa jaata, aur hamare liye waisi kareeb teen bottle chahiye.
+63. In dono ke beech mein khada hai Homo erectus, naam ka matlab, seedha khada insaan: lambi taangein, hamare jaisa sharir, aur dimaag, jo dheere-dheere do bottle tak pahuncha.
+64. Yahi Homo erectus, ab tak ke saboot ke hisaab se, Africa chhodne wala pehla insaan tha, aur atthaarah lakh saal pehle woh Georgia ke Dmanisi tak pahunch chuka tha.
+65. Lekin wahan ki haddiyon mein ek ajeeb baat thi: taangein toh hamare jaisi lambi, par dimaag hamare aadhe jitna hi.
+66. Yaani Africa ke bahar bhi pehle pair pahunche, dimaag peeche-peeche aaya.
+67. Toh us aadhe dimaag ne kiya kya? Iska jawab Dmanisi ke hi ek boodhe ki khopdi deti hai.
+68. Uske munh mein bas ek daant bacha tha, aur baaki daanton ke gaddhe haddi se bhar chuke the.
+69. Haddi tabhi bharti hai jab insaan zinda ho, isliye woh daant girne ke baad bhi saalon tak jiya; us thand mein, bina pake khaane ke.
+70. Akele yeh bahut mushkil tha; scientists ka andaaza hai ki uske apne log use khaana dete rahe.
+71. Hamari ghadi mein tab shaam ke chhe bhi nahi baje the; hamare aane mein paanch ghante baaki the. Aur koi kisi boodhe ka khayal rakh raha tha.
+72. Chautha kadam tha dimaag: mehnga, lekin usmein doosron ke liye bhi jagah thi.  [on screen: steps card: items=['Alag raasta', 'Do pair', 'Khaali haath', 'Mehnga dimaag', 'Safar', 'Milan', 'Sangam']; show=4]
+73. Aise log sirf Georgia tak nahi ruke: Chennai se saath kilometre door, Attirampakkam gaanv mein, unki tarashi hui patthar ki kulhaadiyaan mili hain.
+74. Dedh sau saal tak inki umar kisi ko pata nahi thi; jab naapi gayi, toh nikli kareeb pandrah lakh saal.  [on screen: figure card: num=15; unit=lakh saal; sub=Chennai ke paas, patthar ki kulhaadiyaan]
+75. Aur ab yeh kadam Bharat ki mitti par bhi pad chuke the.
+
+[SECTION: Paanchvaan kadam: safar]
+76. Toh kya hum unhi pandrah lakh saal puraane logon ke vanshaj hain?
+77. Nahi, hum unke vanshaj nahi hain; jab woh Bharat mein kulhaadiyaan bana rahe the, aapke purvaj tab bhi Africa mein hi the.
+78. Raat ke gyaarah baje, yaani kareeb teen lakh saal pehle, wahin Africa mein pehli baar hum nazar aate hain: Homo sapiens.
+79. Yeh hum jaante kaise hain? Morocco ki ek khadaan mein mazdoor ko gufa ki deewar mein ek khopdi mili, aur ek engineer use yaadgaar samajh kar apne paas rakhe raha.
+80. Baad mein us jagah ki umar naapi gayi, toh teen lakh saal nikli.  [on screen: label card: kicker=Jebel Irhoud, Morocco; text=Hum: 3 lakh saal puraane; sub=Soche gaye se ek lakh saal zyada]
+81. Aadhi raat se bas baarah minute pehle, yaani kareeb saath hazaar saal pehle, hamari ek toli Africa se bahar nikli.
+82. Andaaza hai ki us toli mein ek hazaar log bhi nahi the: aaj ke ek chhote gaanv jitne.
+83. Maana jaata hai ki woh samundar ke kinaare-kinaare Bharat pahunche, jo unka pehla bada padaav tha, aur wahan se aage, Australia tak.
+84. Aaj Africa ke bahar ka lagbhag har insaan, aap bhi, usi ek gaanv jitni toli ka vanshaj hai.
+85. Yaani hum sab ek hi khaandaan ke nikle; toh is khaandaan mein aap bhi aa jaiye, aur Jad Tak ko subscribe kar lijiye.  [on screen: title card: kicker=Jad Tak; title=Subscribe kijiye; sub=Har kahani, uski jad tak]
+86. Kyunki is khaandaan mein abhi ek aur insaan aana baaki hai: woh, jo aapke andar baitha hai.
+87. Paanchvaan kadam tha safar, aur isi safar ne humein akela nahi rehne diya.  [on screen: steps card: items=['Alag raasta', 'Do pair', 'Khaali haath', 'Mehnga dimaag', 'Safar', 'Milan', 'Sangam']; show=5]
+88. Kyunki jis duniya mein hum nikle the, woh khaali nahi thi.
+89. Europe ki thand mein Neanderthal, Siberia ki gufaon mein Denisovan, Indonesia ke ek dweep par ek metre ke chhote insaan, aur Africa se nikal kar phailte hue hum.
+90. Ek hi waqt mein dharti par kam se kam chaar tarah ke insaan the, aur hamari toli unhi ki taraf badh rahi thi.
+
+[SECTION: Chhatha kadam: milan]
+91. Aur jab hum unse mile, toh kya hua?
+92. Pehla khayal ladaai ka aata hai, kyunki lambe waqt tak Neanderthal ko jungli aur bewakoof maana gaya; ek German scientist ne toh unka naam hi sujha diya, Homo stupidus, yaani buddhu insaan.
+93. Asal mein unka dimaag hamare jitna bada tha, woh aag jalaate the, aur apne auzaar khud banaate the.
+94. Do scientists ne toh yahan tak likha ki Neanderthal ko nehla-dhula kar, aaj ke kapde pehna kar, New York ki metro mein bitha do, toh shayad koi mud kar bhi na dekhe.
+95. Aapke purvajon ne mud kar dekha tha; aur baat sirf dekhne par nahi ruki.
+96. Un dono ke bachche hue.
+97. Aap sochenge, hazaaron saal puraani is mulaqaat par kisi ne ek lafz nahi likha, toh pata kaise chala?
+98. Likha hua tha, lekin haddiyon ke andar: DNA ko ek kitaab samajhiye, jo har haddi mein rakhi hoti hai.
+99. Hazaaron saal mein woh phat kar karodon tukde ho jaati hai, jaise raddi ke pahaad mein ek hi kitaab ke phate hue panne.
+100. 2010 mein Svante Pääbo ki team ne Neanderthal haddi ka chutki bhar choora lekar, woh tukde computer se jode, aur kitaab padh li.
+101. Aur uske panne aapke andar bhi nikle: Africa ke bahar ke logon ke DNA mein, har sau panno mein se kareeb do panne Neanderthal ke hain.
+102. Isi khoj ke liye Pääbo ko 2022 mein Nobel mila.
+103. Yeh milna-julna toh hamare aane se pehle bhi chal raha tha.
+104. Siberia ki Denisova gufa mein, jahan se Denisovan ko naam mila, do centimetre ki ek haddi mili, jo shayad kisi lakadbagghe ke pet se hokar nikli thi.
+105. Jaanch mein pata chala ki woh kareeb nabbe hazaar saal pehle ki, terah saal ki ek ladki thi.
+106. Uski maa Neanderthal thi.
+107. Aur pita, Denisovan.
+108. Do alag tarah ke insaanon ki beti: scientists ne use naam diya Denny, aur aaj tak aisa doosra koi nahi mila.
+109. Yaani jab bhi alag-alag insaan mile, toh sirf takraaye nahi, ghul-mil bhi gaye.
+110. Yeh tha chhatha kadam: milan.  [on screen: steps card: items=['Alag raasta', 'Do pair', 'Khaali haath', 'Mehnga dimaag', 'Safar', 'Milan', 'Sangam']; show=6]
+111. Lekin agar hum itne ghul-mil gaye the, toh aaj kisi metro mein koi Neanderthal kyun nahi baitha?
+
+[SECTION: Saatvaan kadam: sangam]
+112. Toh baaki sab gaye kahan, aur zinda rehne ki is daud mein sirf hum hi kyun bache?
+113. Indonesia ke woh chhote insaan kareeb pachaas hazaar saal pehle ke baad kahin nahi dikhte, aur Denisovan kab mite, yeh pakka kisi ko nahi pata.
+114. Aadhi raat se aath minute pehle, yaani kareeb chaalis hazaar saal pehle, Neanderthal bhi gayab ho gaye.
+115. Pehla shak hum par hi jaata hai: kya humne unhe maar diya?
+116. Jhagde hue honge, lekin Europe mein dono hazaaron saal ek hi waqt mein rahe, isliye yeh ek jhatke ka qatl-e-aam nahi lagta.
+117. Toh kya thand ne maara? Mausam zaroor bigda tha, lekin Neanderthal usse pehle barf ke kai daur jhel chuke the.
+118. Sabse badi kamzori shayad unki ginti thi: DNA ke hisaab se poore Europe aur Asia mein bachche paida karne wale Neanderthal bas kuch hazaar the, ek chhote kasbe jitne.
+119. Upar se, ek andaaza kehta hai ki Europe pahunchne wale Homo sapiens unse das guna zyada the.
+120. Kis wajah ka kitna haath tha, is par scientists ek raay nahi hain.
+121. Lekin ek baat pakki hai: woh poori tarah gaye nahi.
+122. Alag-alag logon ke andar unke alag-alag panne bache hain, aur sab ko jod dein, toh Neanderthal ki kitaab ka kam se kam paanchvaan hissa aaj bhi zinda hai.
+123. Prayagraj ka sangam yaad kijiye, jahan Yamuna, Ganga mein mil jaati hai.
+124. Uske aage naam sirf Ganga ka rehta hai, lekin us paani mein Yamuna bhi behti hai.
+125. Shayad unke saath bhi yahi hua: woh hum se mile, ginti mein kam the, isliye naam mit gaya, lekin unki dhaara hum mein behti rahi.
+126. Video ke shuru mein humne kaha tha ki saatvaan kadam aapke andar hai: woh yahi hai, sangam.  [on screen: steps card: items=['Alag raasta', 'Do pair', 'Khaali haath', 'Mehnga dimaag', 'Safar', 'Milan', 'Sangam']; show=7]
+127. Ab saaton kadmon ko ek saath rakhiye.
+128. Raasta alag hua, toh pair badle.
+129. Pairon ne haath khaali kiye, aur haathon ne auzaar banaaye.
+130. Auzaaron ne khaana badla, aur us khaane ne bade dimaag ka kharch uthaaya.
+131. Us dimaag ko lekar hum safar par nikle, aur safar mein doosron se milan hua.
+132. Us milan se bana sangam.
+133. Kisi ne yeh raasta chuna nahi tha; sab ko bas zinda rehna tha, aur har kadam ne agla kadam mumkin kiya.
+
+[SECTION: Jo aapke andar hai]
+134. Toh insaan bana kaise? Na bandar se, na dimaag se: kadam-dar-kadam, aur sabse pehle badle pair.
+135. Aur aakhri kadam humne akele nahi uthaaya.
+136. Africa se bahar hum naye the, lekin hamare woh saathi wahan ke mausam aur beemariyon ke beech laakhon saal se jee rahe the.
+137. Shayad isliye unse mile kuch gene hamare kaam aaye: immunity ke gene, jo bacteria aur fungus se pehli ladaai ladte hain, aur tvacha ke bhi.
+138. Isi tarah Tibet ke log chaar hazaar metre ki oonchaai par, kareeb chaalis pratishat kam oxygen mein jeete hain, kyunki unhe Denisovan se ek khaas gene mila.
+139. Lekin har virasat achhi nahi hoti: Covid mein gambhir beemar padne ka sabse bada genetic khatra bhi Neanderthals se aaya, aur Dakshin Asia ke lagbhag aadhe logon mein hai.
+140. Achha ho ya bura, woh aaj bhi hamare saath chal rahe hain.
+141. Toh agli baar koi kahe ki insaan bandar se bana, toh use woh saintees lakh saal puraane kadam yaad dilaaiyega.
+142. Woh kadam aaj bhi Tanzania mein hain; scientists ne unhe phir se mitti ke neeche dhak diya hai, taaki mit na jaayein.
+143. Hamari ghadi mein ab raat ke baarah baje hain, aur us raaste par sabse naya kadam aapka hai.
+144. Aapko kya lagta hai, in saat kadmon mein sabse bada kadam kaunsa tha? Comment mein zaroor likhiye.  [on screen: steps card: items=['Alag raasta', 'Do pair', 'Khaali haath', 'Mehnga dimaag', 'Safar', 'Milan', 'Sangam']; show=7]
+145. Kahani achhi lagi ho toh like kijiye aur Jad Tak ko subscribe kar lijiye, taaki agla kadam hum saath uthaayein.  [on screen: title card: title=Jad Tak; sub=Agla kadam, saath mein]
+146. Tibet ke log us gene ke sahaare duniya ki chhat par bas gaye, lekin unka apna desh naqshe se kaise gayab hua, woh kahani screen par hai; agli kahani mein phir milenge.

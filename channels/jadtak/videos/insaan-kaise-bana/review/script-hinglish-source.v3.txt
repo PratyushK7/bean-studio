@@ -1,0 +1,123 @@
+# Script v1 source (Hinglish), 23 Dec 2026, draft for the owner. "Where it began" lane: how humans came to be, told
+# through the finds that changed the answer (Piltdown, Taung, Lucy, Laetoli, Dmanisi, Narmada, Jebel Irhoud, Toba, Denny).
+# Every fact line carries ledger ids (F1-F72). Living scientists are never shown by face (backs, hands, far away).
+# TEXT || KIND || ASSET (picture key, or card JSON) || FACTS || BEAT || EXTRA (opens=L1 closes=L1)
+
+@CH|Chaar tarah ke insaan
+Saath hazaar saal pehle dharti par ek nahi, kam se kam chaar tarah ke insaan ek saath jee rahe the. || still || h01 || F4, F1, F2, F3 || hook
+Europe ki thand mein Neanderthal, Siberia ki gufaon mein Denisovan, Indonesia ke ek dweep par ek metre ke chhote insaan, aur Africa se nikal kar phailte hue hum. || card || {"type":"words","props":{"items":["Neanderthal","Denisovan","Flores ke chhote insaan","Hum"]}} || F1, F2, F3, F51 || reveal
+Aaj inmein se sirf ek bacha hai: hum. || still || h02 || F1, F3, F68 || reveal
+Lekin sabse ajeeb baat yeh hai ki baaki teen mein se do ka khoon aaj bhi aapki ragon mein beh raha hai. || still || h03 || F5, F6 || reveal
+Africa ke bahar ke lagbhag har insaan ke DNA ka kareeb do pratishat hissa Neanderthal se aaya hai. || card || {"type":"figure","props":{"num":2,"unit":"pratishat","sub":"Africa ke bahar ke insaanon mein Neanderthal DNA"}} || F5 || reveal
+Toh insaan aakhir bana kaise, aur baaki saare insaan kahan chale gaye? || still || h04 || || question || opens=L0
+Is jawab ki talaash mein ek nakli khopdi ne chaalis saal tak duniya ko bewakoof banaaya, aur ek bachche ki khopdi ne sab badal diya, jise lakhon saal pehle ek baaz le gaya tha. || still || h05 || F12, F15, F23, F29 || promise || opens=L1 opens=L4
+Is kahani ka ek bada mod Bharat se hokar guzarta hai: Narmada ke kinaare mili ek khopdi, aur ek jwalamukhi ki raakh, jo Indonesia se udkar Andhra Pradesh tak aa giri. || still || h07 || F45, F53, F55 || promise || opens=L2
+Manu hon ya Adam, har sabhyata ne pehle insaan ki apni kahani kahi hai; lekin haddiyaan aur patthar ke auzaar ek aur kahani bataate hain, aur us kahani mein insaan bandar se nahi bana. || still || h10 || F7 || turn
+Aaj ka chimpanzee hamara purvaj nahi, hamara chachera bhai hai: hum dono ke purvaj kabhi ek the, aur andaaza hai ki kareeb saath-sattar lakh saal pehle hamare raaste alag hue. || card || {"type":"split","props":{"left":["Chimpanzee","Ek shaakha"],"right":["Insaan","Doosri shaakha"]}} || F7, F8 || reveal
+Us waqt ke aas-paas ki ek khopdi Africa ke Chad desh mein mili hai, kareeb sattar lakh saal puraani, aur wahan ki ek bhasha mein use naam diya gaya Toumaï, yaani "jeene ki ummeed". || still || h11 || F8, F9 || reveal || opens=L3
+Chad mein yeh naam un bachchon ko diya jaata hai, jo sookhe mausam se theek pehle paida hote hain, jab unke bachne ki ummeed sabse kam hoti hai. || still || h12 || F9 || turn
+Toh insaan ki kahani Africa se shuru hoti hai. Yeh andaaza 1871 mein Charles Darwin ne lagaya tha, jab Africa se ek bhi puraani insaani haddi nahi mili thi. || still || h13 || F10, F11 || setup
+Darwin ne likha tha: "Kuch zyada sambhav yahi hai ki hamare shuruaati purvaj kahin aur ke bajaaye Africa mahadweep par rahe the." || card || {"type":"quote","props":{"text":"Kuch zyada sambhav yahi hai ki hamare shuruaati purvaj kahin aur ke bajaaye Africa mahadweep par rahe the."}} || F10 || reveal
+Lekin jab Africa se aakhir woh haddi mili, toh duniya ke sabse bade experts ne use maanne se inkaar kar diya, kyunki unke paas pehle se ek sabse puraana insaan tha, England mein. || still || h14 || F21, F22, F12 || handoff
+
+@CH|Nakli khopdi aur Africa ka bachcha
+Saal 1912, England ka Piltdown: wahan bajri ki ek khadaan se Charles Dawson naam ke ek shauqiya puraatatv-premi ne ek bahut puraane insaan ki khopdi aur jabda nikaalne ka elaan kiya. || still || h15 || F12 || setup
+British Museum ke expert ne tukde jod kar ek chehra banaaya, aur use naam diya, insaan ki subah ka aadmi. || card || {"type":"label","props":{"kicker":"Piltdown, 1912","text":"Insaan ki subah ka aadmi","sub":"England ka sabse puraana insaan?"}} || F12 || reveal
+Dimaag insaan jaisa bada, jabda bandar jaisa: theek wahi tasveer, jo experts ke mann mein pehle se thi, ki insaan mein pehle dimaag bada hua hoga, aur woh bhi Europe mein. || still || h18 || F14, F22 || explainer
+Ab 1924, South Africa ka Taung: choona-patthar ki ek khadaan mein dynamite ke malbe se kuch ajeeb haddiyaan niklin, aur unke do bakse Johannesburg ke anatomy professor Raymond Dart ke ghar pahunche. || still || h20 || F16 || setup
+Dart ne likha hai ki jis din bakse pahunche, ghar par ek shaadi thi; unhone ek baksa khola, toh andar ek dimaag ka saancha tha, jo lakhon saal mein patthar ban chuka tha. || still || h23 || F18, F17 || reveal
+Saath wale patthar mein usi dimaag ka chehra chhupa tha, aur use bahar nikaalne ke liye Dart ne apni patni ki bunaai wali ek silaai ko nukeela kar ke auzaar banaaya. || still || h24 || F17, F19 || texture
+Dhai mahine tak woh roz patthar ko khurachte rahe, aur 23 December 1924 ko patthar ke beech se ek bachche ka chehra unki taraf dekh raha tha. || card || {"type":"date","props":{"big":"23 December 1924","sub":"Patthar se nikla ek bachche ka chehra"}} || F19 || reveal
+Yeh bachcha teen-chaar saal ka tha; uska dimaag chimpanzee jitna chhota tha, lekin uski khopdi bata rahi thi ki woh do pairon par seedha khada hokar chalta tha. || still || h25 || F23 || reveal
+Sirf chaalees din mein Dart ne Nature patrika mein likh diya ki yeh ek nayi jaati hai, insaan aur vanar ke beech ki kadi, aur naam rakha Australopithecus africanus. || card || {"type":"define","props":{"head":"Dart ka naam, 1925","word":"Australopithecus","meaning":"Dakshini vanar"}} || F20 || explainer
+Agle hi ank mein London ke bade experts ne ise bas ek bandar ka bachcha keh diya, aur unmein se teen wahi log the, jo Piltdown ki khopdi ke peeche khade the. || still || h26 || F21 || twist
+Chhota dimaag aur seedhi chaal, aur woh bhi Africa se: yeh unki tasveer mein fit hi nahi hota tha, toh Dart ki baat thukra di gayi, aur duniya Piltdown ko hi purvaj maanti rahi. || still || h28 || F21, F22, F15 || turn
+Phir 1947 mein, jab aur jagahon se bhi aise hi fossil milne lage, Dart ke sabse bade aalochak Sir Arthur Keith ne khud kaha: "Dart sahi the, aur main galat tha." || card || {"type":"quote","props":{"text":"Dart sahi the, aur main galat tha."}} || F25 || payoff
+Chha saal baad, 1953 mein, Piltdown par ek naya test chala, jo batata hai ki haddi kitne samay zameen mein dabi rahi; khopdi toh puraani nikli, lekin jabda aur daant nahi. || still || h29 || F26 || rehook
+Jaanch aage badhi toh pata chala ki khopdi madhyakaal ke ek insaan ki thi, jabda kareeb paanch sau saal puraane orangutan ka, aur daant chimpanzee ke. || card || {"type":"words","props":{"items":["Insaan ki khopdi","Orangutan ka jabda","Chimpanzee ke daant"]}} || F27 || reveal
+Daanton ko reti se ghis kar insaani shakal di gayi thi, aur haddiyon ko kemikal se rang kar puraana dikhaaya gaya tha. || still || h31 || F27 || reveal
+Chaalis saal tak duniya ek jaali khopdi ko insaan ka purvaj maanti rahi, aur 2016 ki ek badi jaanch ne aakhir tay kiya ki yeh kaam khud Charles Dawson ka tha. || card || {"type":"stamp","props":{"kicker":"Piltdown, 1953","text":"Jaali"}} || F15, F28 || payoff || closes=L1
+Taung ke bachche ki kahani mein aakhri mod 2006 mein aaya, jab ek scientist ne uski aankhon ke gaddhon ko gaur se dekha. || still || h32 || F29 || rehook
+Aankhon ke neeche ki haddi par wahi khaas nishaan the, jo aaj Africa ke bade baaz apne shikaar ki khopdi par apne panjon se chhodte hain. || still || h33 || F29 || reveal
+Yaani kareeb chhabbees lakh saal pehle ek bada shikaari parinda us bachche ko utha le gaya tha. Uski haddiyaan shayad usi parinde ke thikaane par jama huin, aur wahin se lakhon saal baad dynamite ke malbe mein niklin. || still || h34 || F24, F29 || payoff || closes=L4
+Woh chhoti si khopdi aaj bhi Johannesburg ki university mein rakhi hai, aur uski aankhon ke neeche baaz ke panjon ke woh nishaan aaj bhi dikhte hain. || still || h99 || F73, F29 || reveal
+Darwin ka andaaza sahi tha: insaan ki jad Africa mein thi. Lekin ab ek naya sawaal tha: pehle kya aaya, bada dimaag ya do pairon par chalna? || still || h35 || F11, F34 || handoff || opens=L5
+
+@CH|Pehle pair, phir haath
+November 1974, Ethiopia ke Hadar mein ek sookhi, tapti hui ghaati. || still || h36 || F30 || setup
+American scientist Donald Johanson ko us subah notes likhne the, lekin woh student Tom Gray ke saath fossil dhundhne nikal pade, aur lautte waqt dhalaan par haath ki ek chhoti si haddi dikhi. || still || h38 || F30 || reveal
+Uske aas-paas aur haddiyaan thin, phir aur; agle teen hafton mein kai sau tukde mile, aur sab ek hi jeev ke the, ek poore kankaal ka chaalis pratishat. || card || {"type":"figure","props":{"num":40,"unit":"pratishat","sub":"Ek hi kankaal, kai sau tukde"}} || F32 || reveal
+Us raat camp mein ek tape recorder par Beatles ka gaana "Lucy in the Sky with Diamonds" baar-baar zor se bajta raha, aur isi gaane par us kankaal ka naam pada, Lucy. || still || h39 || F31 || texture
+Lucy kareeb battees lakh saal pehle jee rahi thi; uski lambaai bas saadhe teen feet thi, aur dimaag chimpanzee jitna. || still || h40 || F32 || explainer
+Par uski kamar aur jaangh ki haddiyaan batati thin ki woh do pairon par seedhi chalti thi; Ethiopia mein use aaj bhi Dinkinesh kehte hain, yaani "tum adbhut ho". || still || h41 || F33, F34 || reveal
+1976, Tanzania ka Laetoli: ek saathi ke phenke haathi ki leed ke gole se bachne ke liye Andrew Hill zameen par gire, aur chattan mein jaanwaron ke paon ke nishaan the. || still || h43 || F35 || reveal
+Yeh chattan dar-asal jwalamukhi ki raakh thi, jis par halki baarish padi thi aur jo cement ki tarah jam gayi thi; usmein baarish ki boondon tak ke nishaan aaj bhi hain. || still || h44 || F36, F37 || texture
+1978 tak Mary Leakey ki team ne usi raakh mein kuch aur dhoondh nikaala: chaubees metre tak chalte hue, insaan jaise kadmon ke nishaan. || still || h45 || F36 || reveal
+Kareeb saintees lakh saal pehle, do pairon par seedhe chalne wale kuch jeev geeli raakh par se guzre the, aur unke paon ki chhaap aaj tak waisi ki waisi hai. || card || {"type":"label","props":{"kicker":"Laetoli","text":"37 lakh saal puraane kadam","sub":"Jwalamukhi ki raakh mein"}} || F36 || reveal
+Toh jawab mil gaya, aur woh Piltdown wale experts ki soch ka ulta tha: insaan pehle pairon se bana, dimaag se nahi; seedha chalna lakhon saal pehle aaya, aur bada dimaag bahut baad mein. || card || {"type":"flow","props":{"items":["Do pairon par chalna","Haath aur auzaar","Bada dimaag"]}} || F34, F36, F38, F14 || payoff || closes=L5
+Jab pair zameen par aa gaye, toh haath khaali ho gaye: Kenya mein taintees lakh saal puraane patthar ke auzaar mile hain, jo ab tak ke sabse puraane auzaar hain. || still || h46 || F38 || reveal
+Phir aaya Homo erectus, yaani seedha khada insaan: pehla jiska sharir lagbhag hamare jaisa tha, lambe pair aur chhote haath, aur jise aag ka istemaal karne wala pehla insaan maana jaata hai. || still || h47 || F40 || explainer
+1984 mein Kenya ki Turkana jheel ke paas Kamoya Kimeu ko aise hi ek aath saal ke ladke ka kankaal mila, ek sau aath haddiyon wala, ab tak ka sabse poora. || still || h48 || F39 || texture
+Yahi insaan woh kaam karne wala pehla tha, jo usse pehle kisi ne nahi kiya tha: usne Africa chhod diya. || still || h49 || F40 || reveal
+Europe aur Asia ke beech Georgia ke Dmanisi mein uske kareeb atthaarah lakh saal puraane fossil mile hain, Africa ke bahar ab tak ke sabse puraane pakke saboot. || still || h50 || F41 || explainer
+Wahan ki ek khopdi ek boodhe ki hai, jiske munh mein bas ek daant bacha tha. || still || h51 || F42 || setup
+Uske daanton ke gaddhe haddi se bhar chuke the, yaani daant girne ke baad bhi woh saalon tak jiya, lagbhag bina daanton ke. || still || h52 || F42 || turn
+Scientists ka andaaza hai ki uske apne log use khaana dete rahe. Atthaarah lakh saal pehle bhi kisi ne kisi boodhe ka khayal rakha tha. || still || h53 || F42 || reveal
+Africa se nikle in insaanon ki ek manzil thi, Bharat. Aur Bharat ke baad aayegi woh do centimetre ki haddi, jisne bataaya ki hum is dharti par kabhi akele the hi nahi. || still || h54 || F43, F61 || handoff || opens=L6
+
+@CH|Bharat ki mitti mein
+Bharat ki mitti khodne se pehle bas ek baat: Jad Tak par hum har kahani ko uski jad tak le jaate hain, toh agar safar achha lag raha hai, channel subscribe kar lijiye. || card || {"type":"title","props":{"kicker":"Jad Tak","title":"Subscribe kijiye","sub":"Har kahani, uski jad tak"}} || || midroll
+Saal 1863, Madras se kareeb saath kilometre door Attirampakkam gaanv, jahan ek angrez geologist, Robert Bruce Foote, ko zameen mein patthar ke tarashe hue auzaar mile. || still || h55 || F43 || setup
+Dedh sau saal tak inki umar koi pakke taur par nahi bata paaya; phir 2011 mein Shanti Pappu ki team ne naye tareeqe se naapa: kareeb pandrah lakh saal. || card || {"type":"figure","props":{"num":15,"unit":"lakh saal","sub":"Chennai ke paas, patthar ki kulhaadiyaan"}} || F44 || reveal
+Yaani Africa se nikalne ke kuch hi lakh saal ke andar, insaan ke purvaj Tamil Nadu ki zameen par baith kar dono taraf se tarashi hui kulhaadiyaan bana rahe the. || still || h57 || F41, F44 || explainer
+Toh yeh auzaar banaaye kisne? Narmada ghaati mein sau saal se zyada talaash hui, aur ek bhi insaani haddi nahi mili. || still || h58 || F46 || question
+Phir aaya 5 December 1982: Geological Survey of India ke Arun Sonakia, Hoshangabad zile mein Narmada ke uttari kinaare par, Hathnora gaanv ke paas survey kar rahe the. || card || {"type":"date","props":{"big":"5 December 1982","sub":"Hathnora, Narmada ka kinaara"}} || F45 || setup
+Nadi ki mitti ki sataah par, ghode, suar aur ek vilupt haathi ke fossils ke beech, unhe ek khopdi ka ooper wala hissa pada mila. || still || h59 || F45 || reveal
+Yeh Bharat mein mili sabse puraani insaani khopdi hai, aur iska dimaag kareeb baarah sau cc ka tha, jo hamare dimaag ke kaafi kareeb hai. || still || h60 || F47, F48 || reveal
+Lekin yeh kis jaati ka insaan tha, aur kitna puraana, is par scientists aaj bhi ek raay nahi hain; andaaze dedh lakh se saadhe saat lakh saal tak ke hain. || still || h61 || F47 || turn
+Nagpur mein rakhi is khopdi ka raaz abhi khula nahi hai, lekin hamari apni prajaati ki kahani ka sabse bada mod abhi aana baaki tha, aur woh bhi Bharat se hokar. || still || h62 || F74 || rehook
+Hamari prajaati, Homo sapiens, aakhir kab bani? 2017 tak kitaabon mein jawab tha, kareeb do lakh saal pehle, Africa ke poorvi hisse mein. || still || h63 || F50 || question
+Phir Morocco ki Jebel Irhoud gufa ne sab badal diya, jahan 1961 mein ek mazdoor ko deewar mein khopdi mili thi, jise ek engineer kuch samay yaadgaar ki tarah rakhe raha. || still || h64 || F49 || texture
+Wahan ke fossils ki naye sire se umar naapi gayi, toh nikli teen lakh pandrah hazaar saal: hum jitna sochte the, usse ek lakh saal zyada puraane. || card || {"type":"label","props":{"kicker":"Jebel Irhoud, 2017","text":"Homo sapiens: 3 lakh saal puraane","sub":"Soche gaye se ek lakh saal pehle"}} || F50 || reveal
+Phir kareeb sattar se pachaas hazaar saal pehle, hamare purvajon ki ek toli Africa se nikli aur Asia ke samundari kinaare-kinaare aage badhi. || still || h65 || F51 || explainer
+Aaj Africa ke bahar ka lagbhag har insaan, aap bhi, isi toli ka vanshaj hai, aur is raaste par Bharat beech mein padta hai, jahan se insaan aage Australia tak pahuncha. || card || {"type":"flow","props":{"items":["Africa","Arab","Bharat","Australia"]}} || F51 || reveal
+Aur isi safar ke beech, kareeb chauhattar hazaar saal pehle, ek aafat aayi: Indonesia ke Sumatra mein Toba naam ka jwalamukhi phata. || still || h66 || F52 || rehook
+Yeh pichhle pachchees lakh saal ka sabse bada jwalamukhi visphot maana jaata hai, aur andaaza hai ki yeh nau se chaudah din tak chalta raha. || still || h67 || F52 || escalation
+Uski raakh hawa mein hazaaron kilometre udi, aur poore Bharat par kareeb paanch centimetre moti parat bankar baith gayi. || card || {"type":"figure","props":{"num":5,"unit":"cm raakh","sub":"Poore Bharat par, Toba se"}} || F53 || reveal
+Kuch scientists ka kehna tha ki is visphot ne insaanon ko lagbhag mita hi diya hoga, haalaanki is par aaj tak bahas chal rahi hai. || still || h68 || F54 || turn
+Iska ek jawab Andhra Pradesh ke Jwalapuram mein mila, jahan Toba ki raakh ki parat ke neeche bhi patthar ke auzaar the, aur upar bhi. || card || {"type":"split","props":{"left":["Raakh ke neeche","Auzaar"],"right":["Raakh ke upar","Auzaar"]}} || F55 || reveal
+Yaani is dhamaake ke baad bhi yahan insaan auzaar banaate rahe; kaun se insaan, yeh abhi koi nahi jaanta, kyunki wahan ek bhi haddi nahi mili. || still || h69 || F55 || payoff || closes=L2
+Lekin is safar mein hamare purvaj akele nahi the. Raaste mein unki mulaakaat doosre insaanon se hui, aur us mulaakaat ka saboot aaj hamare khoon mein hai. || still || h70 || F5, F58 || handoff
+
+@CH|Hum mile, aur sirf hum bache
+August 1856, Germany ki Neander ghaati, jahan choona-patthar ki khadaan mein do Italian mazdoor ek gufa ki mitti saaf kar rahe the. || still || h71 || F56 || setup
+Mitti mein kuch haddiyaan niklin, aur unhone unhe malbe ke saath neeche phenk diya; gufa ke maalik ko laga ki yeh kisi bhalu ki haddiyaan hain. || still || h72 || F56, F57 || texture
+Solah tukde bacha kar ek school teacher tak pahunchaaye gaye, jinhe dekhte hi samajh aa gaya ki yeh insaan hai, lekin hamare jaisa nahi. || still || h73 || F57 || reveal
+Ek sthaaniya akhbaar ne toh chhaap diya ki yeh America ki kisi chapte sar wali jaati ka kankaal hai; yahi tha duniya ka pehla pehchaana gaya Neanderthal. || still || h74 || F71 || texture
+Neanderthal ka dimaag hamare jitna hi bada tha; woh aag jalaate the, patthar ke auzaar banaate the, aur Europe ki barfeeli thand mein jeete the. || still || h75 || F69, F1 || explainer
+2010 mein Sweden ke scientist Svante Pääbo ki team ne Neanderthal haddiyon se unka DNA padh liya, aur jab use aaj ke insaanon se milaaya, toh duniya chaunk gayi. || still || h76 || F58, F66 || setup
+Africa ke bahar ke logon mein Neanderthal ka DNA tha; yaani Africa se nikalne ke baad hamare purvaj Neanderthals se mile, aur unke saath bachche bhi hue. || still || h77 || F5, F58 || reveal
+Phir Siberia ki Denisova gufa mein 2008 mein mili ek bachchi ki ungli ki chhoti si haddi ne ek aur raaz khola. || still || h78 || F59 || setup
+Uska DNA na hamare jaisa tha, na Neanderthal jaisa; woh ek aise insaan ka tha, jiska duniya ko naam tak nahi pata tha. || card || {"type":"stamp","props":{"kicker":"Denisova gufa, 2010","text":"Ek naya insaan"}} || F59, F60 || reveal
+Unhe naam diya gaya Denisovan: pehle aise insaan, jinhe duniya ne unki haddiyon se nahi, unke DNA se pehchaana. || still || h79 || F60 || explainer
+Ab is poori kahani ka sabse adbhut mod. || still || h80 || || rehook
+Usi gufa se nikle do hazaar se zyada bina pehchaan ke tukdon mein ek haddi thi, bas do centimetre ki. || still || h81 || F61 || setup
+2015 mein Oxford ki ek student, Samantha Brown, ne un tukdon ko ek-ek kar ke jaancha, aur yahi chhota sa tukda insaan ka nikla. || still || h82 || F61 || reveal
+2018 mein uske DNA ne bataaya ki yeh kareeb nabbe hazaar saal pehle jeeti ek terah saal ki ladki thi. || still || h100 || F62 || reveal
+Uski maa Neanderthal thi, aur pita Denisovan. || card || {"type":"split","props":{"left":["Maa","Neanderthal"],"right":["Pita","Denisovan"]}} || F62 || reveal
+Do alag tarah ke insaanon ki beti. Scientists ne use naam diya Denny, aur aaj tak aisa doosra koi nahi mila. || still || h83 || F62 || reveal || closes=L6
+Denisovans ki ek nishaani aaj Himalaya par bhi saans le rahi hai: Tibet ke log chaar hazaar metre ki oonchai par, jahan kareeb chaalis pratishat kam oxygen hai, aaraam se jee paate hain. || still || h85 || F64, F65 || reveal
+Iski wajah ek gene hai, jo unhe Denisovans se mila; aur hum Bharatiyon samet Dakshin Asia ke logon mein bhi Denisovan DNA ke nishaan mile hain, sabse zyada Sherpaon mein. || still || h86 || F64, F6 || reveal
+Toh baaki insaan kahan gaye? Indonesia ke Flores dweep ke chhote insaan, jinki khoj 2003 mein hui, kareeb pachaas hazaar saal pehle ke baad nahi dikhte. || still || h88 || F3, F67 || question
+Neanderthal kareeb chaalis hazaar saal pehle Europe se gayab ho gaye, theek us daur mein jab hamare purvaj wahan phail rahe the. || still || h89 || F1, F68 || reveal
+Kyun? Mausam, hamse muqaabla, beemaariyaan, ya hum mein hi ghul-mil jaana; scientists aaj bhi pakka nahi jaante. || still || h90 || F68 || turn
+Toh insaan bana kaise? Kisi ek din mein nahi, aur bandar se bhi nahi. || still || h91 || F7 || payoff || closes=L0
+Kareeb saath-sattar lakh saal pehle Africa mein hamara raasta chimpanzee se alag hua; pehle pair badle, phir haath, aur bahut baad mein dimaag. || card || {"type":"flow","props":{"items":["Alag raasta","Do pair","Auzaar","Bada dimaag","Hum"]}} || F7, F36, F38, F50 || payoff
+Kai tarah ke insaan bane, Africa se nikle aur Bharat tak aaye; teen lakh saal pehle Africa mein hum bane, aur pachaas-sattar hazaar saal pehle Bharat ke raaste poori duniya mein phail gaye. || still || h92 || F41, F44, F50, F51 || payoff
+Raaste mein hum doosre insaanon se mile, unke saath hamare bachche hue, aur phir dheere-dheere woh sab mit gaye; bas hum bache. || still || h93 || F5, F62, F68 || payoff
+Lekin akele nahi bache: Africa ke bahar ke lagbhag har insaan ke andar un insaanon ka ek hissa aaj bhi zinda hai, jo ab is dharti par nahi hain. || still || h94 || F5, F6, F64 || reveal
+Chad ki us khopdi ko yaad kijiye, Toumaï, jeene ki ummeed: yeh naam un bachchon ka hai, jinke bachne ki ummeed sabse kam hoti hai. || still || h95 || F9 || callback || closes=L3
+Sattar lakh saal, barf, jwalamukhi aur shikaari parindon ke baad bhi, us kamzor se jeev ki ek shaakha bach gayi, aur woh shaakha is waqt yeh kahani sun rahi hai. || still || h96 || || reveal
+Aapko kya lagta hai, Neanderthal kyun mit gaye, aur hum kyun bach gaye? Apna jawab comment mein zaroor likhiye. || still || h97 || || cta
+Aur Tibet ke log, jinke khoon mein woh Denisovan gene hai: 1950 ke baad unka apna desh naqshe se kaise mit gaya, woh poori kahani hamare agle video mein hai. || still || h98 || || cta
+Video achha laga ho toh like kijiye, Jad Tak ko subscribe kijiye, aur agli kahani mein phir milenge. || card || {"type":"title","props":{"title":"Jad Tak","sub":"Agli kahani mein phir milenge"}} || || signoff

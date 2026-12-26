@@ -1,5 +1,5 @@
-"""Jad Tak's narration in Sarvam (PAID, billed per character: about Rs 30 per 10,000 characters, so a 14,000-character script
-costs about Rs 43 a take). The channel's own voice tool: it shares no voice, settings or files with Decoding Vyapaar.
+"""Jad Tak's narration in Sarvam (PAID, billed per character: Rs 20 per 10,000 characters on bulbul:v4-flash, the voice since
+25 Dec 2026, Rs 30 on bulbul:v3, so a 12,000-character script costs about Rs 24 a take). The channel's own voice tool: it shares no voice, settings or files with Decoding Vyapaar.
 
     python make_voice.py <slug>                 the whole script, one request per line, with the pause after each line set by
                                                 its beat (voice.json "pauses") -> videos/<slug>/voice/sarvam-narration.mp3,
@@ -38,7 +38,7 @@ def duration(f):
 
 def speak(text, cfg):
     key = (ROOT / "tools/.secrets/sarvam_key.txt").read_text(encoding="utf-8").strip()
-    payload = {"text": text, "target_language_code": "hi-IN", **cfg}
+    payload = {"text": text, "target_language_code": "hi-IN", "language_code": "hi-IN", **cfg}   # v3 reads the first, v4-flash the second
     req = urllib.request.Request("https://api.sarvam.ai/text-to-speech", json.dumps(payload).encode(),
                                  {"Content-Type": "application/json", "api-subscription-key": key})
     try:
@@ -160,13 +160,25 @@ def heard(wav):
 def skeleton(w):
     w = unicodedata.normalize("NFC", w).replace("़", "")    # nukta: ज़ = ज
     w = re.sub(r"[^\wऀ-ॿ]", "", w)
-    return re.sub(r"[ािीुूृेैोौंँः्ॉॅ]", "", w).lower()       # consonants only: Whisper's vowel spellings vary
+    w = re.sub(r"[ािीुूृेैोौंँः्ॉॅ]", "", w).lower()          # consonants only: Whisper's vowel spellings vary
+    # and so does aspiration: it writes डेढ़ as डेड़, लाख as लाक, सात as साथ (25 Dec 2026)
+    return w.translate(str.maketrans("खघछझठढथधफभ", "कगचजटडतदपब"))
+
+
+NUMBER_WORDS = {skeleton(w) for w in """एक दो तीन चार पाँच छह छः सात आठ नौ दस ग्यारह बारह तेरह चौदह पंद्रह सोलह सत्रह अठारह उन्नीस बीस इक्कीस बाईस तेईस चौबीस पच्चीस
+छब्बीस सत्ताईस अट्ठाईस उनतीस तीस इकतीस बत्तीस तैंतीस चौंतीस पैंतीस छत्तीस सैंतीस अड़तीस उनतालीस चालीस इकतालीस बयालीस तैंतालीस
+चवालीस पैंतालीस छियालीस सैंतालीस अड़तालीस उनचास पचास इक्यावन बावन तिरपन चौवन पचपन छप्पन सत्तावन अट्ठावन उनसठ साठ इकसठ बासठ
+तिरसठ चौंसठ पैंसठ छियासठ सड़सठ अड़सठ उनहत्तर सत्तर इकहत्तर बहत्तर तिहत्तर चौहत्तर पचहत्तर छिहत्तर सतहत्तर अठहत्तर उन्यासी अस्सी
+इक्यासी बयासी तिरासी चौरासी पचासी छियासी सत्तासी अठासी नवासी नब्बे इक्यानवे बानवे तिरानवे चौरानवे पचानवे छियानवे सत्तानवे अट्ठानवे
+निन्यानवे सौ हज़ार लाख करोड़ डेढ़ ढाई साढ़े सवा पौने""".split()}   # Hindi number words, 1-99 and the multipliers
 
 
 def missing_words(said, got):
     """script words with no match in what was heard; a line fails on 2+ missing in a row or under 85% heard"""
     # numbers are left out: Whisper writes "1967" as words or digits as it likes, so they can't be compared
-    keep = [w for w in said.split() if skeleton(w) and not re.search(r"\d", w)]
+    # number words ("अठारह सौ तिरसठ") are left out too when Whisper wrote digits ("1863"): a year is three or four words
+    nums = re.search(r"\d", got)
+    keep = [w for w in said.split() if skeleton(w) and not re.search(r"\d", w) and not (nums and skeleton(w) in NUMBER_WORDS)]
     a = [skeleton(w) for w in keep]; b = [skeleton(w) for w in got.split() if skeleton(w) and not re.search(r"\d", w)]
     words = keep; hit = set()
     for tag, a0, a1, b0, b1 in difflib.SequenceMatcher(None, a, b, autojunk=False).get_opcodes():
@@ -178,6 +190,8 @@ def missing_words(said, got):
     ok = run < 2 and (len(miss) < 2 or len(hit) >= 0.85 * len(a))      # one misheard word (often a name) is not a fail
     # English names ("Be Here Now") come back in Latin letters: as many missing words as Latin words heard are covered
     latin = len(re.findall(r"[A-Za-z]+", got))
+    # numbers said as words ("चालीस हज़ार") come back as digits ("40,000"): each number heard covers up to two words
+    latin += 2 * len(re.findall(r"\d[\d,]*", got))
     if not ok and latin and len(miss) <= latin + 1: ok = True       # plus one misheard word next to it
     return ok, [words[k] for k in miss]
 
@@ -186,7 +200,8 @@ def by_line(V, slug, lines, conf):
     """every line read on its own (no guessing where a line ends), with a planned pause after it"""
     P, base = conf["pauses"], conf["voice"]
     chars = sum(len(l.get("say", l["text"])) for l in lines)
-    print(f"{len(lines)} lines, {chars} characters (about Rs {chars * 30 / 10000:.0f}); voice {base}", flush=True)
+    rate = 20 if "v4" in base.get("model", "") else 30              # rupees per 10,000 characters (v4-flash is cheaper)
+    print(f"{len(lines)} lines, {chars} characters (about Rs {chars * rate / 10000:.0f} a take); voice {base}", flush=True)
     vd = V / "voice"; cache = vd / "chunks"; cache.mkdir(parents=True, exist_ok=True)
     check = "--no-check" not in sys.argv; failed = []
     parts, rows, t = [], [], 0.0

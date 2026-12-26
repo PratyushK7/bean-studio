@@ -343,11 +343,14 @@ export const ListCard: React.FC<P> = ({p, g}) => {
 export const Figure: React.FC<P> = ({p, g}) => {
   const f = useCurrentFrame();
   const v = interpolate(f, [6, 60], [0, p.num], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.out(Easing.cubic)});
-  // the count keeps the final number's width (tabular digits, a fixed box), so the unit beside it doesn't wobble as it counts
+  // the count keeps the final number's width (a fixed box), and every digit sits in its own fixed cell: the head font
+  // ignores tabular-nums, so without the cells the number slid sideways as it counted (shaadi v2, 3 glitches)
   const fmt = (x: number) => Number.isInteger(p.num) ? Math.round(x).toLocaleString('en-IN') : x.toFixed(2);
+  const cells = (s: string) => [...s].map((ch, i) => /\d/.test(ch)
+    ? <span key={i} style={{display: 'inline-block', width: '0.6em', textAlign: 'center'}}>{ch}</span> : <span key={i}>{ch}</span>);
   return (
     <Center>
-      <div style={{fontFamily: FONT_HEAD, fontWeight: 700, fontSize: 250, ...gold(g)}}><span style={{display: 'inline-block', minWidth: `${fmt(p.num).length * 0.62}em`, textAlign: 'right', fontVariantNumeric: 'tabular-nums'}}>{fmt(v)}</span> <span style={{fontSize: 140}}>{p.unit}</span></div>
+      <div style={{fontFamily: FONT_HEAD, fontWeight: 700, fontSize: 250, ...gold(g)}}><span style={{display: 'inline-block', minWidth: `${fmt(p.num).length * 0.62}em`, textAlign: 'right', fontVariantNumeric: 'tabular-nums'}}>{cells(fmt(v))}</span> <span style={{fontSize: 140}}>{p.unit}</span></div>
       <Rule g={g} w={500} delay={30} />
       <div style={{fontFamily: FONT_BODY, fontSize: 56, ...rise(useSpring(30))}}>{p.sub}</div>
     </Center>

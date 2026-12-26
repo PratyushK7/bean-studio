@@ -45,8 +45,8 @@ const Rays: React.FC<{grade: Grade; seed: number}> = ({grade, seed}) => {
   );
 };
 
-// film grain, dust and vignette over everything
-export const FilmLayer: React.FC = () => {
+// film grain, dust and vignette over everything; clean (the Cinema look) keeps a lighter grain and the vignette, no dust
+export const FilmLayer: React.FC<{clean?: boolean}> = ({clean}) => {
   const f = useCurrentFrame();
   const ox = Math.floor(random(`gx${f}`) * 512), oy = Math.floor(random(`gy${f}`) * 512);
   const dust = Array.from({length: 26}, (_, k) => {
@@ -58,8 +58,8 @@ export const FilmLayer: React.FC = () => {
   });
   return (
     <AbsoluteFill style={{pointerEvents: 'none'}}>
-      {dust}
-      <AbsoluteFill style={{backgroundImage: `url(${staticFile('grain.png')})`, backgroundPosition: `${ox}px ${oy}px`, opacity: 0.09, mixBlendMode: 'overlay'}} />
+      {!clean && dust}
+      <AbsoluteFill style={{backgroundImage: `url(${staticFile('grain.png')})`, backgroundPosition: `${ox}px ${oy}px`, opacity: clean ? 0.05 : 0.09, mixBlendMode: 'overlay'}} />
       <AbsoluteFill style={{background: 'radial-gradient(ellipse 80% 75% at 50% 50%, transparent 55%, rgba(0,0,0,0.55) 100%)'}} />
     </AbsoluteFill>
   );

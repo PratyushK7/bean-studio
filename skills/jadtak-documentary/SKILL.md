@@ -443,6 +443,12 @@ A few lines, then stop:
       - when, in a red box ("100 साल पहले");
       - what, in white ("पहाड़ी शादी");
       - the variant's own hook, the biggest words, in yellow ("दुल्हन की क़ीमत!", "दहेज नहीं, क़ीमत!", "दूल्हा कंधों पर!").
+    - **Every hook is a line the video actually says** (27 Dec 2026). The owner asked for "extra engaging" thumbnails
+      whose text is "relevant, not vague to video". So use the video's answer, a number from it, or the myth it breaks:
+      insaan v7 used "दिमाग़ नहीं, पैर से!", "इसका 2% DNA आपमें!" and "बंदर से नहीं!". A mood line such as "हम अकेले
+      नहीं थे!" doesn't count. In the upload sheet, write beside each variant the script line it comes from.
+    - When BrowserOS isn't running, the video's own pictures (`art/frames/`) make good thumbnail art; the opening shot
+      works best.
     - **Make it punchy:**
       - The words are huge: about 140–215 px on 1280×720, in Khand Bold, with a thick black outline and a hard shadow.
       - Keep space between lines so the vowel marks below a line never touch the next one.

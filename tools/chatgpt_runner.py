@@ -28,52 +28,37 @@ def text(r):
 
 
 class Chat:
-    def __init__(self, page, sid):
-        self.page, self.sid = page, sid
+    """One ChatGPT tab driven through neo's `run` tool (Playwright in the user's browser). Since 26 Dec 2026 neo offers only
+    `run`; the older tabs/navigate/act/grep/evaluate_in_page tools are gone (that version is chatgpt_runner.before-neo-run.py.bak)."""
+    def __init__(self, task, tab, sid):
+        self.task, self.tab, self.sid = task, tab, sid
 
-    def call(self, tool, **a):
-        return text(neo.call(tool, {"page": self.page, **a}, self.sid))
+    def run(self, code, timeout=120_000):
+        pre = (f"const task = await neo.task({json.dumps(self.task)}); "
+               f"const page = (await task.pages()).find(p => p.tabId === {self.tab}) || await task.newPage(); ")
+        out = text(neo.call("run", {"code": pre + code, "agentName": "claude", "timeout": timeout}, self.sid)).strip()
+        try: return json.JSONDecoder().raw_decode(out)[0]
+        except ValueError: raise RuntimeError("neo: " + out[:300])
 
-    def ref(self, pattern, role="button", tries=6):
-        for _ in range(tries):
-            g = self.call("grep", over="ax", pattern=pattern)
-            for line in g.splitlines():
-                m = re.search(rf'{role} "[^"]*{pattern}[^"]*"[^\n]*?\[ref=(e\d+)\]', line)
-                if m and "[disabled]" not in line: return m.group(1)          # a disabled control is still loading
-            time.sleep(1.5)
-        return None
-
-    def js(self, code):
-        out = self.call("evaluate_in_page", code=code, settle=False)           # code is a function BODY: it must say return
-        m = re.search(r"END_UNTRUSTED|UNTRUSTED_PAGE_CONTENT[^\n]*\n(.*?)\n\[END", out, re.S)
-        body = re.sub(r"\[UNTRUSTED_PAGE_CONTENT[^\]]*\]\s*Untrusted page content follows[^\n]*\n", "", out)
-        body = body.split("[END_UNTRUSTED")[0].strip()
-        return body
+    def js(self, code):                                                  # code is a function BODY: it must say return
+        r = self.run(f"return await page.evaluate({json.dumps('(() => {' + code + '})()')});")
+        return r if isinstance(r, str) else json.dumps(r)
 
     folder = None                                                    # a project page URL: new chats start there instead of at chatgpt.com
 
     def new_chat(self):
-        self.call("navigate", url=Chat.folder or "https://chatgpt.com/")
-        if not self.ref(BOX, role="textbox"): raise RuntimeError("no chat box: is the tab signed in?")
+        ok = self.run(f"await page.goto({json.dumps(Chat.folder or 'https://chatgpt.com/')}); "
+                      "return await page.locator('.ProseMirror').first().waitFor({timeout: 30000}).then(() => true, () => false);", 60_000)
+        if not ok: raise RuntimeError("no chat box: is the tab signed in?")
 
     def attach(self, files):
-        r = self.ref("Add files and more")
-        self.call("act", kind="click", ref=r)
-        item = self.ref("Add photos & files")
-        if not item: raise RuntimeError("attach menu did not open")
-        self.call("upload", ref=item, files=[Path(f).resolve().as_posix() for f in files])
-        for _ in range(40):                                          # until the upload spinners are gone
-            g = self.call("grep", over="ax", pattern="Uploading|Remove")
-            if "Uploading" not in g and g.count("Remove ") >= len(files): return
-            time.sleep(1.5)
-        raise RuntimeError("upload did not finish: " + repr(g[-160:]))
+        raise RuntimeError("attaching character sheets is not done through neo's run tool yet; paste the look lines into the prompt")
 
     def send(self, prompt):
-        box = self.ref(BOX, role="textbox")
-        self.call("act", kind="fill", ref=box, value=prompt)
-        btn = self.ref('Send')
-        if not btn: raise RuntimeError("send button missing")
-        self.call("act", kind="click", ref=btn)
+        r = self.run(f"const box = page.locator('.ProseMirror').first(); await box.click(); await box.fill({json.dumps(prompt)}); "
+                     "const b = page.getByRole('button', {name: /^Send/}).first(); "
+                     "await b.waitFor({timeout: 10000}); await b.click(); return 'sent';", 60_000)
+        if r != "sent": raise RuntimeError("send failed: " + str(r))
 
     def wait_image(self, timeout=420):
         t0 = time.time(); calm = 0
@@ -120,12 +105,12 @@ def main():
     print(f"{len(todo)} pictures to make", flush=True)
     Chat.folder = a.folder
     sid = neo.session()
-    if not a.page:
-        text(neo.call("name_session", {"name": "chatgpt images", "category": "other", "summary": "Make video pictures in ChatGPT"}, sid))
-        m = re.search(r"opened page (\d+)", text(neo.call("tabs", {"action": "new", "url": Chat.folder or "https://chatgpt.com/"}, sid)))
-        if not m: sys.exit("could not open a ChatGPT tab in neo")
-        a.page = int(m.group(1)); print(f"using neo page {a.page}", flush=True)
-    chat = Chat(a.page, sid); done, failed = [], []
+    r = text(neo.call("run", {"agentName": "claude", "code": "const task = await neo.createTask('chatgpt images'); const p = await task.newPage(); "
+                              "return JSON.stringify({task: task.id, tab: p.tabId});"}, sid)).strip()
+    try: t = json.loads(json.JSONDecoder().raw_decode(r)[0])
+    except ValueError: sys.exit("could not open a ChatGPT tab in neo: " + r[:200])
+    print(f"using neo task {t['task']}", flush=True)
+    chat = Chat(t["task"], t["tab"], sid); done, failed = [], []
     state = proj / "runner-state.json"
     for e in todo:
         n = e["n"]; t0 = time.time()

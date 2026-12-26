@@ -1,0 +1,133 @@
+# Evaluation: इंसान कैसे बना? (v1, 23 Dec 2026)
+
+**Checker** (`scriptcheck.py`): 0 hard fails, 0 warnings once the six long sentences were split and the line openings varied.
+Line numbers below are script.json lines (L1–L131).
+
+## Storytelling: 8.2 (pass)
+
+| Dimension | Score | Evidence |
+|---|---|---|
+| Opening strength | 8.5 | The shock is a fact by 0:10: four kinds of humans lived at once (L1–L2). Only us left (L3), their blood in ours (L4–L5), the question by 0:35 (L6). It's not the "close your eyes, 70 lakh years back" scene V2 uses, nor V3's monkey question. The myth is cleared early instead (L13). |
+| Curiosity | 8.5 | Six loops, all paid: the fake skull (L8 → L44), the child the bird took (L9 → L48), India's turn (L10 → L95), Toumaï (L15 → L126), brain or feet first (L49 → L63), the title (L6 → L121). |
+| Story density | 8.5 | A find with a person and a date every minute: Piltdown, Taung, Lucy, Laetoli, Turkana, Dmanisi, Attirampakkam, Narmada, Jebel Irhoud, Toba, Neander valley, Denisova, Denny. |
+| Anecdote quality | 8.5 | Taung has 9 of the 10 steps: the blast, the crates on a wedding day, the brain cast, the knitting needle, 23 Dec, Nature in 40 days, rejection, "Dart was right", then the eagle. Piltdown has 8 and Denny 7. Lucy and Laetoli have 6–7 each, with a human detail apiece (the skipped notes, the dung). |
+| Pacing | 7.5 | Two dense stretches. L86–L92 runs Jebel Irhoud, the route and Toba as facts. In L103–L107, the DNA explanations come one after another before Denny. Chapter 2 is the longest, at about 4.5 minutes. |
+| Suspense | 8 | Withheld and paid: why the experts refused Taung (Piltdown), what killed the child, whether people survived Toba, who Denny's parents were. |
+| Re-hooks | 8.5 | Every chapter ends on a handoff (L20, L50, L72, L97), and rehooks sit at L40, L45, L83 and L108. No gap is over 90 s on the estimate. |
+| Emotional connection | 7.5 | The warm moments are human: the toothless old man someone fed (L69–L71), Denny, the "hope of life" name. There's no single protagonist, and the living scientists are faceless by rule. |
+| Spoken-Hindi quality | 8 | Long spoken sentences, about 23 words on average. English where people use it (scientist, test, DNA, fossil, survey). One formal stretch: "puraatatvvid", "vilupt". |
+| Chapter progression | 8.5 | Where (Africa) → feet before brain → India → the others and us. The stakes rise from bones to our own DNA. |
+| Final payoff | 8.5 | An honest four-part answer (L120–L125), then the Toumaï callback that turns the weakest creature into the one listening (L126–L127). |
+
+## Research: 8.2 (pass)
+
+| Dimension | Score | Evidence |
+|---|---|---|
+| Claim traceability | 9 | Every fact line carries ids F1–F72 with an excerpt. The untagged lines are the question, the framing, the CTA and the sign-off. |
+| Source accuracy | 8.5 | Darwin's sentence was checked in the text and kept hedged ("kuch zyada sambhav… kahin aur ke bajaaye"). The four humans at 60,000 years were checked against F1–F3, and H. luzonensis was dropped (dated 134k). Narmada is "the oldest skull found in India", not "the only". |
+| Chronology | 8.5 | 7 Myr, 1871, 1912, 1924, 1925, 1947, 1953, 2006, 1974, 1976–78, 3.3 Myr, 1984, 1.8 Myr, 1863, 2011, 1982, 1961, 2017, 70–50k, 74k, 1856, 2008, 2010, 2012, 2015, 2018, 2003, 40k. Discovery dates and deep-time dates are both told in order inside each chapter. |
+| Quote provenance | 8 | Darwin was read in the text (2nd ed.). Keith's "Dart was right" comes through Wikipedia. Dart's wedding and needle come from his memoir via three secondary pieces (marked `account`). |
+| Reported vs established | 8.5 | The disputes are told as disputes: the split date (L14), Narmada's species and age (L82), the Toba bottleneck (L93), why Neanderthals vanished (L118–L119). The Dmanisi care is "andaaza hai" (L71). |
+| Unsupported specificity | 8 | No invented scenes. Two small liberties to watch: "mazaak mein" (the source says a colleague threw the dung; whimsy is the source's word) and "jinhe dekhte hi" (Fuhlrott "reportedly recognized immediately"). |
+| Missing evidence | 7 | No full paper read, only abstracts. Dart's and Johanson's own books are lending-only, and automated search was refused. Many rows are Wikipedia (reported). |
+
+## script-base 10-point review: 8.5/10
+
+1. The title is delivered: 1. How humans came to be is answered in four parts (L120–L125).
+2. The hook proves the click within 30 s: 1.
+3. The introduction answers the burning questions: 1. The monkey myth is cleared by 1:20; the promises name the fake, the child,
+   the footprints and India.
+4. Simple spoken language: 1.
+5. One essence: 1. The origin of life, dinosaurs, Homo naledi and India's later ancestry were left out.
+6. The body escalates: 1.
+7. Why, what and how, shown: 0.5. *Why* we stood up isn't explained (it isn't settled, and the script doesn't pretend it is).
+8. It is a story: 1. Scientists wanted the answer, believed a fake, laughed at the truth, and found it bone by bone, then in DNA.
+9. The ending was planned first: 1. One midroll at the start of chapter 4 (L73), a comment question, the Tibet pointer, the
+   sign-off and a 20 s end screen.
+10. It is edited: 0. One editing round and one read-through; the scratch narration is the only listen so far.
+
+## Fixed in this round (v1a → v1b)
+
+- Six over-long sentences split or trimmed (the eagle, Laetoli, Dmanisi, the midroll, Jebel Irhoud, Denny's fragments).
+- Cut: the Croatia detail and the Nobel line (they didn't answer the title); the two Taung critics' lines merged.
+- Line openings varied: "Aur" from 12 to 1, "Lekin" from 9 to 7.
+- Accuracy: Darwin's quote kept his hedge; the comment line is beat `cta`.
+
+## v2 (24 Dec 2026): changes from the retention study
+
+The changes follow `channels/jadtak/research/retention-2026-12-23.md`:
+- **The shock in the first sentence, under 5 s:** "Saath hazaar saal pehle dharti par ek nahi, kam se kam chaar tarah ke
+  insaan…". "Aaj inmein se sirf ek bacha hai: hum." is now a 2-second line.
+- **The question is asked once**, without the three-part list.
+- **Framing compressed:** three promise lines became two, and the faith line and the "buried story" line became one. About
+  25 seconds less before the first story.
+- **Links to today:** the Taung skull is kept at Wits, with the eagle's marks still visible (F73), and the Narmada skull is
+  "Nagpur mein rakhi" (F74).
+- **One honest promise of the end at the end of chapter 3** ("woh do centimetre ki haddi…"), paid off by Denny (loop L6).
+- **The dense route stretch now holds a "you" line** ("aap bhi, isi toli ka vanshaj"), and Toba enters as a rehook
+  ("ek aafat aayi").
+- The checker shows 0 hard fails and 0 warnings. v1b's scratch narration ran 21.2 min, with chapters at 0:00, 3:05, 8:03,
+  11:55 and 16:06. v2's scratch also runs 21.2 min, with chapters at 0:00, 2:41, 7:50, 11:51 and 16:05. With real timings
+  the checker still shows 0 hard fails and 0 warnings.
+
+## ChatGPT review loop (24 Dec 2026): v2 7.2, v3 7.1, v4 7.0, a plateau
+
+Each round ran in a fresh chat through neo (`review/prompt-v*.txt`, replies in `review/score-v*.md`).
+
+- **v2 → 7.2.** The middle reads like a run of finds; Piltdown/Taung runs long. It also flagged the Sherpas called Indian,
+  "jahan na pakaane ko aag thi" (not in the source) and the Tibet pointer.
+  **v3:** Piltdown and Taung compressed by 7 lines (the coconut and the "Europe" line cut, the setups merged); Johanson and
+  Laetoli one line each; the India stretch turned into a question ("Toh yeh auzaar banaaye kisne?"); Denny told in beats;
+  Sherpas fixed per F6; the Dmanisi line keeps to F42 and gets a breath; "lagbhag har" for the 2%.
+- **v3 → 7.1.** Asked for the 2 cm bone as the main mystery from the open, the eagle stated as an inference, Toba as one
+  question, and room for the walking-first reversal.
+  **v4:** the open promises the fake skull and "do centimetre ki haddi… jiske maa aur pita do alag tarah ke insaan the"
+  (L6 opens at L8); "hum Bharatiyon" for the DNA line (F5, F6); "andaaza hai" for the eagle; Toba merged and asked
+  "Toh kya raakh mein dabe Bharat mein koi insaan bacha?"; the reversal split into its own line and card; the Tibet
+  pointer bridges ("usi Denisovan gene ke sahaare duniya ki chhat par bas gaye; lekin…").
+- **v4 → 7.0.** Its top demand (Denny as the early mystery, parents withheld) was already in v4 lines 7–8. Every round's
+  core note is the same: a history rather than one continuous story, which a single protagonist would fix and the
+  channel's rules rule out. One fair point applied: "first to leave Africa" now reads "Ab tak ke saboot kehte hain…".
+- Not taken, on purpose: cutting the Manu/Adam line (round 1 kept it, round 2 cut it), cutting the dung scene (kept as one
+  line: vivid scenes are where the curves bump) and cutting "woh shaakha is waqt yeh kahani sun rahi hai" (round 1 named it
+  the personal turn, round 2 called it over-written).
+- v4: 126 lines, 2,904 words, 0 hard fails, 0 warnings; about 18:53 at 160 words a minute (v2 ran 145 a minute, so about
+  20 minutes).
+
+## v5 (24–25 Dec 2026): rebuilt after the owner found v4 "too boring"
+
+- **Diagnosis:** v4 had no engine. It was a survey of finds in date order ("Saal 1912…", "Saal 1924…"), with names and dates
+  piling up and nothing carrying the viewer from one find to the next. That's the report style that loses viewers on every
+  earlier curve.
+- **The engine:** a missing-persons investigation. Three kinds of humans vanished; the clues lie across the world; "iska
+  aakhri saboot aapke apne andar hai".
+  - Chapters are numbered clues (Pehla saboot: ek jhooth / Doosra saboot: raakh mein kadam / Teesra saboot: Bharat ki mitti /
+    Chautha saboot: hamara khoon), and each one overturns the one before.
+  - The first sentence is personal: "Aapke sharir mein ek aise insaan ka DNA hai, jo chaalis hazaar saal pehle is dharti se
+    mit chuka hai."
+  - India is a whodunit: tools 15 lakh years old, the Narmada skull, Toba's ash. Someone survived, and nobody knows who.
+  - The twist: they never fully left; they're in you.
+- **Other changes:**
+  - Fewer names and dates.
+  - A question every few lines.
+  - Three ledger beats added: the 1856 bones thrown out as a bear's and called a "flat-headed tribe" (F56, F57, F71); Denny's
+    mother related to Croatian Neanderthals (F63); the Flores "Hobbit" found while searching for the route to Australia (F67).
+  - Manu/Adam and the Darwin quote card cut.
+- **Numbers:** 146 lines, 2,431 words, 0 hard fails (the only warning is the band's length floor, on purpose). The scratch
+  narration runs 17.2 min, with chapters at 0:00, 1:11, 5:06, 8:39 and 11:23.
+- **Sound** (`make_cues.py` → `audio-preview/preview-mix.mp3`, 17:53 with the music moments):
+  - 27 music cues, chosen by composer tags, with the bansuri motif three times;
+  - 16 effect cues on their spoken words;
+  - 15 ambience beds;
+  - 16 music moments, and silence before "Aur pita, Denisovan".
+  - Words keep 18.9 dB or more of margin over the music and effects.
+- **ChatGPT, fresh chat:** 7.2 again (`review/score-v5.md`). Its main structural note asks for the investigation structure
+  v5 already has, which confirms its overall score doesn't track this script. One fair point was applied: the Denisovan line
+  now says "kai logon mein… halke nishaan" (F6). The preview narration still has the older wording of that one line.
+
+## Still to do
+
+- The owner's listen of v5 with music, and their read (their reaction outranks the scores).
+- Thin spots, if the owner wants them strengthened: L86–L92 and L103–L107 (dense facts).
+- The Tibet pointer (L130) assumes Tibet goes out first. If this video goes first, point to Nanda Devi instead.
+- Packaging: thumbnail variants (plan, section 9) and the title test.

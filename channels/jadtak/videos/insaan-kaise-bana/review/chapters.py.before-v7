@@ -1,0 +1,27 @@
+"""Prints the YouTube chapter list for the description, timed from the edit's current timeline, so it stays right after the
+voice is re-recorded. Chapters are anchored on the start of a spoken line (matched by its opening words, not its number).
+Run after make_timeline.py: python chapters.py"""
+import json
+from pathlib import Path
+
+P = Path(__file__).resolve().parent
+CHAPTERS = [  # (opening words of the line, chapter title in Hindi); insaan v5 (25 Dec 2026)
+    ("Aapke sharir mein", "चार इंसान, एक बचा"),
+    ("1871 mein Charles Darwin", "पहला सबूत: एक झूठ"),
+    ("Jawab se pehle", "दूसरा सबूत: राख में क़दम"),
+    ("Bharat ki mitti khodne", "तीसरा सबूत: भारत की मिट्टी"),
+    ("Pehle yeh jaan lijiye", "चौथा सबूत: हमारा ख़ून"),
+    ("Toh ab aakhri sawaal", "फ़ैसला: बाक़ी इंसान कहाँ गए?"),
+]
+lines = json.loads((P / "script.json").read_text(encoding="utf-8"))["lines"]
+tl = json.loads((P.parents[1] / "remotion/public" / P.name / "timeline.json").read_text(encoding="utf-8"))
+start = {}
+for s in tl["shots"]:   # a shot can cover several lines (merged stills): every line inside it starts at the shot's start or later
+    start.setdefault(int(s["i"]), s["from"] / tl["fps"])
+held = json.loads((P / "voice/narration-held-lines.json").read_text(encoding="utf-8"))
+out = []
+for words, title in CHAPTERS:
+    n = next(k for k, l in enumerate(lines, 1) if l["text"].startswith(words))
+    t = 0 if not out else start.get(n, held[n - 1]["start"])
+    out.append(f"{int(t // 60)}:{int(t % 60):02d} {title}")
+print("\n".join(out))

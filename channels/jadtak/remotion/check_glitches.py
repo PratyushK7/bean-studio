@@ -26,6 +26,9 @@ for i in range(1, len(d1) - 1):
 for i in range(len(d1)):
     sh = next((s for s in shots if s[0] <= i + 1 < s[1]), None)
     if not sh or sh[3] in ("wipe",): continue                     # a wipe is meant to sweep
+    # a figure's number counts up over its frames 4 to 46 (Cinema's Count), changing every frame by design; after shaadi v5
+    # measured 84 to 94% of those changes inside the number, the count's frames are skipped (the digits sit in fixed cells)
+    if sh[3] == "figure" and sh[0] + 4 <= i + 1 <= sh[0] + 48: continue
     if sh[0] + OVERLAP + 2 < i + 1 < sh[1] - EXIT - 3 and d1[i] > max(8 * med, 4):
         found.append((i + 1, f"jump in L{sh[2]} {sh[3]}", round(float(d1[i]), 1)))
 seen = set(); out = []

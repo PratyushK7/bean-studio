@@ -1,0 +1,67 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- Jad Tak thumbnails for "इंसान कैसे बना? | जब धरती पर चार तरह के इंसान थे | पूरी कहानी": ChatGPT art (gpt/images/001..003) + code text.
+     The shaadi rules: the topic first and the same on all three ("इंसान" in the red box, "कैसे बना?" in white), then each
+     variant's own hook, biggest, in yellow; huge Khand words with a thick black outline; a strong grade with a warm glow.
+     ?v=1 A: four kinds of humans side by side at dusk (001): "हम अकेले नहीं थे!"
+     ?v=2 B: a Neanderthal looking at the viewer (002): "इसका DNA आपमें!" (about 2% in everyone outside Africa, ledger F5)
+     ?v=3 C: a chimpanzee and an upright ancestor turning apart (003): "बंदर से नहीं!" -->
+<style>
+@font-face { font-family: Khand; src: url(fonts/Khand-Bold.ttf); }
+html, body { margin: 0; width: 1280px; height: 720px; overflow: hidden; background: #000; }
+.f { position: absolute; inset: 0; overflow: hidden; }
+.bg { position: absolute; inset: 0; background-size: cover; background-position: center; }
+/* words: the fill sits on an outline layer (::before) so a gradient fill still gets a solid black edge */
+.t { position: absolute; font-family: Khand; line-height: .9; white-space: nowrap; filter: drop-shadow(8px 10px 0 rgba(0,0,0,.55)); }
+.t::before { content: attr(data-t); position: absolute; left: 0; top: 0; z-index: -1; color: #000; background: none;
+             -webkit-text-stroke: .13em #000; }
+.t span { background: var(--fill); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.yel { --fill: linear-gradient(#fffbd0 0%, #ffe600 40%, #ffb300 100%); }
+.wht { --fill: linear-gradient(#ffffff 0%, #ffffff 55%, #e2e2e2 100%); }
+.box { position: absolute; font-family: Khand; color: #fff; background: linear-gradient(#e3160f, #a80c07); line-height: 1;
+       padding: 10px 28px 2px; border: 6px solid #fff; border-radius: 10px; transform: rotate(-2deg);
+       box-shadow: 8px 10px 0 rgba(0,0,0,.6); }
+.ring { position: absolute; border: 12px solid #ffe600; border-radius: 50%;
+        box-shadow: 0 0 0 6px #000, inset 0 0 0 6px #000, 0 0 40px 10px rgba(255,200,0,.55); }
+.glow { position: absolute; inset: 0; mix-blend-mode: screen; }
+.vig { position: absolute; inset: 0; background: radial-gradient(ellipse 75% 70% at 62% 50%, transparent 55%, rgba(0,0,0,.55) 100%); }
+svg.arrow { position: absolute; overflow: visible; filter: drop-shadow(6px 8px 0 rgba(0,0,0,.6)); }
+</style></head><body>
+
+<div id="v1" class="f" hidden>
+  <div class="bg" style="background-image:url(gpt/images/001.png); background-size: 118%; background-position: 100% 40%;
+       filter: saturate(1.38) contrast(1.15) brightness(1.06)"></div>
+  <div class="glow" style="background: radial-gradient(circle at 74% 38%, rgba(255,150,40,.45), transparent 42%)"></div>
+  <div class="vig"></div>
+  <div class="bg" style="background: linear-gradient(90deg, rgba(8,4,2,.9) 0%, rgba(8,4,2,.66) 36%, transparent 55%)"></div>
+  <div class="box" style="left:36px; top:30px; font-size:96px">इंसान</div>
+  <div class="t wht" data-t="कैसे बना?" style="left:40px; top:170px; font-size:138px"><span>कैसे बना?</span></div>
+  <div class="t yel" data-t="हम अकेले" style="left:40px; top:322px; font-size:160px"><span>हम अकेले</span></div>
+  <div class="t yel" data-t="नहीं थे!" style="left:40px; top:506px; font-size:185px"><span>नहीं थे!</span></div>
+</div>
+
+<div id="v2" class="f" hidden>
+  <div class="bg" style="background-image:url(gpt/images/002.png); background-size: 128%; background-position: 96% 30%;
+       filter: saturate(1.38) contrast(1.15) brightness(1.06)"></div>
+  <div class="glow" style="background: radial-gradient(circle at 80% 36%, rgba(255,140,30,.4), transparent 34%)"></div>
+  <div class="vig"></div>
+  <div class="bg" style="background: linear-gradient(90deg, rgba(8,4,2,.9) 0%, rgba(8,4,2,.66) 36%, transparent 55%)"></div>
+  <div class="box" style="left:36px; top:30px; font-size:96px">इंसान</div>
+  <div class="t wht" data-t="कैसे बना?" style="left:40px; top:170px; font-size:138px"><span>कैसे बना?</span></div>
+  <div class="t yel" data-t="इसका DNA" style="left:40px; top:322px; font-size:160px"><span>इसका DNA</span></div>
+  <div class="t yel" data-t="आपमें!" style="left:40px; top:506px; font-size:205px"><span>आपमें!</span></div>
+</div>
+
+<div id="v3" class="f" hidden>
+  <div class="bg" style="background-image:url(gpt/images/003.png); background-size: 115%; background-position: 100% 45%;
+       filter: saturate(1.38) contrast(1.15) brightness(1.06)"></div>
+  <div class="glow" style="background: radial-gradient(circle at 78% 40%, rgba(255,170,50,.45), transparent 36%)"></div>
+  <div class="vig"></div>
+  <div class="bg" style="background: linear-gradient(90deg, rgba(8,4,2,.9) 0%, rgba(8,4,2,.66) 36%, transparent 55%)"></div>
+  <div class="box" style="left:36px; top:30px; font-size:96px">इंसान</div>
+  <div class="t wht" data-t="कैसे बना?" style="left:40px; top:170px; font-size:138px"><span>कैसे बना?</span></div>
+  <div class="t yel" data-t="बंदर से" style="left:40px; top:322px; font-size:170px"><span>बंदर से</span></div>
+  <div class="t yel" data-t="नहीं!" style="left:40px; top:506px; font-size:215px"><span>नहीं!</span></div>
+</div>
+<script>document.getElementById('v' + (new URLSearchParams(location.search).get('v') || 1)).hidden = false;</script>
+</body></html>

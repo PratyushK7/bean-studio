@@ -1,0 +1,534 @@
+[
+ {
+  "n": 1,
+  "type": "scene",
+  "name": "h01",
+  "prompt": "16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a wide panorama split by nature into four landscapes at dusk: a snowy European valley, a Siberian cave mouth, a tropical island forest and a dry African savanna, a small distant human figure standing in each, all looking toward the same setting sun, extreme wide shot",
+  "refs": []
+ },
+ {
+  "n": 2,
+  "type": "scene",
+  "name": "h03",
+  "prompt": "16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: close shot of the inside of a human wrist and forearm with visible veins, an out-of-focus model of a DNA double helix in soft light behind, warm skin tones",
+  "refs": []
+ },
+ {
+  "n": 3,
+  "type": "scene",
+  "name": "h04",
+  "prompt": "16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: an ancient fossilised human skull resting on dark cloth under a single warm lamp in a dark room, dust in the beam, close medium shot",
+  "refs": []
+ },
+ {
+  "n": 4,
+  "type": "scene",
+  "name": "h10",
+  "prompt": "16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: an adult chimpanzee sitting on a fallen log in a dappled African forest looking thoughtfully into the distance, medium shot",
+  "refs": []
+ },
+ {
+  "n": 5,
+  "type": "scene",
+  "name": "h11",
+  "prompt": "16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a dark fossilised ape-like skull half buried in wind-rippled Sahara desert sand in northern Chad, low sun, long shadows, close shot",
+  "refs": []
+ },
+ {
+  "n": 6,
+  "type": "scene",
+  "name": "h12",
+  "prompt": "16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a mother in a bright wrapped cloth holding a newborn baby at the door of a mud-walled hut in a dry Sahel village, cracked earth, hot white sky, seen from the side, medium shot",
+  "refs": []
+ },
+ {
+  "n": 7,
+  "type": "scene",
+  "name": "h13",
+  "prompt": "16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a Victorian study in the 1870s, a hand with a quill pen writing in a large open notebook on a desk, a globe, specimen jars and books, the writing blurred and unreadable, window light, close medium shot",
+  "refs": []
+ },
+ {
+  "n": 8,
+  "type": "scene",
+  "name": "h15",
+  "prompt": "16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a shallow gravel pit beside a hedged English country lane in Sussex in 1912, wooden sieves, spades and a wheelbarrow, grey summer light, wide shot",
+  "refs": []
+ },
+ {
+  "n": 9,
+  "type": "scene",
+  "name": "h19",
+  "prompt": "16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: an old map of the world spread on a museum table with a magnifying glass resting on Europe, the hands and sleeves of gentlemen in dark coats around it, no readable writing, close shot",
+  "refs": []
+ },
+ {
+  "n": 10,
+  "type": "scene",
+  "name": "h20",
+  "prompt": "16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a dynamite blast throwing up rock and white dust in a limestone quarry in the South African highveld in 1924, workers sheltering behind rocks in the foreground, wide shot",
+  "refs": []
+ },
+ {
+  "n": 11,
+  "type": "scene",
+  "name": "h21",
+  "prompt": "16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: two rough wooden crates full of rock lumps standing on the stone porch of a 1920s house in Johannesburg, a delivery cart in the street, afternoon light, medium shot",
+  "refs": []
+ },
+ {
+  "n": 12,
+  "type": "scene",
+  "name": "h23",
+  "prompt": "16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: close shot of a man's hands in rolled shirt sleeves holding a pale stone fossil shaped like the cast of a small brain with fine folds on its surface, lamplight",
+  "refs": []
+ },
+ {
+  "n": 13,
+  "type": "scene",
+  "name": "h24",
+  "prompt": "16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: extreme close shot of a sharpened steel knitting needle scraping hard grey rock from a small fossil face emerging from the stone, a man's fingers, a desk lamp, dust",
+  "refs": []
+ },
+ {
+  "n": 14,
+  "type": "scene",
+  "name": "h25",
+  "prompt": "16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a small Australopithecus child of about three or four, covered in short dark hair, ape-like face with round eyes and a short muzzle, walking upright on two legs through dry grass at the edge of a woodland, morning light, medium wide shot",
+  "refs": []
+ },
+ {
+  "n": 15,
+  "type": "scene",
+  "name": "h26",
+  "prompt": "16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a London gentlemen's club table with an open scientific journal, a cup of tea, and the hands of three elderly men in dark suits, the page blurred and unreadable, medium close shot",
+  "refs": []
+ },
+ {
+  "n": 16,
+  "type": "scene",
+  "name": "h27",
+  "prompt": "16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a small fossil child skull placed beside a chimpanzee skull on a dusty museum shelf, a hand pointing between them, close shot",
+  "refs": []
+ },
+ {
+  "n": 17,
+  "type": "scene",
+  "name": "h28",
+  "prompt": "16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a small fossil skull of a child left on top of a stack of papers in the corner of a dim university office, dust, a slant of afternoon light, medium shot",
+  "refs": []
+ },
+ {
+  "n": 18,
+  "type": "scene",
+  "name": "h29",
+  "prompt": "16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: three scientists in white coats in a 1953 laboratory seen from behind, one drilling a small sample from a brown bone fragment, glass bottles and a microscope, medium shot",
+  "refs": []
+ },
+ {
+  "n": 19,
+  "type": "scene",
+  "name": "h31",
+  "prompt": "16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: extreme close shot through a magnifying lens of a brown tooth with fine straight file scratches on its flat chewing surface",
+  "refs": []
+ },
+ {
+  "n": 20,
+  "type": "scene",
+  "name": "h32",
+  "prompt": "16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: close shot of a gloved hand holding a magnifying glass over the eye sockets of a small fossil child's skull on a black cloth, cool light",
+  "refs": []
+ },
+ {
+  "n": 21,
+  "type": "scene",
+  "name": "h33",
+  "prompt": "16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: an African crowned eagle perched on a high branch, crest raised, huge talons gripping the bark, fierce eyes, forest background, close medium shot",
+  "refs": []
+ },
+ {
+  "n": 22,
+  "type": "scene",
+  "name": "h34",
+  "prompt": "16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: an African crowned eagle in flight toward a nest of sticks on a rocky cliff above dry woodland, late afternoon, wide shot",
+  "refs": []
+ },
+ {
+  "n": 23,
+  "type": "scene",
+  "name": "h35",
+  "prompt": "16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: the dry African savanna at dusk with a lone acacia tree, a faint line of footprints in the dust leading toward the horizon, wide shot",
+  "refs": []
+ },
+ {
+  "n": 24,
+  "type": "scene",
+  "name": "h36",
+  "prompt": "16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a dry eroded gully in the badlands of Hadar, Ethiopia, under harsh midday sun, grey and tan slopes, heat haze, wide shot",
+  "refs": []
+ },
+ {
+  "n": 25,
+  "type": "scene",
+  "name": "h38",
+  "prompt": "16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a small brown fossil arm bone lying exposed on a dusty grey slope, pebbles around it, a shadow of a man in a hat falling across the ground, close shot",
+  "refs": []
+ },
+ {
+  "n": 26,
+  "type": "scene",
+  "name": "h39",
+  "prompt": "16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a 1970s field camp in the Ethiopian desert at night, canvas tents, a portable cassette tape recorder on a folding table beside a kerosene lamp, people's silhouettes laughing around a fire in the background, medium shot",
+  "refs": []
+ },
+ {
+  "n": 27,
+  "type": "scene",
+  "name": "h41",
+  "prompt": "16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a small upright-walking early human ancestor female, Australopithecus afarensis, about 1.1 metres tall, covered in short dark brown hair, ape-like face with a low forehead and a projecting jaw, long arms, walking on two legs, walking upright across a grassy plain among scattered trees, mid-stride, seen from the side, wide shot",
+  "refs": []
+ },
+ {
+  "n": 28,
+  "type": "scene",
+  "name": "h42",
+  "prompt": "16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a few field scientists in 1970s khaki walking back to a tented camp across the Tanzanian savanna at sunset, one mid-throw of a dry round ball of elephant dung toward another, playful, seen from a distance, wide shot",
+  "refs": []
+ },
+ {
+  "n": 29,
+  "type": "scene",
+  "name": "h43",
+  "prompt": "16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a man in khaki lying sprawled on a flat grey rock surface seen from behind, only his back, shoulder and hands visible, his face hidden, small animal hoof prints pressed into the stone just beyond his hands, evening light, close medium shot",
+  "refs": []
+ },
+ {
+  "n": 30,
+  "type": "scene",
+  "name": "h44",
+  "prompt": "16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: extreme close shot of a grey volcanic ash surface pitted with tiny raindrop marks and crossed by small bird and antelope prints, raking light",
+  "refs": []
+ },
+ {
+  "n": 31,
+  "type": "scene",
+  "name": "h45",
+  "prompt": "16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a long trail of ancient human-like footprints pressed into a flat grey volcanic stone surface at an excavation, measuring tapes and brushes beside them, raking evening light, wide shot",
+  "refs": []
+ },
+ {
+  "n": 32,
+  "type": "scene",
+  "name": "h46",
+  "prompt": "16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a few rough fist-sized stone cores and flakes lying on red earth in Kenya, a fossil hand bone beside them, close shot",
+  "refs": []
+ },
+ {
+  "n": 33,
+  "type": "scene",
+  "name": "h50",
+  "prompt": "16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: an excavation site below the ruins of a medieval stone town on a green hill in Dmanisi, Georgia, white tents and grid lines in the earth, wide shot",
+  "refs": []
+ },
+ {
+  "n": 34,
+  "type": "scene",
+  "name": "h51",
+  "prompt": "16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a fossil skull and jaw of an old individual with all but one tooth missing and the tooth sockets smoothed over, on a black cloth, close shot",
+  "refs": []
+ },
+ {
+  "n": 35,
+  "type": "scene",
+  "name": "h52",
+  "prompt": "16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a tall lean Homo erectus man with dark skin, a heavy brow ridge, a low sloping forehead, a wide nose, long legs, wearing nothing but a hide wrap at the waist, but old and thin with white stubble, sitting hunched against rocks in a cold windy valley, wrapped in a hide, medium shot",
+  "refs": []
+ },
+ {
+  "n": 36,
+  "type": "scene",
+  "name": "h53",
+  "prompt": "16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a tall lean Homo erectus man with dark skin, a heavy brow ridge, a low sloping forehead, a wide nose, long legs, wearing nothing but a hide wrap at the waist, young and strong, kneeling to hand pounded soft food on a flat stone to a thin old man of his group wrapped in a hide, cold grey light, medium close shot",
+  "refs": []
+ },
+ {
+  "n": 37,
+  "type": "scene",
+  "name": "h54",
+  "prompt": "16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a tall lean Homo erectus man with dark skin, a heavy brow ridge, a low sloping forehead, a wide nose, long legs, wearing nothing but a hide wrap at the waist, with a small group standing on a ridge looking down into a lush green river valley of the Indian subcontinent, monsoon clouds, extreme wide shot",
+  "refs": []
+ },
+ {
+  "n": 38,
+  "type": "scene",
+  "name": "h55",
+  "prompt": "16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a Victorian British geologist in a white sun helmet seen from behind digging with Tamil labourers in a laterite gravel bed beside a village field near Chennai in 1863, palm trees, wide shot",
+  "refs": []
+ },
+ {
+  "n": 39,
+  "type": "scene",
+  "name": "h57",
+  "prompt": "16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a tall lean Homo erectus man with dark skin, a heavy brow ridge, a low sloping forehead, a wide nose, long legs, wearing nothing but a hide wrap at the waist, sitting by a shallow river in South India striking a quartzite hand axe into shape with a round hammer stone, flakes on the ground, palm trees, medium shot",
+  "refs": []
+ },
+ {
+  "n": 40,
+  "type": "scene",
+  "name": "h58",
+  "prompt": "16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: an empty sandy riverbank of the Narmada at dusk, stones and pebbles scattered, footprints of cattle, wide shot",
+  "refs": []
+ },
+ {
+  "n": 41,
+  "type": "scene",
+  "name": "h59",
+  "prompt": "16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a brown fossil human skull cap lying on the surface of river silt among fossil animal bones on the bank of the Narmada, a geologist's hammer and notebook beside it, close shot",
+  "refs": []
+ },
+ {
+  "n": 42,
+  "type": "scene",
+  "name": "h60",
+  "prompt": "16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a brown fossil human skull cap on a simple stand in a quiet Indian museum case, soft light, close shot",
+  "refs": []
+ },
+ {
+  "n": 43,
+  "type": "scene",
+  "name": "h61",
+  "prompt": "16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: two hands holding steel callipers against a brown fossil human skull cap on a laboratory bench, close shot",
+  "refs": []
+ },
+ {
+  "n": 45,
+  "type": "scene",
+  "name": "h63",
+  "prompt": "16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a museum diorama of early modern humans by a lake in East Africa behind glass, visitors' reflections faint in the glass, medium shot",
+  "refs": []
+ },
+ {
+  "n": 46,
+  "type": "scene",
+  "name": "h64",
+  "prompt": "16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a Moroccan miner in 1961 work clothes holding a fossil skull just pulled from the wall of a cave in a barite mine, lamplight, another man in a jacket watching, medium shot",
+  "refs": []
+ },
+ {
+  "n": 48,
+  "type": "scene",
+  "name": "h66",
+  "prompt": "16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a colossal volcanic eruption seen from far away over a tropical island, a vast column of ash rising into the stratosphere, lightning in the cloud, the sea in the foreground, extreme wide shot",
+  "refs": []
+ },
+ {
+  "n": 49,
+  "type": "scene",
+  "name": "h68",
+  "prompt": "16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a landscape blanketed in grey volcanic ash, a dead tree, a pale sun, silence, wide shot",
+  "refs": []
+ },
+ {
+  "n": 50,
+  "type": "scene",
+  "name": "h69",
+  "prompt": "16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: no people, nobody in frame: an archaeological excavation wall in Andhra Pradesh showing a thick white volcanic ash layer between brown soil layers, small stone tools marked with plain tags above and below it, raking light, medium shot",
+  "refs": []
+ },
+ {
+  "n": 51,
+  "type": "scene",
+  "name": "h70",
+  "prompt": "16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a small band of early modern humans with dark skin, slim builds, short tightly curled hair, carrying spears, infants and bundles, meeting a group of stocky fur-clad Neanderthals at the edge of a pine forest at dusk, both groups wary, seen from a distance, wide shot",
+  "refs": []
+ },
+ {
+  "n": 52,
+  "type": "scene",
+  "name": "h72",
+  "prompt": "16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: two 19th-century labourers shovelling mud and loose bones out of a cave mouth and down a steep slope into the valley, medium shot",
+  "refs": []
+ },
+ {
+  "n": 53,
+  "type": "scene",
+  "name": "h74",
+  "prompt": "16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: an 1856 German newspaper folded on a wooden desk beside a candle and spectacles, the printing blurred and unreadable, close shot",
+  "refs": []
+ },
+ {
+  "n": 54,
+  "type": "scene",
+  "name": "h76",
+  "prompt": "16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: close shot of gloved hands in a modern clean-room ancient-DNA laboratory with white suits, face masks and hoods, blue-white light holding a small ancient bone fragment over a sterile tray with a tiny drill",
+  "refs": []
+ },
+ {
+  "n": 56,
+  "type": "scene",
+  "name": "h78",
+  "prompt": "16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: the mouth of Denisova Cave in a limestone cliff above a river valley in the Altai mountains of Siberia, birch trees, autumn, wide shot",
+  "refs": []
+ },
+ {
+  "n": 57,
+  "type": "scene",
+  "name": "h80",
+  "prompt": "16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a thirteen-year-old prehistoric girl in fur and hide clothing, long dark tangled hair, seen from behind or in profile in shadow, face not clearly visible, standing at a cave mouth looking out at a snowy Siberian valley, wide shot",
+  "refs": []
+ },
+ {
+  "n": 58,
+  "type": "scene",
+  "name": "h81",
+  "prompt": "16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: thousands of small grey bone fragments spilled from plastic sample bags onto a laboratory table, close shot",
+  "refs": []
+ },
+ {
+  "n": 59,
+  "type": "scene",
+  "name": "h82",
+  "prompt": "16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a young woman's hands in gloves sorting tiny bone fragments one by one into a numbered tray at a laboratory bench, a laptop glow, face out of frame, close shot",
+  "refs": []
+ },
+ {
+  "n": 60,
+  "type": "scene",
+  "name": "h83",
+  "prompt": "16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a thirteen-year-old prehistoric girl in fur and hide clothing, long dark tangled hair, seen from behind or in profile in shadow, face not clearly visible, sitting between a stocky fur-clad woman and a tall man by a fire in a cave, all three seen from behind, warm firelight, medium shot",
+  "refs": []
+ },
+ {
+  "n": 61,
+  "type": "scene",
+  "name": "h84",
+  "prompt": "16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a vast view across Eurasian mountains from snowy peaks to distant blue ranges, a single river winding toward the horizon, extreme wide shot",
+  "refs": []
+ },
+ {
+  "n": 62,
+  "type": "scene",
+  "name": "h86",
+  "prompt": "16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a Sherpa climber with a load on a snowy Himalayan ridge seen from behind, prayer flags, deep blue sky, wide shot",
+  "refs": []
+ },
+ {
+  "n": 63,
+  "type": "scene",
+  "name": "h88",
+  "prompt": "16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: the wide mouth of the Liang Bua limestone cave in a green tropical valley on the island of Flores, Indonesia, excavators' ladders inside, wide shot",
+  "refs": []
+ },
+ {
+  "n": 64,
+  "type": "scene",
+  "name": "h89",
+  "prompt": "16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: an empty rock shelter in an ice age valley with a cold ring of hearth stones and scattered stone tools, snow falling, wide shot",
+  "refs": []
+ },
+ {
+  "n": 65,
+  "type": "scene",
+  "name": "h90",
+  "prompt": "16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a stocky Neanderthal man with a heavy brow ridge, a large broad nose, a long low skull, a thick reddish-brown beard, wearing fur hides, standing alone on a snowy ridge seen from behind, looking at distant smoke of another camp, wide shot",
+  "refs": []
+ },
+ {
+  "n": 66,
+  "type": "scene",
+  "name": "h91",
+  "prompt": "16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: close shot of a chimpanzee's hand and a human hand reaching toward each other, almost touching, soft forest light",
+  "refs": []
+ },
+ {
+  "n": 67,
+  "type": "scene",
+  "name": "h93",
+  "prompt": "16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a single thread of hearth smoke rising from a small camp in a wide empty valley at dusk, extreme wide shot",
+  "refs": []
+ },
+ {
+  "n": 68,
+  "type": "scene",
+  "name": "h95",
+  "prompt": "16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a dark fossilised ape-like skull half buried in wind-rippled Sahara desert sand at dawn, the first light touching it, close shot",
+  "refs": []
+ },
+ {
+  "n": 69,
+  "type": "scene",
+  "name": "h96",
+  "prompt": "16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a child running freely across a sunlit green field toward the horizon at golden hour, seen from behind, wide shot",
+  "refs": []
+ },
+ {
+  "n": 70,
+  "type": "scene",
+  "name": "h97",
+  "prompt": "16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a row of fossil human skulls of different shapes and sizes on a long dark shelf, from small ape-like to modern, soft museum light, medium shot",
+  "refs": []
+ },
+ {
+  "n": 71,
+  "type": "scene",
+  "name": "h98",
+  "prompt": "16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: the Potala Palace, a vast white and red fortress-palace on a rocky hill above the Lhasa valley, at dusk under a cold sky, extreme wide shot",
+  "refs": []
+ },
+ {
+  "n": 72,
+  "type": "scene",
+  "name": "h99",
+  "prompt": "16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a small fossil child's skull with round eye sockets on a stand in a quiet university museum case in Johannesburg, soft light, close shot",
+  "refs": []
+ },
+ {
+  "n": 73,
+  "type": "scene",
+  "name": "h100",
+  "prompt": "16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a thirteen-year-old prehistoric girl in fur and hide clothing, long dark tangled hair, seen from behind or in profile in shadow, face not clearly visible, sitting alone by a small fire deep in a cave, seen from behind, warm firelight on the rock walls, medium shot",
+  "refs": []
+ },
+ {
+  "n": 74,
+  "type": "scene",
+  "name": "h101",
+  "prompt": "16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a museum table with a plaster bust of a big-skulled, ape-jawed 'dawn man' reconstruction beside the small partial skeleton cast of a tiny upright hominin, the two in sharp contrast, soft museum light, medium shot",
+  "refs": []
+ },
+ {
+  "n": 75,
+  "type": "scene",
+  "name": "h102",
+  "prompt": "16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a tiny grey bone fragment about two centimetres long resting on a gloved fingertip under a bright laboratory lamp, face out of frame, extreme close shot",
+  "refs": []
+ },
+ {
+  "n": 76,
+  "type": "scene",
+  "name": "h103",
+  "prompt": "16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a tiny grey bone fragment inside a small labelled glass vial standing alone on a dark laboratory shelf, a single soft light, close shot",
+  "refs": []
+ },
+ {
+  "n": 77,
+  "type": "scene",
+  "name": "h104",
+  "prompt": "16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: no people: a high eroded riverbank in central India showing a thin pale grey band of ancient volcanic ash running between thick brown earth layers, soft morning light, medium shot",
+  "refs": []
+ },
+ {
+  "n": 78,
+  "type": "scene",
+  "name": "h105",
+  "prompt": "16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a plain round gold medal in an open dark velvet case beside stacked laboratory notebooks and DNA sequencing printouts with unreadable marks, cool light, close shot",
+  "refs": []
+ },
+ {
+  "n": 79,
+  "type": "scene",
+  "name": "h106",
+  "prompt": "16:9 cinematic realistic still for a Hindi science and history documentary. Style: realistic film still, 35mm lens, natural light, shallow depth of field, soft film grain, colour grade of warm ochre earth, dry savanna gold, volcanic ash grey and deep shadow, with cool blue-green for laboratory and museum scenes. Dignified documentary mood. No text, no letters, no readable writing, no logos, no watermark, no borders, no halo, no glowing effects, no gore, no blood, no visible wounds. Scene: a brown fossil human skull cap resting on foam in an open wooden museum storage drawer, dim cool light, a plain tag with no readable writing, close shot",
+  "refs": []
+ }
+]

@@ -1,0 +1,1618 @@
+{
+ "fps": 30,
+ "total": 33769,
+ "shots": [
+  {
+   "i": 1,
+   "from": 0,
+   "dur": 231,
+   "kind": "still",
+   "text": "Aapke sharir mein ek aise insaan ka DNA hai, jo chaalis hazaar saal pehle is dharti se mit chuka hai.",
+   "chapter": {
+    "n": 0,
+    "title": "Chaar insaan, ek bacha"
+   },
+   "type": "still",
+   "props": {
+    "src": "frames__h03",
+    "dir": 1
+   },
+   "bg": "frames__h03",
+   "overlays": [
+    {
+     "f": 101,
+     "dur": 78,
+     "kind": "pop",
+     "text": "40,000",
+     "sub": "saal pehle"
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "from": 231,
+   "dur": 281,
+   "kind": "still",
+   "text": "Aur woh akela nahi tha.",
+   "type": "still",
+   "props": {
+    "src": "frames__h01",
+    "dir": 2
+   },
+   "bg": "frames__h01",
+   "overlays": [
+    {
+     "f": 282,
+     "dur": 78,
+     "kind": "pop",
+     "text": "60,000",
+     "sub": "saal pehle"
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "from": 512,
+   "dur": 368,
+   "kind": "motion",
+   "text": "Europe ki thand mein Neanderthal, Siberia ki gufaon mein Denisovan, Indonesia ke ek dweep par ek metre ke chhote insaan, aur Africa se nikal kar phailte hue hum.",
+   "type": "fourHumans",
+   "props": {
+    "part": 1
+   },
+   "bg": "frames__h01"
+  },
+  {
+   "i": 5,
+   "from": 880,
+   "dur": 170,
+   "kind": "motion",
+   "text": "Aaj inmein se sirf ek bacha hai: hum.",
+   "type": "fourHumans",
+   "props": {
+    "part": 2
+   },
+   "bg": "frames__h01"
+  },
+  {
+   "i": 6,
+   "from": 1050,
+   "dur": 285,
+   "kind": "still",
+   "text": "Baaki teen kahan gaye?",
+   "type": "still",
+   "props": {
+    "src": "frames__h04",
+    "dir": 2
+   },
+   "bg": "frames__h04"
+  },
+  {
+   "i": 8,
+   "from": 1334,
+   "dur": 304,
+   "kind": "motion",
+   "text": "Ek nakli khopdi, ek bachche ki khopdi par shikaari ke panjon ke nishaan, jwalamukhi ki raakh mein dabe kadam, aur Bharat ki mitti mein chhupa ek raaz.",
+   "type": "clues",
+   "props": {},
+   "bg": "frames__h04"
+  },
+  {
+   "i": 9,
+   "from": 1638,
+   "dur": 328,
+   "kind": "still",
+   "text": "Aur Siberia ki ek gufa se nikli bas do centimetre ki ek haddi, jisne ek aisi ladki ki kahani kholi, jiske maa aur pita do alag tarah ke insaan the.",
+   "type": "still",
+   "props": {
+    "src": "frames__h102",
+    "dir": 1
+   },
+   "bg": "frames__h102"
+  },
+  {
+   "i": 10,
+   "from": 1966,
+   "dur": 262,
+   "kind": "still",
+   "text": "Yeh kahani ek gumshudgi ki tafteesh hai, aur iska aakhri saboot aapke apne andar hai.",
+   "type": "still",
+   "props": {
+    "src": "frames__h97",
+    "dir": 2
+   },
+   "bg": "frames__h97"
+  },
+  {
+   "i": 11,
+   "from": 2228,
+   "dur": 392,
+   "kind": "still",
+   "text": "1871 mein Charles Darwin ne ek andaaza lagaya: insaan ki jad shayad Africa mein hai.",
+   "chapter": {
+    "n": 1,
+    "title": "Pehla saboot: ek jhooth"
+   },
+   "type": "still",
+   "props": {
+    "src": "frames__h13",
+    "dir": 3
+   },
+   "bg": "frames__h13"
+  },
+  {
+   "i": 13,
+   "from": 2620,
+   "dur": 281,
+   "kind": "still",
+   "text": "Aur Europe ke bade scientists ko yeh baat jamti bhi nahi thi; unke hisaab se insaan ki shuruaat Europe ya Asia mein hui thi.",
+   "type": "still",
+   "props": {
+    "src": "frames__h19",
+    "dir": 1
+   },
+   "bg": "frames__h19"
+  },
+  {
+   "i": 14,
+   "from": 2900,
+   "dur": 373,
+   "kind": "still",
+   "text": "Phir 1912 mein England ke Piltdown mein, bajri ki ek khadaan se, Charles Dawson naam ke ek shauqiya khoji ne woh cheez pesh ki, jiska sabko intezaar tha.",
+   "type": "still",
+   "props": {
+    "src": "frames__h15",
+    "dir": 2
+   },
+   "bg": "frames__h15"
+  },
+  {
+   "i": 15,
+   "from": 3274,
+   "dur": 362,
+   "kind": "motion",
+   "text": "Ek khopdi, jiska dimaag insaan jaisa bada tha aur jabda bandar jaisa: theek waisa, jaisa experts sochte the, ki insaan mein sabse pehle dimaag bada hua hoga.",
+   "type": "piltdown",
+   "props": {
+    "part": "together"
+   },
+   "bg": "frames__h15"
+  },
+  {
+   "i": 16,
+   "from": 3635,
+   "dur": 271,
+   "kind": "card",
+   "text": "British Museum ne use naam diya, insaan ki subah ka aadmi, aur England ko mil gaya duniya ka sabse puraana insaan.",
+   "type": "label",
+   "props": {
+    "kicker": "Piltdown, 1912",
+    "text": "Insaan ki subah ka aadmi",
+    "sub": "England ka sabse puraana insaan?"
+   },
+   "bg": "frames__h15"
+  },
+  {
+   "i": 17,
+   "from": 3906,
+   "dur": 261,
+   "kind": "still",
+   "text": "Baarah saal baad, South Africa ke Taung mein ek choona-patthar ki khadaan mein dynamite phata, aur malbe mein kuch ajeeb haddiyaan niklin.",
+   "type": "still",
+   "props": {
+    "src": "frames__h20",
+    "dir": 1
+   },
+   "bg": "frames__h20",
+   "overlays": [
+    {
+     "f": 3918,
+     "dur": 105,
+     "kind": "label",
+     "text": "Taung, Dakshin Africa · 1924"
+    }
+   ]
+  },
+  {
+   "i": 18,
+   "from": 4167,
+   "dur": 310,
+   "kind": "still",
+   "text": "Unke bakse Johannesburg ke anatomy professor Raymond Dart ke ghar pahunche, theek us din, jab ghar par ek shaadi thi aur Dart uske liye taiyaar ho rahe the.",
+   "type": "still",
+   "props": {
+    "src": "frames__h21",
+    "dir": 2
+   },
+   "bg": "frames__h21"
+  },
+  {
+   "i": 19,
+   "from": 4478,
+   "dur": 231,
+   "kind": "still",
+   "text": "Taiyaar hote-hote hi unhone ek baksa khola.",
+   "type": "still",
+   "props": {
+    "src": "frames__h23",
+    "dir": 3
+   },
+   "bg": "frames__h23"
+  },
+  {
+   "i": 21,
+   "from": 4709,
+   "dur": 281,
+   "kind": "still",
+   "text": "Saath wale patthar mein usi dimaag ka chehra chhupa tha.",
+   "type": "still",
+   "props": {
+    "src": "frames__h24",
+    "dir": 1
+   },
+   "bg": "frames__h24"
+  },
+  {
+   "i": 23,
+   "from": 4990,
+   "dur": 302,
+   "kind": "card",
+   "text": "23 December 1924 ko patthar ke beech se ek bachche ka chehra unki taraf dekh raha tha.",
+   "type": "date",
+   "props": {
+    "big": "23 December 1924",
+    "sub": "Patthar se nikla ek bachche ka chehra"
+   },
+   "bg": "frames__h24"
+  },
+  {
+   "i": 24,
+   "from": 5292,
+   "dur": 293,
+   "kind": "still",
+   "text": "Teen-chaar saal ka bachcha.",
+   "type": "still",
+   "props": {
+    "src": "frames__h25",
+    "dir": 0
+   },
+   "bg": "frames__h25"
+  },
+  {
+   "i": 26,
+   "from": 5585,
+   "dur": 212,
+   "kind": "still",
+   "text": "Yaani pehle bada dimaag nahi, pehle seedhi chaal.",
+   "type": "still",
+   "props": {
+    "src": "frames__h27",
+    "dir": 2
+   },
+   "bg": "frames__h27"
+  },
+  {
+   "i": 28,
+   "from": 5797,
+   "dur": 178,
+   "kind": "card",
+   "text": "Dart ne Nature patrika mein elaan kiya ki yeh insaan ke purvajon ki ek nayi jaati hai.",
+   "type": "define",
+   "props": {
+    "head": "Dart ka naam, 1925",
+    "word": "Australopithecus",
+    "meaning": "Dakshini vanar"
+   },
+   "bg": "frames__h27"
+  },
+  {
+   "i": 29,
+   "from": 5975,
+   "dur": 284,
+   "kind": "still",
+   "text": "Agle hi ank mein London ke bade experts ne ise bandar ka bachcha keh kar thukra diya; unmein se teen wahi the, jo Piltdown ke peeche khade the.",
+   "type": "still",
+   "props": {
+    "src": "frames__h26",
+    "dir": 1
+   },
+   "bg": "frames__h26"
+  },
+  {
+   "i": 30,
+   "from": 6259,
+   "dur": 336,
+   "kind": "still",
+   "text": "Chhota dimaag, seedhi chaal, aur woh bhi Africa se: yeh unki tasveer mein fit hi nahi hota tha.",
+   "type": "still",
+   "props": {
+    "src": "frames__h28",
+    "dir": 2
+   },
+   "bg": "frames__h28"
+  },
+  {
+   "i": 32,
+   "from": 6594,
+   "dur": 252,
+   "kind": "still",
+   "text": "Phir 1953 mein Piltdown par ek naya test chala, jo batata hai ki koi haddi kitne samay zameen mein dabi rahi.",
+   "type": "still",
+   "props": {
+    "src": "frames__h29",
+    "dir": 0
+   },
+   "bg": "frames__h29"
+  },
+  {
+   "i": 33,
+   "from": 6846,
+   "dur": 304,
+   "kind": "motion",
+   "text": "Sach saamne aa gaya: khopdi madhyakaal ke ek insaan ki thi, jabda paanch sau saal puraane orangutan ka, aur daant chimpanzee ke.",
+   "type": "piltdown",
+   "props": {
+    "part": "apart"
+   },
+   "bg": "frames__h29"
+  },
+  {
+   "i": 34,
+   "from": 7150,
+   "dur": 380,
+   "kind": "card",
+   "text": "Daant reti se ghise gaye the, haddiyaan kemikal se rangi gayi thin. Chaalis saal tak duniya ek jaali khopdi ko apna purvaj maanti rahi.",
+   "type": "stamp",
+   "props": {
+    "kicker": "Piltdown, 1953",
+    "text": "Jaali"
+   },
+   "bg": "frames__h29"
+  },
+  {
+   "i": 35,
+   "from": 7530,
+   "dur": 255,
+   "kind": "still",
+   "text": "Yeh jaal bunne wala khud Charles Dawson tha; yeh baat 2016 ki ek badi jaanch ne pakki ki.",
+   "type": "still",
+   "props": {
+    "src": "frames__h31",
+    "dir": 3
+   },
+   "bg": "frames__h31"
+  },
+  {
+   "i": 36,
+   "from": 7784,
+   "dur": 129,
+   "kind": "still",
+   "text": "Lekin Taung ke bachche ka asli raaz abhi baaki tha.",
+   "type": "still",
+   "props": {
+    "src": "frames__h32",
+    "dir": 0
+   },
+   "bg": "frames__h32"
+  },
+  {
+   "i": 37,
+   "from": 7913,
+   "dur": 351,
+   "kind": "still",
+   "text": "2006 mein ek scientist ne uski aankhon ke gaddhon mein wahi nishaan dekhe, jo aaj Africa ke bade baaz apne shikaar ki khopdi par panjon se chhodte hain.",
+   "type": "still",
+   "props": {
+    "src": "frames__h33",
+    "dir": 1
+   },
+   "bg": "frames__h33"
+  },
+  {
+   "i": 38,
+   "from": 8264,
+   "dur": 349,
+   "kind": "still",
+   "text": "Yaani andaaza hai ki kareeb chhabbees lakh saal pehle ek bada shikaari parinda us bachche ko utha le gaya tha.",
+   "type": "still",
+   "props": {
+    "src": "frames__h34",
+    "dir": 2
+   },
+   "bg": "frames__h34"
+  },
+  {
+   "i": 39,
+   "from": 8612,
+   "dur": 269,
+   "kind": "still",
+   "text": "Woh chhoti si khopdi aaj bhi Johannesburg ki university mein rakhi hai, aur panjon ke woh nishaan aaj bhi dikhte hain.",
+   "type": "still",
+   "props": {
+    "src": "frames__h99",
+    "dir": 3
+   },
+   "bg": "frames__h99"
+  },
+  {
+   "i": 40,
+   "from": 8881,
+   "dur": 458,
+   "kind": "still",
+   "text": "Pehla saboot yeh bata gaya ki insaan ki jad Africa mein thi, aur sabse bade experts bhi galat ho sakte the.",
+   "type": "still",
+   "props": {
+    "src": "frames__h35",
+    "dir": 0
+   },
+   "bg": "frames__h35"
+  },
+  {
+   "i": 42,
+   "from": 9339,
+   "dur": 194,
+   "kind": "still",
+   "text": "Jawab se pehle ek galatfahmi door kar lete hain: insaan bandar se nahi bana.",
+   "chapter": {
+    "n": 2,
+    "title": "Doosra saboot: raakh mein kadam"
+   },
+   "type": "still",
+   "props": {
+    "src": "frames__h10",
+    "dir": 2
+   },
+   "bg": "frames__h10"
+  },
+  {
+   "i": 43,
+   "from": 9533,
+   "dur": 376,
+   "kind": "motion",
+   "text": "Chimpanzee hamara purvaj nahi, chachera bhai hai: hum dono ke purvaj kabhi ek the, aur andaaza hai ki kareeb saath-sattar lakh saal pehle hamare raaste alag hue.",
+   "type": "treeSplit",
+   "props": {},
+   "bg": "frames__h10"
+  },
+  {
+   "i": 44,
+   "from": 9910,
+   "dur": 269,
+   "kind": "still",
+   "text": "Us daur ki ek khopdi Chad mein mili hai, aur wahan ki bhasha mein use naam diya gaya Toumaï, yaani \"jeene ki ummeed\".",
+   "type": "still",
+   "props": {
+    "src": "frames__h11",
+    "dir": 0
+   },
+   "bg": "frames__h11",
+   "overlays": [
+    {
+     "f": 9922,
+     "dur": 105,
+     "kind": "label",
+     "text": "Chad, Africa"
+    }
+   ]
+  },
+  {
+   "i": 45,
+   "from": 10179,
+   "dur": 280,
+   "kind": "still",
+   "text": "Yeh naam un bachchon ko diya jaata hai, jo sookhe se theek pehle paida hote hain, jab unke bachne ki ummeed sabse kam hoti hai.",
+   "type": "still",
+   "props": {
+    "src": "frames__h12",
+    "dir": 1
+   },
+   "bg": "frames__h12"
+  },
+  {
+   "i": 46,
+   "from": 10459,
+   "dur": 361,
+   "kind": "still",
+   "text": "Ab chaliye November 1974, Ethiopia ki ek tapti ghaati mein.",
+   "type": "still",
+   "props": {
+    "src": "frames__h36",
+    "dir": 2
+   },
+   "bg": "frames__h36",
+   "overlays": [
+    {
+     "f": 10471,
+     "dur": 105,
+     "kind": "label",
+     "text": "Hadar, Ethiopia · 1974"
+    }
+   ]
+  },
+  {
+   "i": 48,
+   "from": 10820,
+   "dur": 339,
+   "kind": "still",
+   "text": "Lautte waqt dhalaan par haath ki ek chhoti si haddi dikhi.",
+   "type": "still",
+   "props": {
+    "src": "frames__h38",
+    "dir": 0
+   },
+   "bg": "frames__h38"
+  },
+  {
+   "i": 51,
+   "from": 11158,
+   "dur": 145,
+   "kind": "motion",
+   "text": "Ek hi kankaal ka chaalis pratishat, battees lakh saal baad.",
+   "type": "lucy40",
+   "props": {},
+   "bg": "frames__h38"
+  },
+  {
+   "i": 52,
+   "from": 11303,
+   "dur": 277,
+   "kind": "still",
+   "text": "Us raat camp mein Beatles ka gaana \"Lucy in the Sky with Diamonds\" baar-baar bajta raha, aur us kankaal ka naam pad gaya: Lucy.",
+   "type": "still",
+   "props": {
+    "src": "frames__h39",
+    "dir": 0
+   },
+   "bg": "frames__h39"
+  },
+  {
+   "i": 53,
+   "from": 11580,
+   "dur": 244,
+   "kind": "still",
+   "text": "Lucy ka dimaag chimpanzee jitna tha, lekin uski kamar aur jaangh batati thin ki woh do pairon par seedhi chalti thi.",
+   "type": "still",
+   "props": {
+    "src": "frames__h41",
+    "dir": 1
+   },
+   "bg": "frames__h41"
+  },
+  {
+   "i": 54,
+   "from": 11825,
+   "dur": 312,
+   "kind": "still",
+   "text": "Phir 1976 mein Tanzania ke Laetoli mein, ek saathi ke phenke haathi ki leed ke gole se bachne ke liye, scientist Andrew Hill zameen par gire.",
+   "type": "still",
+   "props": {
+    "src": "frames__h42",
+    "dir": 2
+   },
+   "bg": "frames__h42",
+   "overlays": [
+    {
+     "f": 11837,
+     "dur": 105,
+     "kind": "label",
+     "text": "Laetoli, Tanzania · 1976"
+    }
+   ]
+  },
+  {
+   "i": 55,
+   "from": 12137,
+   "dur": 239,
+   "kind": "still",
+   "text": "Unka chehra chattan se bas kuch inch door tha, aur us chattan mein jaanwaron ke paon ke nishaan the.",
+   "type": "still",
+   "props": {
+    "src": "frames__h43",
+    "dir": 3
+   },
+   "bg": "frames__h43"
+  },
+  {
+   "i": 56,
+   "from": 12375,
+   "dur": 239,
+   "kind": "still",
+   "text": "Woh chattan jwalamukhi ki raakh thi, jis par halki baarish padi thi; usmein baarish ki boondon ke nishaan tak aaj bhi hain.",
+   "type": "still",
+   "props": {
+    "src": "frames__h44",
+    "dir": 0
+   },
+   "bg": "frames__h44"
+  },
+  {
+   "i": 57,
+   "from": 12615,
+   "dur": 286,
+   "kind": "motion",
+   "text": "Aur 1978 tak usi raakh mein ek aur cheez mili: chaubees metre tak chalte hue, insaan jaise kadmon ke nishaan.",
+   "type": "footprints",
+   "props": {},
+   "bg": "frames__h44"
+  },
+  {
+   "i": 58,
+   "from": 12901,
+   "dur": 354,
+   "kind": "still",
+   "text": "Saintees lakh saal pehle kuch jeev geeli raakh par do pairon par chal kar guzre the, aur unke kadam aaj tak waise ke waise hain.",
+   "type": "still",
+   "props": {
+    "src": "frames__h45",
+    "dir": 2
+   },
+   "bg": "frames__h45",
+   "overlays": [
+    {
+     "f": 12897,
+     "dur": 78,
+     "kind": "pop",
+     "text": "37 lakh",
+     "sub": "saal purane kadam"
+    }
+   ]
+  },
+  {
+   "i": 59,
+   "from": 13255,
+   "dur": 218,
+   "kind": "still",
+   "text": "Toh doosre saboot ne jawab de diya, aur yeh Piltdown wale experts ki soch ka bilkul ulta tha.",
+   "type": "still",
+   "props": {
+    "src": "frames__h101",
+    "dir": 3
+   },
+   "bg": "frames__h101"
+  },
+  {
+   "i": 60,
+   "from": 13473,
+   "dur": 284,
+   "kind": "card",
+   "text": "Insaan pehle pairon se bana, dimaag se nahi: seedha chalna lakhon saal pehle aaya, aur bada dimaag bahut baad mein.",
+   "type": "flow",
+   "props": {
+    "items": [
+     "Do pairon par chalna",
+     "Haath aur auzaar",
+     "Bada dimaag"
+    ]
+   },
+   "bg": "frames__h101"
+  },
+  {
+   "i": 61,
+   "from": 13757,
+   "dur": 257,
+   "kind": "still",
+   "text": "Pair zameen par aaye toh haath khaali hue, aur Kenya mein taintees lakh saal puraane patthar ke auzaar mile hain.",
+   "type": "still",
+   "props": {
+    "src": "frames__h46",
+    "dir": 1
+   },
+   "bg": "frames__h46"
+  },
+  {
+   "i": 62,
+   "from": 14014,
+   "dur": 368,
+   "kind": "motion",
+   "text": "Phir aaya Homo erectus, seedha khada insaan, jiska sharir lagbhag hamare jaisa tha. Ab tak ke saboot kehte hain ki Africa chhodne wala pehla insaan yahi tha.",
+   "type": "route",
+   "props": {
+    "part": "erectus"
+   },
+   "bg": "frames__h46"
+  },
+  {
+   "i": 63,
+   "from": 14382,
+   "dur": 238,
+   "kind": "still",
+   "text": "Georgia ke Dmanisi mein iske atthaarah lakh saal puraane fossil mile, aur wahan ki ek khopdi ne sabko chaunka diya.",
+   "type": "still",
+   "props": {
+    "src": "frames__h50",
+    "dir": 3
+   },
+   "bg": "frames__h50",
+   "overlays": [
+    {
+     "f": 14394,
+     "dur": 105,
+     "kind": "label",
+     "text": "Dmanisi, Georgia"
+    }
+   ]
+  },
+  {
+   "i": 64,
+   "from": 14620,
+   "dur": 263,
+   "kind": "still",
+   "text": "Woh ek boodhe ki khopdi thi, jiske munh mein bas ek daant bacha tha, aur baaki daanton ke gaddhe haddi se bhar chuke the.",
+   "type": "still",
+   "props": {
+    "src": "frames__h51",
+    "dir": 0
+   },
+   "bg": "frames__h51"
+  },
+  {
+   "i": 65,
+   "from": 14883,
+   "dur": 224,
+   "kind": "still",
+   "text": "Yaani daant girne ke baad bhi woh saalon tak jiya.",
+   "type": "still",
+   "props": {
+    "src": "frames__h52",
+    "dir": 1
+   },
+   "bg": "frames__h52"
+  },
+  {
+   "i": 67,
+   "from": 15106,
+   "dur": 421,
+   "kind": "still",
+   "text": "Scientists ka andaaza hai ki uske apne log use khaana dete rahe.",
+   "type": "still",
+   "props": {
+    "src": "frames__h53",
+    "dir": 3
+   },
+   "bg": "frames__h53"
+  },
+  {
+   "i": 69,
+   "from": 15527,
+   "dur": 349,
+   "kind": "still",
+   "text": "Inhi insaanon ke kadam aage Bharat tak pahunche.",
+   "type": "still",
+   "props": {
+    "src": "frames__h54",
+    "dir": 1
+   },
+   "bg": "frames__h54"
+  },
+  {
+   "i": 71,
+   "from": 15877,
+   "dur": 344,
+   "kind": "card",
+   "text": "Bharat ki mitti khodne se pehle bas ek baat: Jad Tak par hum har kahani ko uski jad tak le jaate hain, toh agar yeh tafteesh achhi lag rahi hai, channel subscribe kar lijiye.",
+   "chapter": {
+    "n": 3,
+    "title": "Teesra saboot: Bharat ki mitti"
+   },
+   "type": "title",
+   "props": {
+    "kicker": "Jad Tak",
+    "title": "Subscribe kijiye",
+    "sub": "Har kahani, uski jad tak"
+   },
+   "bg": "frames__h54"
+  },
+  {
+   "i": 72,
+   "from": 16221,
+   "dur": 349,
+   "kind": "still",
+   "text": "Saal 1863, Madras ke paas Attirampakkam gaanv.",
+   "type": "still",
+   "props": {
+    "src": "frames__h55",
+    "dir": 0
+   },
+   "bg": "frames__h55",
+   "overlays": [
+    {
+     "f": 16233,
+     "dur": 105,
+     "kind": "label",
+     "text": "Attirampakkam, Tamil Nadu · 1863"
+    }
+   ]
+  },
+  {
+   "i": 74,
+   "from": 16570,
+   "dur": 306,
+   "kind": "card",
+   "text": "Dedh sau saal tak koi nahi bata paaya ki yeh kitni puraani hain. Phir 2011 mein Shanti Pappu ki team ne naapa: kareeb pandrah lakh saal.",
+   "type": "figure",
+   "props": {
+    "num": 15,
+    "unit": "lakh saal",
+    "sub": "Chennai ke paas, patthar ki kulhaadiyaan"
+   },
+   "bg": "frames__h55"
+  },
+  {
+   "i": 75,
+   "from": 16876,
+   "dur": 238,
+   "kind": "still",
+   "text": "Yaani pandrah lakh saal pehle hamare Tamil Nadu ki zameen par baith kar koi patthar ki kulhaadiyaan bana raha tha.",
+   "type": "still",
+   "props": {
+    "src": "frames__h57",
+    "dir": 3
+   },
+   "bg": "frames__h57"
+  },
+  {
+   "i": 76,
+   "from": 17114,
+   "dur": 324,
+   "kind": "still",
+   "text": "Lekin kaun?",
+   "type": "still",
+   "props": {
+    "src": "frames__h58",
+    "dir": 0
+   },
+   "bg": "frames__h58"
+  },
+  {
+   "i": 79,
+   "from": 17437,
+   "dur": 348,
+   "kind": "card",
+   "text": "Phir aaya 5 December 1982. Geological Survey of India ke Arun Sonakia Narmada ke kinaare, Hathnora gaanv ke paas, survey kar rahe the.",
+   "type": "date",
+   "props": {
+    "big": "5 December 1982",
+    "sub": "Hathnora, Narmada ka kinaara"
+   },
+   "bg": "frames__h58"
+  },
+  {
+   "i": 80,
+   "from": 17785,
+   "dur": 277,
+   "kind": "still",
+   "text": "Nadi ki mitti par, ghode aur ek vilupt haathi ke fossils ke beech, unhe ek khopdi ka ooper wala hissa pada mila.",
+   "type": "still",
+   "props": {
+    "src": "frames__h59",
+    "dir": 0
+   },
+   "bg": "frames__h59"
+  },
+  {
+   "i": 81,
+   "from": 18062,
+   "dur": 273,
+   "kind": "still",
+   "text": "Bharat mein mili sabse puraani insaani khopdi.",
+   "type": "still",
+   "props": {
+    "src": "frames__h60",
+    "dir": 1
+   },
+   "bg": "frames__h60",
+   "overlays": [
+    {
+     "f": 18198,
+     "dur": 78,
+     "kind": "pop",
+     "text": "1,200 cc",
+     "sub": "dimaag"
+    }
+   ]
+  },
+  {
+   "i": 83,
+   "from": 18335,
+   "dur": 378,
+   "kind": "still",
+   "text": "Toh yeh insaan tha kaun, aur kitna puraana?",
+   "type": "still",
+   "props": {
+    "src": "frames__h61",
+    "dir": 3
+   },
+   "bg": "frames__h61"
+  },
+  {
+   "i": 85,
+   "from": 18712,
+   "dur": 177,
+   "kind": "still",
+   "text": "Yeh khopdi aaj Nagpur mein rakhi hai, aur uska raaz abhi tak khula nahi.",
+   "type": "still",
+   "props": {
+    "src": "frames__h106",
+    "dir": 1
+   },
+   "bg": "frames__h106"
+  },
+  {
+   "i": 86,
+   "from": 18890,
+   "dur": 205,
+   "kind": "still",
+   "text": "Bharat ki mitti mein ek aur parat chhupi hai, raakh ki, aur woh ek tabaahi ki gawaah hai.",
+   "type": "still",
+   "props": {
+    "src": "frames__h104",
+    "dir": 2
+   },
+   "bg": "frames__h104"
+  },
+  {
+   "i": 87,
+   "from": 19095,
+   "dur": 315,
+   "kind": "still",
+   "text": "Kareeb chauhattar hazaar saal pehle Indonesia ke Sumatra mein Toba jwalamukhi phata: pichhle pachchees lakh saal ka sabse bada visphot.",
+   "type": "still",
+   "props": {
+    "src": "frames__h66",
+    "dir": 3
+   },
+   "bg": "frames__h66",
+   "overlays": [
+    {
+     "f": 19107,
+     "dur": 105,
+     "kind": "label",
+     "text": "Toba, Sumatra"
+    }
+   ]
+  },
+  {
+   "i": 88,
+   "from": 19410,
+   "dur": 304,
+   "kind": "motion",
+   "text": "Uski raakh hazaaron kilometre udi, aur poore Bharat par kareeb paanch centimetre moti parat bankar baith gayi.",
+   "type": "tobaAsh",
+   "props": {},
+   "bg": "frames__h66"
+  },
+  {
+   "i": 89,
+   "from": 19714,
+   "dur": 271,
+   "kind": "still",
+   "text": "Kuch scientists ka kehna tha ki is tabaahi ne insaanon ko lagbhag mita hi diya hoga.",
+   "type": "still",
+   "props": {
+    "src": "frames__h68",
+    "dir": 1
+   },
+   "bg": "frames__h68"
+  },
+  {
+   "i": 91,
+   "from": 19986,
+   "dur": 278,
+   "kind": "motion",
+   "text": "Andhra Pradesh ke Jwalapuram mein jawab mila: raakh ki parat ke neeche bhi patthar ke auzaar the, aur raakh ke upar bhi.",
+   "type": "layers",
+   "props": {},
+   "bg": "frames__h68"
+  },
+  {
+   "i": 92,
+   "from": 20264,
+   "dur": 377,
+   "kind": "still",
+   "text": "Yaani is tabaahi ke baad bhi yahan koi auzaar banaata raha.",
+   "type": "still",
+   "props": {
+    "src": "frames__h69",
+    "dir": 0
+   },
+   "bg": "frames__h69"
+  },
+  {
+   "i": 95,
+   "from": 20641,
+   "dur": 293,
+   "kind": "still",
+   "text": "Teesra saboot ek naya sawaal chhod gaya.",
+   "type": "still",
+   "props": {
+    "src": "frames__h70",
+    "dir": 3
+   },
+   "bg": "frames__h70"
+  },
+  {
+   "i": 97,
+   "from": 20933,
+   "dur": 294,
+   "kind": "still",
+   "text": "Pehle yeh jaan lijiye ki hum, Homo sapiens, khud kab bane.",
+   "chapter": {
+    "n": 4,
+    "title": "Chautha saboot: hamara khoon"
+   },
+   "type": "still",
+   "props": {
+    "src": "frames__h63",
+    "dir": 1
+   },
+   "bg": "frames__h63",
+   "overlays": [
+    {
+     "f": 21171,
+     "dur": 53,
+     "kind": "pop",
+     "text": "2 lakh",
+     "sub": "saal: purana jawab"
+    }
+   ]
+  },
+  {
+   "i": 99,
+   "from": 21228,
+   "dur": 377,
+   "kind": "still",
+   "text": "Phir Morocco ki Jebel Irhoud gufa ke fossils dobara jaanche gaye; wahan ki ek khopdi kabhi ek mazdoor ko deewar mein mili thi, aur ek engineer use yaadgaar bana kar rakhe raha.",
+   "type": "still",
+   "props": {
+    "src": "frames__h64",
+    "dir": 3
+   },
+   "bg": "frames__h64"
+  },
+  {
+   "i": 100,
+   "from": 21604,
+   "dur": 232,
+   "kind": "card",
+   "text": "Nateeja aaya teen lakh pandrah hazaar saal: hum jitna sochte the, usse ek lakh saal zyada puraane.",
+   "type": "label",
+   "props": {
+    "kicker": "Jebel Irhoud, 2017",
+    "text": "Homo sapiens: 3 lakh saal puraane",
+    "sub": "Soche gaye se ek lakh saal pehle"
+   },
+   "bg": "frames__h64"
+  },
+  {
+   "i": 101,
+   "from": 21837,
+   "dur": 368,
+   "kind": "motion",
+   "text": "Phir kareeb sattar se pachaas hazaar saal pehle, hamare purvajon ki ek toli Africa se nikli, ek aisi duniya mein, jahan Neanderthal aur Denisovan pehle se rehte the.",
+   "type": "route",
+   "props": {
+    "part": "sapiens"
+   },
+   "bg": "frames__h64"
+  },
+  {
+   "i": 102,
+   "from": 22205,
+   "dur": 356,
+   "kind": "motion",
+   "text": "Samundar ke kinaare-kinaare yeh toli Bharat se hokar Australia tak pahunchi. Aaj Africa ke bahar ka lagbhag har insaan, aap bhi, isi toli ka vanshaj hai.",
+   "type": "route",
+   "props": {
+    "part": "sapiens2"
+   },
+   "bg": "frames__h64"
+  },
+  {
+   "i": 103,
+   "from": 22561,
+   "dur": 365,
+   "kind": "still",
+   "text": "Neanderthal ki haddiyaan duniya ne pehli baar 1856 mein Germany ki ek khadaan mein dekhi thin; mazdooron ne unhe bhalu ki haddiyaan samajh kar malbe mein phenk diya tha.",
+   "type": "still",
+   "props": {
+    "src": "frames__h72",
+    "dir": 3
+   },
+   "bg": "frames__h72",
+   "overlays": [
+    {
+     "f": 22573,
+     "dur": 105,
+     "kind": "label",
+     "text": "Germany · 1856"
+    }
+   ]
+  },
+  {
+   "i": 104,
+   "from": 22926,
+   "dur": 451,
+   "kind": "still",
+   "text": "Solah tukde bach gaye, aur ek akhbaar ne toh chhaap diya ki yeh America ki kisi chapte sar wali jaati ka kankaal hai.",
+   "type": "still",
+   "props": {
+    "src": "frames__h74",
+    "dir": 0
+   },
+   "bg": "frames__h74"
+  },
+  {
+   "i": 106,
+   "from": 23377,
+   "dur": 183,
+   "kind": "still",
+   "text": "Raaste mein kya hua, yeh kisi ne nahi likha.",
+   "type": "still",
+   "props": {
+    "src": "frames__h70",
+    "dir": 2
+   },
+   "bg": "frames__h70"
+  },
+  {
+   "i": 108,
+   "from": 23560,
+   "dur": 253,
+   "kind": "still",
+   "text": "Sweden ke scientist Svante Pääbo ki team ne Neanderthal haddiyon se unka DNA padh liya, aur use aaj ke insaanon se milaaya.",
+   "type": "still",
+   "props": {
+    "src": "frames__h76",
+    "dir": 0
+   },
+   "bg": "frames__h76"
+  },
+  {
+   "i": 109,
+   "from": 23813,
+   "dur": 295,
+   "kind": "motion",
+   "text": "Africa ke bahar ke logon mein Neanderthal ka DNA nikla. Yaani hamare purvaj Neanderthals se mile, aur unke saath bachche bhi hue.",
+   "type": "braid",
+   "props": {},
+   "bg": "frames__h76"
+  },
+  {
+   "i": 110,
+   "from": 24108,
+   "dur": 175,
+   "kind": "still",
+   "text": "Isi khoj ke liye Pääbo ko 2022 mein Nobel Puraskaar mila.",
+   "type": "still",
+   "props": {
+    "src": "frames__h105",
+    "dir": 2
+   },
+   "bg": "frames__h105",
+   "overlays": [
+    {
+     "f": 24204,
+     "dur": 74,
+     "kind": "pop",
+     "text": "Nobel",
+     "sub": "2022"
+    }
+   ]
+  },
+  {
+   "i": 111,
+   "from": 24282,
+   "dur": 329,
+   "kind": "still",
+   "text": "Phir Siberia ki Denisova gufa se mili ek bachchi ki ungli ki chhoti si haddi.",
+   "type": "still",
+   "props": {
+    "src": "frames__h78",
+    "dir": 3
+   },
+   "bg": "frames__h78",
+   "overlays": [
+    {
+     "f": 24294,
+     "dur": 105,
+     "kind": "label",
+     "text": "Denisova gufa, Siberia"
+    }
+   ]
+  },
+  {
+   "i": 113,
+   "from": 24611,
+   "dur": 303,
+   "kind": "motion",
+   "text": "Woh ek aise insaan ka tha, jiska duniya ko naam tak nahi pata tha: ek poori nayi jaati, jo sirf DNA se pehchaani gayi.",
+   "type": "silhouette",
+   "props": {},
+   "bg": "frames__h78"
+  },
+  {
+   "i": 114,
+   "from": 24914,
+   "dur": 110,
+   "kind": "still",
+   "text": "Ab lautte hain us do centimetre ki haddi par.",
+   "type": "still",
+   "props": {
+    "src": "frames__h80",
+    "dir": 2
+   },
+   "bg": "frames__h80"
+  },
+  {
+   "i": 115,
+   "from": 25024,
+   "dur": 231,
+   "kind": "still",
+   "text": "Woh 2012 mein usi gufa se nikli thi, do hazaar se zyada aise tukdon ke beech, jinhe koi pehchaan nahi paaya tha.",
+   "type": "still",
+   "props": {
+    "src": "frames__h81",
+    "dir": 3
+   },
+   "bg": "frames__h81"
+  },
+  {
+   "i": 116,
+   "from": 25255,
+   "dur": 299,
+   "kind": "still",
+   "text": "2015 mein Oxford ki ek student ne un tukdon ko ek-ek kar ke jaancha, aur yahi chhota sa tukda insaan ka nikla.",
+   "type": "still",
+   "props": {
+    "src": "frames__h82",
+    "dir": 0
+   },
+   "bg": "frames__h82"
+  },
+  {
+   "i": 117,
+   "from": 25553,
+   "dur": 268,
+   "kind": "still",
+   "text": "2018 mein uska DNA padha gaya.",
+   "type": "still",
+   "props": {
+    "src": "frames__h100",
+    "dir": 1
+   },
+   "bg": "frames__h100"
+  },
+  {
+   "i": 119,
+   "from": 25821,
+   "dur": 95,
+   "kind": "still",
+   "text": "Uski maa Neanderthal thi.",
+   "type": "still",
+   "props": {
+    "src": "frames__h83",
+    "dir": 3
+   },
+   "bg": "frames__h83"
+  },
+  {
+   "i": 120,
+   "from": 25916,
+   "dur": 79,
+   "kind": "motion",
+   "text": "Aur pita, Denisovan.",
+   "type": "dennyLines",
+   "props": {},
+   "bg": "frames__h83"
+  },
+  {
+   "i": 121,
+   "from": 25995,
+   "dur": 368,
+   "kind": "still",
+   "text": "Do alag tarah ke insaanon ki beti.",
+   "type": "still",
+   "props": {
+    "src": "frames__h103",
+    "dir": 1
+   },
+   "bg": "frames__h103"
+  },
+  {
+   "i": 123,
+   "from": 26363,
+   "dur": 284,
+   "kind": "still",
+   "text": "Aur uski maa ka DNA Siberia ke Neanderthals se nahi, hazaaron kilometre door Croatia ke Neanderthals se zyada milta tha.",
+   "type": "still",
+   "props": {
+    "src": "frames__h84",
+    "dir": 3
+   },
+   "bg": "frames__h84"
+  },
+  {
+   "i": 124,
+   "from": 26647,
+   "dur": 359,
+   "kind": "motion",
+   "text": "Denisovans ki ek nishaani aaj bhi saans le rahi hai. Tibet ke log chaar hazaar metre par, kareeb chaalis pratishat kam oxygen mein, aaraam se jeete hain.",
+   "type": "altitude",
+   "props": {},
+   "bg": "frames__h84"
+  },
+  {
+   "i": 125,
+   "from": 27006,
+   "dur": 384,
+   "kind": "still",
+   "text": "Iski wajah ek gene hai, jo unhe Denisovans se mila.",
+   "type": "still",
+   "props": {
+    "src": "frames__h86",
+    "dir": 1
+   },
+   "bg": "frames__h86"
+  },
+  {
+   "i": 127,
+   "from": 27391,
+   "dur": 467,
+   "kind": "still",
+   "text": "Toh ab aakhri sawaal: baaki teen insaan gaye kahan?",
+   "type": "still",
+   "props": {
+    "src": "frames__h88",
+    "dir": 3
+   },
+   "bg": "frames__h88",
+   "overlays": [
+    {
+     "f": 27538,
+     "dur": 105,
+     "kind": "label",
+     "text": "Flores, Indonesia · 2003"
+    }
+   ]
+  },
+  {
+   "i": 129,
+   "from": 27857,
+   "dur": 138,
+   "kind": "motion",
+   "text": "Kareeb pachaas hazaar saal pehle ke baad woh kahin nahi dikhte.",
+   "type": "extinctions",
+   "props": {
+    "part": 1
+   },
+   "bg": "frames__h88"
+  },
+  {
+   "i": 130,
+   "from": 27995,
+   "dur": 441,
+   "kind": "still",
+   "text": "Wahi buddhu insaan?",
+   "type": "still",
+   "props": {
+    "src": "frames__h89",
+    "dir": 2
+   },
+   "bg": "frames__h89"
+  },
+  {
+   "i": 132,
+   "from": 28436,
+   "dur": 344,
+   "kind": "motion",
+   "text": "Yahi Neanderthal, jinka dimaag hamare jitna bada tha, jo aag jalaate the aur auzaar banaate the, kareeb chaalis hazaar saal pehle Europe se gayab ho gaye.",
+   "type": "extinctions",
+   "props": {
+    "part": 2
+   },
+   "bg": "frames__h89"
+  },
+  {
+   "i": 133,
+   "from": 28780,
+   "dur": 150,
+   "kind": "still",
+   "text": "Theek us daur mein, jab hamare purvaj Europe mein phail rahe the.",
+   "type": "still",
+   "props": {
+    "src": "frames__h89",
+    "dir": 1
+   },
+   "bg": "frames__h89"
+  },
+  {
+   "i": 134,
+   "from": 28930,
+   "dur": 360,
+   "kind": "still",
+   "text": "Toh kya hamne unhe mita diya?",
+   "type": "still",
+   "props": {
+    "src": "frames__h90",
+    "dir": 2
+   },
+   "bg": "frames__h90"
+  },
+  {
+   "i": 137,
+   "from": 29291,
+   "dur": 186,
+   "kind": "still",
+   "text": "Par chautha saboot ek baat saaf bata gaya: woh poori tarah gaye hi nahi.",
+   "type": "still",
+   "props": {
+    "src": "frames__h93",
+    "dir": 1
+   },
+   "bg": "frames__h93"
+  },
+  {
+   "i": 138,
+   "from": 29477,
+   "dur": 350,
+   "kind": "motion",
+   "text": "Africa ke bahar ke lagbhag har insaan ke andar unka ek hissa aaj bhi zinda hai. Is waqt, aapke andar bhi.",
+   "type": "dna",
+   "props": {},
+   "bg": "frames__h93"
+  },
+  {
+   "i": 139,
+   "from": 29827,
+   "dur": 380,
+   "kind": "motion",
+   "text": "Aur woh hissa chup nahi baitha: hamari immunity ke kuch gene, jo bacteria aur fungus se pehli ladaai ladte hain, unhi se aaye hain; tvacha aur baalon ke kuch gene bhi.",
+   "type": "genes",
+   "props": {},
+   "bg": "frames__h93"
+  },
+  {
+   "i": 140,
+   "from": 30207,
+   "dur": 343,
+   "kind": "motion",
+   "text": "2020 mein Pääbo aur unke ek saathi ne paaya ki Covid mein gambhir beemar padne ka sabse bada genetic khatra bhi Neanderthals se aaya tha.",
+   "type": "covidBars",
+   "props": {
+    "part": 1
+   },
+   "bg": "frames__h93"
+  },
+  {
+   "i": 141,
+   "from": 30550,
+   "dur": 287,
+   "kind": "motion",
+   "text": "Yeh tukda Europe mein sau mein se solah logon mein hai, lekin Dakshin Asia mein lagbhag aadhe logon mein, aur Bangladesh mein sau mein tirsath.",
+   "type": "covidBars",
+   "props": {
+    "part": 2
+   },
+   "bg": "frames__h93"
+  },
+  {
+   "i": 142,
+   "from": 30838,
+   "dur": 197,
+   "kind": "still",
+   "text": "Toh insaan bana kaise?",
+   "type": "still",
+   "props": {
+    "src": "frames__h91",
+    "dir": 2
+   },
+   "bg": "frames__h91"
+  },
+  {
+   "i": 144,
+   "from": 31035,
+   "dur": 265,
+   "kind": "card",
+   "text": "Saath-sattar lakh saal pehle Africa mein ek raasta alag hua. Pehle pair badle, phir haath, aur bahut baad mein dimaag.",
+   "type": "flow",
+   "props": {
+    "items": [
+     "Alag raasta",
+     "Do pair",
+     "Auzaar",
+     "Bada dimaag",
+     "Hum"
+    ]
+   },
+   "bg": "frames__h91"
+  },
+  {
+   "i": 145,
+   "from": 31300,
+   "dur": 344,
+   "kind": "motion",
+   "text": "Kai tarah ke insaan bane, Africa se nikle, Bharat tak aaye. Phir hum aaye, doosron se mile, unke saath hamare bachche hue, aur dheere-dheere baaki sab mit gaye.",
+   "type": "endingTree",
+   "props": {},
+   "bg": "frames__h91"
+  },
+  {
+   "i": 146,
+   "from": 31644,
+   "dur": 310,
+   "kind": "still",
+   "text": "Chad ki us khopdi ko yaad kijiye, Toumaï, jeene ki ummeed: woh naam, jo un bachchon ko diya jaata hai, jinke bachne ki ummeed sabse kam hoti hai.",
+   "type": "still",
+   "props": {
+    "src": "frames__h95",
+    "dir": 2
+   },
+   "bg": "frames__h95"
+  },
+  {
+   "i": 147,
+   "from": 31954,
+   "dur": 484,
+   "kind": "still",
+   "text": "Sattar lakh saal, jwalamukhi, barf aur shikaari parindon ke baad bhi, us kamzor shaakha ka ek hissa bach gaya.",
+   "type": "still",
+   "props": {
+    "src": "frames__h96",
+    "dir": 3
+   },
+   "bg": "frames__h96",
+   "overlays": [
+    {
+     "f": 31950,
+     "dur": 78,
+     "kind": "pop",
+     "text": "70 lakh",
+     "sub": "saal"
+    }
+   ]
+  },
+  {
+   "i": 149,
+   "from": 32438,
+   "dur": 230,
+   "kind": "still",
+   "text": "Aapko kya lagta hai, Neanderthal kyun mit gaye, aur hum kyun bach gaye?",
+   "type": "still",
+   "props": {
+    "src": "frames__h97",
+    "dir": 1
+   },
+   "bg": "frames__h97"
+  },
+  {
+   "i": 151,
+   "from": 32669,
+   "dur": 313,
+   "kind": "still",
+   "text": "Tibet ke log usi Denisovan gene ke sahaare duniya ki chhat par bas gaye; lekin unka apna desh naqshe se kaise mit gaya, woh kahani agle video mein.",
+   "type": "still",
+   "props": {
+    "src": "frames__h98",
+    "dir": 3
+   },
+   "bg": "frames__h98"
+  },
+  {
+   "i": 152,
+   "from": 32981,
+   "dur": 787,
+   "kind": "card",
+   "text": "Video achha laga ho toh like kijiye, Jad Tak ko subscribe kijiye, aur agli kahani mein phir milenge.",
+   "type": "title",
+   "props": {
+    "title": "Jad Tak",
+    "sub": "Agli kahani mein phir milenge"
+   },
+   "bg": "frames__h98"
+  }
+ ],
+ "latin": true,
+ "music": true,
+ "sfx": true,
+ "voice": "narration-mix.mp3"
+}

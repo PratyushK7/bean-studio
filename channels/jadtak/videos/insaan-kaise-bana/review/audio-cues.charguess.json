@@ -1,0 +1,1328 @@
+{
+ "_about": "Audio plan for insaan-kaise-bana v5 (24 Dec 2026), from the emotion map in make_cues.py: music all the way through, 27 cues chosen by the composers' own descriptions, the bansuri motif three times, recorded effects on the words they belong to (Mixkit free licence), ambience under the places, silence before the father.",
+ "mix": {
+  "voice_lufs": -14.5,
+  "voice_true_peak": -2.5,
+  "track_lufs": -18,
+  "gap_db": -1.5,
+  "speech_db": -9,
+  "presence_dip_db": -5,
+  "music_ceiling": -14,
+  "duck_attack": 0.12,
+  "duck_release": 0.7,
+  "leveller_above_db": 3,
+  "leveller_ratio": 3,
+  "xfade_in": 1.5,
+  "xfade_out": 2.0,
+  "in_lead": 0.3,
+  "out_overrun": 0.2,
+  "open_fade": 2.5,
+  "end_fade": 6.0,
+  "tail": 6.0,
+  "min_margin_db": 18
+ },
+ "chapters": [
+  {
+   "track": "Drums of the Deep",
+   "offset": 0,
+   "trim_db": 0,
+   "role": "the shock: an extinct human's DNA in your body | dark, suspenseful; moody and atmospheric with a hint of power"
+  },
+  {
+   "track": "Tempting Secrets",
+   "offset": 0,
+   "trim_db": -3,
+   "role": "four kinds of humans at once: awe | starts with a big hit, then a string drone with a beautiful flute line",
+   "from": {
+    "line": 3,
+    "text": "साठ हज़ार",
+    "at": "start"
+   }
+  },
+  {
+   "track": "A Flute's Mourning",
+   "offset": 0,
+   "trim_db": 0,
+   "role": "only one left; where did the other three go: the motif | bansuri; YouTube Audio Library: dramatic",
+   "from": {
+    "line": 5,
+    "text": "आज इनमें",
+    "at": "start"
+   }
+  },
+  {
+   "track": "Lightless Dawn",
+   "offset": 2.2,
+   "trim_db": -2,
+   "role": "the clues of a disappearance: the investigation opens | is there a clue? is there a need for ambiguity?",
+   "from": {
+    "line": 8,
+    "text": "एक नक़ली",
+    "at": "start"
+   }
+  },
+  {
+   "track": "Crypto",
+   "offset": 0,
+   "trim_db": -2,
+   "role": "Darwin's guess, the experts' Europe, Piltdown arrives | dark, eerie, suspenseful; moody with melodic interest",
+   "from": {
+    "line": 11,
+    "text": "अठारह सौ",
+    "at": "start"
+   }
+  },
+  {
+   "track": "Constance",
+   "offset": 0,
+   "trim_db": -3,
+   "role": "dynamite at Taung, the crates on the wedding day | a low-level intensity burn under a tense situation",
+   "from": {
+    "line": 17,
+    "text": "बारह साल",
+    "at": "start"
+   }
+  },
+  {
+   "track": "Mirage",
+   "offset": 0,
+   "trim_db": 0,
+   "role": "the needle, the child's face coming out of the stone: eerie wonder | drone with something like a waterphone",
+   "from": {
+    "line": 21,
+    "text": "साथ वाले",
+    "at": "start"
+   }
+  },
+  {
+   "track": "Oppressive Gloom",
+   "offset": 0,
+   "trim_db": -1,
+   "role": "London throws the child aside | moody dark score, almost a death march",
+   "from": {
+    "line": 29,
+    "text": "अगले ही",
+    "at": "start"
+   }
+  },
+  {
+   "track": "Impending Boom",
+   "offset": 3,
+   "trim_db": -2,
+   "role": "1953: the test, the truth comes out | tension music for when people are trying to defuse a bomb",
+   "from": {
+    "line": 32,
+    "text": "फिर उन्नीस",
+    "at": "start"
+   }
+  },
+  {
+   "track": "Darkest Child",
+   "offset": 0,
+   "trim_db": 0,
+   "role": "the child's real secret: the eagle | a childlike celesta among harp and deep bass; disturbing",
+   "from": {
+    "line": 36,
+    "text": "लेकिन टाउंग",
+    "at": "start"
+   }
+  },
+  {
+   "track": "Heart of Nowhere",
+   "offset": 0,
+   "trim_db": 0,
+   "role": "not from monkeys; Toumai, the hope of life | lush vocals and calming chords",
+   "from": {
+    "line": 42,
+    "text": "जवाब से",
+    "at": "start"
+   }
+  },
+  {
+   "track": "Healing",
+   "offset": 3,
+   "trim_db": -2,
+   "role": "Ethiopia, a hot morning, Lucy found | calming, mystical; mostly pentatonic flute and guitar",
+   "from": {
+    "line": 46,
+    "text": "अब चलिए",
+    "at": "start"
+   }
+  },
+  {
+   "track": "Echoes of Time",
+   "offset": 0,
+   "trim_db": 0,
+   "role": "footprints in the ash, 37 lakh years: awe | deep, rich, thick soundscape with semi-tonal bells",
+   "from": {
+    "line": 57,
+    "text": "और उन्नीस",
+    "at": "start"
+   }
+  },
+  {
+   "track": "Mountain Emperor",
+   "offset": 0,
+   "trim_db": -6,
+   "role": "Homo erectus walks out of Africa | driving, mystical: big drums and gamelan",
+   "from": {
+    "line": 62,
+    "text": "फिर आया",
+    "at": "start"
+   }
+  },
+  {
+   "track": "A Flute's Mourning",
+   "offset": 18,
+   "trim_db": 0,
+   "role": "the toothless old man someone fed: the emotional low | the bansuri motif returns",
+   "from": {
+    "line": 64,
+    "text": "वो एक",
+    "at": "start"
+   }
+  },
+  {
+   "track": "Dhaka",
+   "offset": 0,
+   "trim_db": -2,
+   "role": "India's secret, the tools, who made them | mysterious, mystical: sarod and dilruba over a drone",
+   "from": {
+    "line": 69,
+    "text": "इन्हीं इंसानों",
+    "at": "start"
+   }
+  },
+  {
+   "track": "Thunder Dreams",
+   "offset": 0,
+   "trim_db": 0,
+   "role": "the Narmada skull: found, unexplained | chordal soundscape; a little hope, tempered",
+   "from": {
+    "line": 79,
+    "text": "फिर आया",
+    "at": "start"
+   }
+  },
+  {
+   "track": "Stormfront",
+   "offset": 205,
+   "trim_db": -4,
+   "role": "Toba erupts, ash over India | intense and reserved, unrelenting drumming (its full part)",
+   "from": {
+    "line": 87,
+    "text": "क़रीब चौहत्तर",
+    "at": "start"
+   }
+  },
+  {
+   "track": "Lasting Hope",
+   "offset": 0,
+   "trim_db": -2,
+   "role": "tools above the ash: someone survived, nobody knows who | dark, mystical, somber; a smooth synth line",
+   "from": {
+    "line": 91,
+    "text": "आंध्र प्रदेश",
+    "at": "start"
+   }
+  },
+  {
+   "track": "Long Road Ahead B",
+   "offset": 33,
+   "trim_db": -3,
+   "role": "our species, the walk out of Africa past the others | epic, mystical, somber: choir, strings, brass",
+   "from": {
+    "line": 97,
+    "text": "पहले ये",
+    "at": "start"
+   }
+  },
+  {
+   "track": "The Escalation",
+   "offset": 0,
+   "trim_db": -5,
+   "role": "the proof in the blood: Neanderthal DNA, a new human from a finger | one long build, faster and fuller",
+   "from": {
+    "line": 105,
+    "text": "रास्ते में",
+    "at": "start"
+   }
+  },
+  {
+   "track": "Night Vigil",
+   "offset": 2.5,
+   "trim_db": 0,
+   "role": "the 2 cm bone, the girl, her parents | mystical, somber: choir and flute",
+   "from": {
+    "line": 113,
+    "text": "अब लौटते",
+    "at": "start"
+   }
+  },
+  {
+   "track": "Frost Waltz",
+   "offset": 0,
+   "trim_db": -2,
+   "role": "Tibet's breath, our own Denisovan traces | calm, mysterious, mystical: celesta and glockenspiel",
+   "from": {
+    "line": 123,
+    "text": "डेनिसोवन्स की",
+    "at": "start"
+   }
+  },
+  {
+   "track": "Ossuary 6 - Air",
+   "offset": 0,
+   "trim_db": 0,
+   "role": "where did they go; did we wipe them out: unease | slow-moving drone of impending doom",
+   "from": {
+    "line": 126,
+    "text": "तो अब",
+    "at": "start"
+   }
+  },
+  {
+   "track": "Eternal Hope",
+   "offset": 42,
+   "trim_db": -2,
+   "role": "they never fully left: they are in you; the answer | building hopeful piece, supported piano solo",
+   "from": {
+    "line": 134,
+    "text": "पर चौथा",
+    "at": "start"
+   }
+  },
+  {
+   "track": "A Flute's Mourning",
+   "offset": 40,
+   "trim_db": 0,
+   "role": "Toumai, the hope of life, and you listening: the motif resolves | the bansuri motif, last time",
+   "from": {
+    "line": 140,
+    "text": "चाड की",
+    "at": "start"
+   }
+  },
+  {
+   "track": "Promises to Keep",
+   "offset": 0,
+   "trim_db": -4,
+   "role": "the question to the viewer and the goodbye: warm | a little hopeful, a little sorrowful",
+   "from": {
+    "line": 143,
+    "text": "आपको क्या",
+    "at": "start"
+   }
+  }
+ ],
+ "holds": [
+  {
+   "line": 5,
+   "text": "आज इनमें",
+   "where": "after",
+   "min_gap": 2.5,
+   "why": "only us"
+  },
+  {
+   "line": 10,
+   "text": "ये कहानी",
+   "where": "after",
+   "min_gap": 3.0,
+   "why": "the last clue is in you"
+  },
+  {
+   "line": 23,
+   "text": "तेईस दिसंबर",
+   "where": "after",
+   "min_gap": 3.0,
+   "why": "the child's face"
+  },
+  {
+   "line": 27,
+   "text": "पिल्टडाउन का",
+   "where": "after",
+   "min_gap": 1.5,
+   "why": "the opposite of Piltdown"
+  },
+  {
+   "line": 34,
+   "text": "दाँत रेती",
+   "where": "after",
+   "min_gap": 2.5,
+   "why": "fake"
+  },
+  {
+   "line": 38,
+   "text": "यानी अंदाज़ा",
+   "where": "after",
+   "min_gap": 3.5,
+   "why": "the eagle"
+  },
+  {
+   "line": 58,
+   "text": "सैंतीस लाख",
+   "where": "after",
+   "min_gap": 3.0,
+   "why": "the footprints are still there"
+  },
+  {
+   "line": 68,
+   "text": "अठारह लाख",
+   "where": "after",
+   "min_gap": 4.5,
+   "why": "someone cared for him"
+  },
+  {
+   "line": 70,
+   "text": "और भारत",
+   "where": "after",
+   "min_gap": 2.0,
+   "why": "India's secret"
+  },
+  {
+   "line": 88,
+   "text": "उसकी राख",
+   "where": "after",
+   "min_gap": 2.5,
+   "why": "ash over India"
+  },
+  {
+   "line": 94,
+   "text": "ये अभी",
+   "where": "after",
+   "min_gap": 2.5,
+   "why": "nobody knows who"
+  },
+  {
+   "line": 112,
+   "text": "वो एक",
+   "where": "after",
+   "min_gap": 2.0,
+   "why": "a new human"
+  },
+  {
+   "line": 118,
+   "text": "उसकी माँ",
+   "where": "after",
+   "min_gap": 1.2,
+   "why": "breath before the father"
+  },
+  {
+   "line": 121,
+   "text": "साइंटिस्ट्स ने",
+   "where": "after",
+   "min_gap": 4.0,
+   "why": "Denny"
+  },
+  {
+   "line": 135,
+   "text": "अफ़्रीका के",
+   "where": "after",
+   "min_gap": 4.0,
+   "why": "in you too"
+  },
+  {
+   "line": 142,
+   "text": "और वो",
+   "where": "after",
+   "min_gap": 4.0,
+   "why": "the branch is listening"
+  },
+  {
+   "line": 76,
+   "text": "लेकिन कौन?",
+   "where": "after",
+   "min_gap": 1.5,
+   "why": "lekin kaun?"
+  },
+  {
+   "line": 93,
+   "text": "कौन?",
+   "where": "after",
+   "min_gap": 1.5,
+   "why": "kaun?"
+  },
+  {
+   "line": 136,
+   "text": "तो इंसान",
+   "where": "after",
+   "min_gap": 1.5,
+   "why": "so how did humans come to be?"
+  }
+ ],
+ "reduce": [
+  {
+   "id": "R1",
+   "what": "the subscribe ask: the bed steps back",
+   "from": {
+    "line": 71,
+    "text": "भारत की",
+    "at": "start"
+   },
+   "to": {
+    "line": 71,
+    "text": "भारत की",
+    "at": "end"
+   },
+   "db": -4,
+   "fade_in": 1.0,
+   "fade_out": 1.5,
+   "lowpass": 2500
+  },
+  {
+   "id": "R2",
+   "what": "the drumming settles under the debate",
+   "from": {
+    "line": 89,
+    "text": "कुछ साइंटिस्ट्स",
+    "at": "start"
+   },
+   "to": {
+    "line": 90,
+    "text": "तो क्या",
+    "at": "end"
+   },
+   "db": -4,
+   "fade_in": 1.5,
+   "fade_out": 1.5,
+   "lowpass": 1800
+  }
+ ],
+ "silences": [
+  {
+   "id": "S1",
+   "what": "the music leaves on 'uski maa Neanderthal thi'; the father lands on silence and a heartbeat hit",
+   "out": {
+    "line": 118,
+    "text": "उसकी माँ",
+    "at": "end"
+   },
+   "out_fade": 0.6,
+   "back": {
+    "line": 120,
+    "text": "दो अलग",
+    "at": "start"
+   },
+   "back_fade": 1.2
+  },
+  {
+   "id": "S2",
+   "what": "a breath of silence before the twist: they never fully left",
+   "out": {
+    "line": 133,
+    "text": "साइंटिस्ट्स आज",
+    "at": "end"
+   },
+   "out_fade": 0.8,
+   "back": {
+    "line": 134,
+    "text": "पर चौथा",
+    "at": "start",
+    "offset": 0.4
+   },
+   "back_fade": 0.5
+  }
+ ],
+ "sfx": [
+  {
+   "id": "open-thud",
+   "files": [
+    "rec-heart-impact.wav"
+   ],
+   "hits": [
+    {
+     "line": 1,
+     "text": "आपके शरीर",
+     "at": "start",
+     "offset": 0.1
+    }
+   ],
+   "level_db": -12,
+   "under_speech_db": -4.0
+  },
+  {
+   "id": "chapter-whoosh",
+   "files": [
+    "rec-whoosh.wav"
+   ],
+   "hits": [
+    {
+     "line": 11,
+     "text": "अठारह सौ",
+     "at": "start",
+     "offset": -0.5
+    },
+    {
+     "line": 42,
+     "text": "जवाब से",
+     "at": "start",
+     "offset": -0.5
+    },
+    {
+     "line": 71,
+     "text": "भारत की",
+     "at": "start",
+     "offset": -0.5
+    },
+    {
+     "line": 97,
+     "text": "पहले ये",
+     "at": "start",
+     "offset": -0.5
+    }
+   ],
+   "level_db": -13,
+   "under_speech_db": -4.0
+  },
+  {
+   "id": "open-impact",
+   "files": [
+    "rec-impact-deep.wav"
+   ],
+   "hits": [
+    {
+     "line": 3,
+     "text": "साठ हज़ार",
+     "at": "start",
+     "offset": -0.2
+    }
+   ],
+   "level_db": -8,
+   "under_speech_db": -4.0
+  },
+  {
+   "id": "reveal-impact",
+   "files": [
+    "rec-impact-deep.wav"
+   ],
+   "hits": [
+    {
+     "line": 15,
+     "text": "एक खोपड़ी",
+     "at": "start",
+     "offset": -0.2
+    },
+    {
+     "line": 26,
+     "text": "यानी पहले",
+     "at": "start",
+     "offset": -0.2
+    },
+    {
+     "line": 33,
+     "text": "सच सामने",
+     "at": "start",
+     "offset": -0.2
+    },
+    {
+     "line": 51,
+     "text": "एक ही",
+     "at": "start",
+     "offset": -0.2
+    },
+    {
+     "line": 81,
+     "text": "भारत में",
+     "at": "start",
+     "offset": -0.2
+    },
+    {
+     "line": 108,
+     "text": "अफ़्रीका के",
+     "at": "start",
+     "offset": -0.2
+    },
+    {
+     "line": 112,
+     "text": "वो एक",
+     "at": "start",
+     "offset": -0.2
+    },
+    {
+     "line": 134,
+     "text": "पर चौथा",
+     "at": "start",
+     "offset": 0.2
+    },
+    {
+     "line": 75,
+     "text": "यानी पंद्रह",
+     "at": "start",
+     "offset": -0.2
+    },
+    {
+     "line": 100,
+     "text": "नतीजा आया",
+     "at": "start",
+     "offset": -0.2
+    },
+    {
+     "line": 106,
+     "text": "लेकिन दो",
+     "at": "start",
+     "offset": -0.2
+    }
+   ],
+   "level_db": -13,
+   "under_speech_db": -4.0
+  },
+  {
+   "id": "big-impact",
+   "files": [
+    "rec-impact-big.wav"
+   ],
+   "hits": [
+    {
+     "line": 120,
+     "text": "दो अलग",
+     "at": "start",
+     "offset": -0.2
+    }
+   ],
+   "level_db": -13,
+   "under_speech_db": -4.0
+  },
+  {
+   "id": "father-heart",
+   "files": [
+    "rec-heart-impact.wav"
+   ],
+   "hits": [
+    {
+     "line": 119,
+     "text": "और पिता",
+     "at": "start",
+     "offset": -0.1
+    }
+   ],
+   "level_db": -11,
+   "under_speech_db": -4.0
+  },
+  {
+   "id": "risers",
+   "files": [
+    "riser-3s.wav"
+   ],
+   "hits": [
+    {
+     "line": 32,
+     "text": "फिर उन्नीस",
+     "at": "start",
+     "offset": -3.0
+    },
+    {
+     "line": 36,
+     "text": "लेकिन टाउंग",
+     "at": "start",
+     "offset": -3.0
+    },
+    {
+     "line": 86,
+     "text": "भारत की",
+     "at": "start",
+     "offset": -3.0
+    },
+    {
+     "line": 113,
+     "text": "अब लौटते",
+     "at": "start",
+     "offset": -3.0
+    },
+    {
+     "line": 126,
+     "text": "तो अब",
+     "at": "start",
+     "offset": -3.0
+    }
+   ],
+   "level_db": -7,
+   "under_speech_db": -4.0
+  },
+  {
+   "id": "date-swell",
+   "files": [
+    "swell-soft.wav"
+   ],
+   "hits": [
+    {
+     "line": 23,
+     "text": "तेईस दिसंबर",
+     "at": "start",
+     "offset": -0.3
+    },
+    {
+     "line": 79,
+     "text": "फिर आया",
+     "at": "start",
+     "offset": -0.3
+    }
+   ],
+   "level_db": -10,
+   "under_speech_db": -4.0
+  },
+  {
+   "id": "turn-swell",
+   "files": [
+    "swell-soft.wav"
+   ],
+   "hits": [
+    {
+     "line": 13,
+     "text": "और यूरोप",
+     "at": "start",
+     "offset": -0.3
+    },
+    {
+     "line": 83,
+     "text": "तो ये",
+     "at": "start",
+     "offset": -0.3
+    },
+    {
+     "line": 102,
+     "text": "समुंदर के",
+     "at": "start",
+     "offset": -0.3
+    },
+    {
+     "line": 130,
+     "text": "ठीक उस",
+     "at": "start",
+     "offset": -0.3
+    }
+   ],
+   "level_db": -6,
+   "under_speech_db": -4.0
+  },
+  {
+   "id": "payoff-low",
+   "files": [
+    "hit-low.wav"
+   ],
+   "hits": [
+    {
+     "line": 59,
+     "text": "तो दूसरे",
+     "at": "start",
+     "offset": -0.2
+    },
+    {
+     "line": 93,
+     "text": "कौन?",
+     "at": "start",
+     "offset": -0.1
+    },
+    {
+     "line": 136,
+     "text": "तो इंसान",
+     "at": "start",
+     "offset": -0.2
+    }
+   ],
+   "level_db": -11,
+   "under_speech_db": -4.0
+  },
+  {
+   "id": "kaun-heart",
+   "files": [
+    "rec-heart-impact.wav"
+   ],
+   "hits": [
+    {
+     "line": 76,
+     "text": "लेकिन कौन?",
+     "at": "start",
+     "offset": -0.1
+    }
+   ],
+   "level_db": -12,
+   "under_speech_db": -4.0
+  },
+  {
+   "id": "dynamite",
+   "files": [
+    "rec-explosion-far.wav"
+   ],
+   "hits": [
+    {
+     "line": 17,
+     "text": "बारह साल",
+     "at": "start",
+     "offset": 5.47
+    }
+   ],
+   "level_db": -10,
+   "under_speech_db": -4.0
+  },
+  {
+   "id": "rubble",
+   "files": [
+    "rec-stones.wav"
+   ],
+   "hits": [
+    {
+     "line": 17,
+     "text": "बारह साल",
+     "at": "start",
+     "offset": 6.94
+    }
+   ],
+   "level_db": -5.5,
+   "under_speech_db": -4.0,
+   "fade_out": 3.5
+  },
+  {
+   "id": "needle-scrape",
+   "files": [
+    "rec-stone-scratch.wav"
+   ],
+   "hits": [
+    {
+     "line": 22,
+     "text": "डार्ट ने",
+     "at": "start",
+     "offset": 5.11
+    },
+    {
+     "line": 22,
+     "text": "डार्ट ने",
+     "at": "start",
+     "offset": 6.21
+    }
+   ],
+   "level_db": -4,
+   "under_speech_db": -4.0
+  },
+  {
+   "id": "eagle",
+   "files": [
+    "rec-eagle.wav"
+   ],
+   "hits": [
+    {
+     "line": 38,
+     "text": "यानी अंदाज़ा",
+     "at": "start",
+     "offset": 6.92
+    }
+   ],
+   "level_db": -3,
+   "under_speech_db": -4.0,
+   "fade_out": 1.5
+  },
+  {
+   "id": "toba-blast",
+   "files": [
+    "rec-explosion-far.wav"
+   ],
+   "hits": [
+    {
+     "line": 87,
+     "text": "क़रीब चौहत्तर",
+     "at": "start",
+     "offset": 5.92
+    }
+   ],
+   "level_db": -8,
+   "under_speech_db": -4.0
+  },
+  {
+   "id": "toba-rumble",
+   "files": [
+    "rec-rumble-short.wav"
+   ],
+   "hits": [
+    {
+     "line": 87,
+     "text": "क़रीब चौहत्तर",
+     "at": "start",
+     "offset": 6.42
+    }
+   ],
+   "level_db": -12,
+   "under_speech_db": -4.0,
+   "fade_out": 4.0
+  },
+  {
+   "id": "skull-stones",
+   "files": [
+    "rec-stones.wav"
+   ],
+   "hits": [
+    {
+     "line": 80,
+     "text": "नदी की",
+     "at": "start",
+     "offset": 5.66
+    }
+   ],
+   "level_db": -8,
+   "under_speech_db": -4.0
+  },
+  {
+   "id": "axe-scrape",
+   "files": [
+    "rec-stone-scratch.wav"
+   ],
+   "hits": [
+    {
+     "line": 73,
+     "text": "एक अंग्रेज़",
+     "at": "start",
+     "offset": 5.34
+    }
+   ],
+   "level_db": -6,
+   "under_speech_db": -4.0
+  },
+  {
+   "id": "irhoud-wall",
+   "files": [
+    "rec-rockfall-short.wav"
+   ],
+   "hits": [
+    {
+     "line": 99,
+     "text": "फिर मोरक्को",
+     "at": "start",
+     "offset": 7.87
+    }
+   ],
+   "level_db": -10,
+   "under_speech_db": -4.0,
+   "fade_out": 1.5
+  },
+  {
+   "id": "walk-out",
+   "files": [
+    "rec-footsteps-short.wav"
+   ],
+   "hits": [
+    {
+     "line": 101,
+     "text": "फिर क़रीब",
+     "at": "start",
+     "offset": 6.39
+    }
+   ],
+   "level_db": -12,
+   "under_speech_db": -4.0,
+   "fade_out": 1.0
+  },
+  {
+   "id": "father-whoosh",
+   "files": [
+    "rec-whoosh.wav"
+   ],
+   "hits": [
+    {
+     "line": 122,
+     "text": "और उसकी",
+     "at": "start",
+     "offset": -0.4
+    }
+   ],
+   "level_db": -15,
+   "under_speech_db": -4.0
+  },
+  {
+   "id": "cave-drips",
+   "files": [
+    "rec-cave-drop.wav"
+   ],
+   "hits": [],
+   "every": {
+    "from": {
+     "line": 110,
+     "text": "फिर साइबेरिया",
+     "at": "start"
+    },
+    "to": {
+     "line": 115,
+     "text": "दो हज़ार",
+     "at": "end"
+    },
+    "interval": 1.8,
+    "jitter": 0.6
+   },
+   "level_db": -18,
+   "under_speech_db": -3
+  }
+ ],
+ "ambience": [
+  {
+   "id": "chad-savanna",
+   "file": "rec-savanna.wav",
+   "from": {
+    "line": 44,
+    "text": "उस दौर",
+    "at": "start"
+   },
+   "to": {
+    "line": 45,
+    "text": "ये नाम",
+    "at": "end"
+   },
+   "level_db": -5,
+   "under_speech_db": -6.0,
+   "fade_in": 1.5,
+   "fade_out": 2.5
+  },
+  {
+   "id": "hadar-savanna",
+   "file": "rec-savanna.wav",
+   "from": {
+    "line": 46,
+    "text": "अब चलिए",
+    "at": "start"
+   },
+   "to": {
+    "line": 51,
+    "text": "एक ही",
+    "at": "end"
+   },
+   "level_db": -15,
+   "under_speech_db": -6.0,
+   "fade_in": 1.5,
+   "fade_out": 2.5
+  },
+  {
+   "id": "camp-night",
+   "file": "rec-crickets-night.wav",
+   "from": {
+    "line": 52,
+    "text": "उस रात",
+    "at": "start"
+   },
+   "to": {
+    "line": 52,
+    "text": "उस रात",
+    "at": "end",
+    "offset": 0.5
+   },
+   "level_db": -8,
+   "under_speech_db": -5,
+   "fade_in": 1.0,
+   "fade_out": 1.5
+  },
+  {
+   "id": "laetoli-savanna",
+   "file": "rec-savanna.wav",
+   "from": {
+    "line": 54,
+    "text": "फिर उन्नीस",
+    "at": "start"
+   },
+   "to": {
+    "line": 55,
+    "text": "उनका चेहरा",
+    "at": "end"
+   },
+   "level_db": -8,
+   "under_speech_db": -6.0,
+   "fade_in": 1.5,
+   "fade_out": 2.5
+  },
+  {
+   "id": "rain-on-ash",
+   "file": "rec-rain-light.wav",
+   "from": {
+    "line": 56,
+    "text": "वो चट्टान",
+    "at": "start"
+   },
+   "to": {
+    "line": 56,
+    "text": "वो चट्टान",
+    "at": "end",
+    "offset": 0.8
+   },
+   "level_db": -9,
+   "under_speech_db": -5,
+   "fade_in": 1.0,
+   "fade_out": 2.0
+  },
+  {
+   "id": "laetoli-steps",
+   "file": "rec-footsteps-stones.wav",
+   "from": {
+    "line": 57,
+    "text": "और उन्नीस",
+    "at": "start",
+    "offset": 5.93
+   },
+   "to": {
+    "line": 58,
+    "text": "सैंतीस लाख",
+    "at": "end",
+    "offset": 1.5
+   },
+   "level_db": -7,
+   "under_speech_db": -5,
+   "fade_in": 1.0,
+   "fade_out": 2.0
+  },
+  {
+   "id": "dmanisi-wind",
+   "file": "rec-mountain-wind.wav",
+   "from": {
+    "line": 63,
+    "text": "जॉर्जिया के",
+    "at": "start"
+   },
+   "to": {
+    "line": 66,
+    "text": "बिना दाँतों",
+    "at": "end"
+   },
+   "level_db": -7,
+   "under_speech_db": -6.0,
+   "fade_in": 1.5,
+   "fade_out": 2.5
+  },
+  {
+   "id": "piltdown-test-clock",
+   "file": "rec-clock-pendulum.wav",
+   "from": {
+    "line": 32,
+    "text": "फिर उन्नीस",
+    "at": "start"
+   },
+   "to": {
+    "line": 32,
+    "text": "फिर उन्नीस",
+    "at": "end"
+   },
+   "level_db": -10,
+   "under_speech_db": -4,
+   "fade_in": 0.5,
+   "fade_out": 1.0
+  },
+  {
+   "id": "narmada-river",
+   "file": "rec-river-flow.wav",
+   "from": {
+    "line": 79,
+    "text": "फिर आया",
+    "at": "start"
+   },
+   "to": {
+    "line": 80,
+    "text": "नदी की",
+    "at": "end"
+   },
+   "level_db": -16,
+   "under_speech_db": -5,
+   "fade_in": 1.5,
+   "fade_out": 2.5
+  },
+  {
+   "id": "ash-wind",
+   "file": "rec-wind-deep.wav",
+   "from": {
+    "line": 88,
+    "text": "उसकी राख",
+    "at": "start"
+   },
+   "to": {
+    "line": 90,
+    "text": "तो क्या",
+    "at": "end"
+   },
+   "level_db": -13,
+   "under_speech_db": -6.0,
+   "fade_in": 1.5,
+   "fade_out": 2.5
+  },
+  {
+   "id": "denny-heartbeat",
+   "file": "rec-heartbeat-slow.wav",
+   "from": {
+    "line": 116,
+    "text": "दो हज़ार",
+    "at": "start"
+   },
+   "to": {
+    "line": 118,
+    "text": "उसकी माँ",
+    "at": "end"
+   },
+   "level_db": -12,
+   "under_speech_db": -3,
+   "fade_in": 1.5,
+   "fade_out": 2.5
+  },
+  {
+   "id": "plateau-wind",
+   "file": "rec-wind-deep.wav",
+   "from": {
+    "line": 123,
+    "text": "डेनिसोवन्स की",
+    "at": "start"
+   },
+   "to": {
+    "line": 123,
+    "text": "डेनिसोवन्स की",
+    "at": "end"
+   },
+   "level_db": -15,
+   "under_speech_db": -6.0,
+   "fade_in": 1.5,
+   "fade_out": 2.5
+  },
+  {
+   "id": "nature-typewriter",
+   "file": "rec-typewriter.wav",
+   "from": {
+    "line": 28,
+    "text": "डार्ट ने",
+    "at": "start"
+   },
+   "to": {
+    "line": 28,
+    "text": "डार्ट ने",
+    "at": "end"
+   },
+   "level_db": -3,
+   "under_speech_db": -4,
+   "fade_in": 0.4,
+   "fade_out": 0.8
+  },
+  {
+   "id": "newspaper-typewriter",
+   "file": "rec-typewriter.wav",
+   "from": {
+    "line": 104,
+    "text": "सोलह टुकड़े",
+    "at": "start"
+   },
+   "to": {
+    "line": 104,
+    "text": "सोलह टुकड़े",
+    "at": "end"
+   },
+   "level_db": -9,
+   "under_speech_db": -4,
+   "fade_in": 0.4,
+   "fade_out": 0.8
+  },
+  {
+   "id": "neanderthal-fire",
+   "file": "rec-hearth.wav",
+   "from": {
+    "line": 129,
+    "text": "नियंडरथल, जिनका",
+    "at": "start"
+   },
+   "to": {
+    "line": 130,
+    "text": "ठीक उस",
+    "at": "end"
+   },
+   "level_db": -7,
+   "under_speech_db": -6.0,
+   "fade_in": 1.5,
+   "fade_out": 2.5
+  }
+ ]
+}
