@@ -1,12 +1,11 @@
 # Upload notes: इंसान कैसे बना?
 
-**Video:** upload `cut/final-v4-master.mp4`, the v6 cut (26 Dec 2026): 18:46, -14.0 LUFS, -1.3 dBTP, glitch check 0, sound check 0.
-- Length 17:50, 1920×1080 at 30 fps.
-- Loudness −14.0 LUFS, peak −1.3 dBTP.
-- `check_glitches` 0; `check_sound` 0; the voice check passed all 146 lines.
+**Video:** upload `cut/final-v7-master.mp4`, the v7 cut (27 Dec 2026), the spine rewrite.
+- Length 19:43, 1920×1080 at 30 fps.
+- Loudness −14.0 LUFS, peak −1.4 dBTP.
+- `check_glitches` 0; `check_sound` 0; the voice check passed all 155 lines.
 
-The voice is Sarvam v4-flash `ratan_hi_documentary`. The preview `final-v2-master.mp4` had the free scratch voice and is
-superseded.
+The voice is Sarvam v4-flash `ratan_hi_documentary`. The earlier cuts, up to `final-v5-master.mp4` (the v6 script), are superseded.
 
 **Subtitles:** `voice/insaan-kaise-bana-held.srt`. Upload it as a caption track; it's never burned in.
 
@@ -99,6 +98,17 @@ incompetech asks for one line per track, use the Nanda Devi sheet's format.
   `motion-lab-insaan` plays them all.
 - **Music and sound:** `make_cues.py`, with 27 cues, 16 effects on their words, 15 ambience beds and 16 music moments.
   Speech-band margin is 18.9 dB or more.
+
+- **Script v7** (26 Dec 2026): rebuilt on the spine after the owner rejected v6 as "jumping here and there". One
+  question ("बंदर जैसा एक जीव इंसान बना कैसे?"), seven steps, one deep-time clock. It was written by Opus at max
+  effort and taken through the ChatGPT review loop (plateau at about 8). Locked in `review/v7-locked/`.
+- **v7 production** (26–27 Dec 2026):
+  - 38 new pictures, 102 in use;
+  - the paid voice: 155 lines, 18.9 min;
+  - the sound plan in `make_cues.py`: 30 music cues, 26 effects, 24 beds and 26 music moments. The sound check went
+    from 26 problems to 0;
+  - the render, `final-v7`;
+  - new thumbnails (see above).
 
 ## Runbook after the paid voice
 
