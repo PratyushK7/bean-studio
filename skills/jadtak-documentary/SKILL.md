@@ -186,6 +186,22 @@ one-sentence essence, one "somebody wanted, but, so, then" for the whole video, 
     - a vivid specific scene;
     - one honest promise of the end in the middle third ("video ke aakhir mein…", shaadi +9 points at 4:40).
   - **Keep the close short:** every curve dips at the like and subscribe line.
+- **The 2 Jan 2027 study** (`channels/jadtak/research/retention-2027-01-02.md`, read from Studio through neo when the API
+  sign-in had expired; Studio also gives impressions and click-through rate, which the API doesn't):
+  - **Packaging is the bottleneck.**
+    - Insaan got 3.0K impressions but only a 2.2% click-through rate. Its title had become "… | जानिए पूरी कहानी", and
+      the live thumbnail was one the owner had rejected.
+    - The "100 साल पहले" hill videos click at 4.8–5.5%, and 50–79% of views come from the home feed.
+    - So keep that packaging (the niche's question title; a red "100 साल पहले" box, the topic in white, a concrete
+      yellow hook). No vague "पूरी कहानी" or "जानिए" titles, and never leave an unapproved thumbnail live.
+  - **The spine works.** Average % viewed rose 23 → 25 → 27% (sardi, shaadi, insaan) while the videos got longer.
+  - **The opening still leaks.** Insaan lost 19% in 11 s on scene-setting fragments, then 13% more when two myths were
+    stacked before the question, then about 3% every 12 s through an explanation rung.
+    - Open on the event, not the setting, with no fragments in the first 15 s.
+    - Use one contradiction, not two.
+    - The first rung is a story told as a scene. Teaching stops start after about 3:00.
+  - **What lifts the curve:** a scene (the Laetoli camp evening), an everyday comparison ("आप से बारह घंटे पहले", the
+    electricity bill) and a named person (Denny). Put one of these every 60–90 s.
 - **Moving video between the pictures, made in code** (owner, 24 Dec 2026: "i don't want only photos, i want some
   videos in between too which can be made using the code itself"). Plan about one motion scene a minute: roughly 15–20
   in a 20-minute video, mostly in the explanation stretches. They cover what a still can't show: a route drawing itself,
